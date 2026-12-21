@@ -1,0 +1,44 @@
+{
+  "name": "Lobo faminto da estrada",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Lobo faminto da estrada",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/lobo.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "ceab3d2b6cfd904f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Lobo faminto da estrada</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Um dos dois lobos que devoram corpos de viajantes à beira da estrada. Estão famintos e assustados com os efeitos da ocupação orca sobre a região.</p><p>Lidar com Animais ou fogo pode afugentá-los. Se atacados, defendem-se até sofrer dano na EF e então fogem. O encontro dispensa testes de Moral.</p><h3>Observações do mestre</h3><p>A tabela final não contém lobo. Nome e descrição foram incluídos sem números emprestados de outra edição.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 24.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "lobo",
+      "grupo": "03_Criaturas_e_combate",
+      "status": "somente_biografia",
+      "fonte": "p. 24",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "lobo",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "978c723075aee337"
+}

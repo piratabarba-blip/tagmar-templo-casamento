@@ -1,0 +1,44 @@
+{
+  "name": "Sacerdote visitante de Tória",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Sacerdote visitante de Tória",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9186cd56ff841f6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Sacerdote visitante de Tória</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Contato opcional que chega de Tória após o casamento para estudar a transformação do filho do Barão em zumbi. Pode compartilhar a fé do sacerdote aventureiro e posteriormente apresentá-lo à sua Ordem.</p><p>A divindade e a identidade ficam a cargo do mestre; a oportunidade de ingresso futuro não fixa o estágio atual do visitante.</p><h3>Observações do mestre</h3><p>Sem nome, divindade, estágio ou milagres definidos.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 15.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "sacerdote_toria",
+      "grupo": "04_Coadjuvantes",
+      "status": "somente_biografia",
+      "fonte": "p. 15",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "sacerdote_toria",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "eca9439c85185bba"
+}

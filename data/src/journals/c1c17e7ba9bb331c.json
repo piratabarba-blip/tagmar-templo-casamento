@@ -1,0 +1,31 @@
+{
+  "_id": "c1c17e7ba9bb331c",
+  "name": "Ilha isolada na caverna azul",
+  "pages": [
+    {
+      "_id": "57795cbfad681128",
+      "name": "Ilha isolada na caverna azul",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/illustrations/scene-12.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "0b9427d541bc09ca",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 5600000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "illustration:12",
+      "stage": "preparation"
+    }
+  }
+}

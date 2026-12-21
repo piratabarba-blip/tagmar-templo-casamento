@@ -1,0 +1,24 @@
+{
+  "_id": "6538e8c4ad802668",
+  "name": "Chaves da fortaleza",
+  "type": "Pertence",
+  "img": "modules/tagmar-templo-casamento/assets/handouts/C21.png",
+  "folder": "09e14d52ed004f7e",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "quant": 1,
+    "peso": 0,
+    "preco": "",
+    "inTransport": false,
+    "descricao": "<p><strong>Ficha visual. Sem efeitos automáticos ou estatísticas de equipamento acrescentadas.</strong></p><p><img src=\"modules/tagmar-templo-casamento/assets/handouts/C21.png\" alt=\"Chaves da fortaleza\"></p>"
+  },
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C21",
+      "visualOnly": true
+    }
+  },
+  "effects": []
+}

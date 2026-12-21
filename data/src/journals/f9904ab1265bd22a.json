@@ -1,0 +1,31 @@
+{
+  "_id": "f9904ab1265bd22a",
+  "name": "C19 · Vestígios dos sacerdotes",
+  "pages": [
+    {
+      "_id": "1817036d2de89749",
+      "name": "Vestígios dos sacerdotes",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C19.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 2600000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C19",
+      "stage": "preparation"
+    }
+  }
+}

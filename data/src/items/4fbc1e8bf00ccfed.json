@@ -1,0 +1,24 @@
+{
+  "_id": "4fbc1e8bf00ccfed",
+  "name": "Bolsa de ovos",
+  "type": "Pertence",
+  "img": "modules/tagmar-templo-casamento/assets/handouts/C18.png",
+  "folder": "09e14d52ed004f7e",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "quant": 1,
+    "peso": 0,
+    "preco": "",
+    "inTransport": false,
+    "descricao": "<p><strong>Ficha visual. Sem efeitos automáticos ou estatísticas de equipamento acrescentadas.</strong></p><p><img src=\"modules/tagmar-templo-casamento/assets/handouts/C18.png\" alt=\"Bolsa de ovos\"></p>"
+  },
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C18",
+      "visualOnly": true
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Serviçal do forte",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Serviçal do forte",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9186cd56ff841f6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Serviçal do forte</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Um dos cinco serviçais citados entre os prisioneiros do subterrâneo. Após a libertação, os trabalhadores voltam a apoiar a rotina do forte e os preparativos da expedição.</p><p>Na edição antiga, um serviçal conhecedor das trilhas pode guiar a retirada até Tória; na revisão 2 o forte passa a ser a base das cenas seguintes.</p><h3>Observações do mestre</h3><p>Template de população. Nome e ficha não publicados.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; Compilação, pp. 13 e 21–22; edição antiga, p. 10.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "servical",
+      "grupo": "04_Coadjuvantes",
+      "status": "somente_biografia",
+      "fonte": "Compilação, pp. 13 e 21–22; edição antiga, p. 10",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "servical",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "b206b8df34f2363f"
+}

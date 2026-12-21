@@ -1,0 +1,294 @@
+{
+  "name": "Raste",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/raste.webp",
+  "prototypeToken": {
+    "name": "Raste",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/raste.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Raste</h2><p><strong>BLOCO PUBLICADO — dados ausentes continuam pendentes.</strong></p><p>Jovem que já foi apaixonado por Rosiem e lidera os arruaceiros que invadem a festa no Barril de Cedro. Se a discussão se tornar hostil, propõe um duelo com um aventureiro.</p><p>O combate termina quando um dos participantes cai. Se Raste perder, os companheiros o carregam para fora. O perfil utilizado é o de Arruaceiro Líder da revisão 2.</p><h3>Observações do mestre</h3><p>VB não informada na tabela; não interpretar o padrão zero como imobilidade.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 6–7 e 45.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p><h3>Representação técnica e pendências</h3><p>Adaptação técnica do bloco resumido: CD=1 e nível=1 são uma base interna de cálculo, não treinamento comprado. As parcelas L/M/P foram reduzidas em 1 para que a soma exibida e rolada corresponda exatamente à tabela. Nenhum ponto de aquisição foi concedido.</p><p>Atributos, Karma, iniciativa, absorção separada, grupos comprados e recursos não listados estão pendentes; zeros herdados são apenas valores neutros. As magias e efeitos especiais narrados não estão automatizados. VB não informada na fonte.</p>",
+    "raca": "",
+    "profissao": "",
+    "estagio": 1,
+    "especializacao": "",
+    "atributos": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "valor_teste": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "eh": {
+      "value": 8,
+      "min": 0,
+      "max": 8
+    },
+    "absorcao": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "ef": {
+      "value": 14,
+      "min": 0,
+      "max": 14
+    },
+    "karma": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "defesa": {
+      "categoria": "L",
+      "valor": 1
+    },
+    "focus": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "vb": 0,
+    "vbe": 0,
+    "rm": 1,
+    "rf": 1,
+    "iniciativa": 0,
+    "d_ativa": {
+      "categoria": "L",
+      "valor": 1
+    },
+    "d_passiva": {
+      "categoria": "L",
+      "valor": 1
+    },
+    "v_base": 0,
+    "grupos": {
+      "CD": 1,
+      "CI": 0,
+      "CL": 0,
+      "CLD": 0,
+      "EL": 0,
+      "CmE": 0,
+      "CmM": 0,
+      "EM": 0,
+      "PmA": 0,
+      "PmL": 0,
+      "CpE": 0,
+      "CpM": 0,
+      "EP": 0,
+      "PP": 0,
+      "PpA": 0,
+      "PpB": 0
+    },
+    "pontos_aqui": 0,
+    "max_hab": 0,
+    "pontos_comb": 0,
+    "pontos_tec": 0,
+    "pontos_mag": 0,
+    "idade": 0,
+    "altura": "",
+    "peso": 0,
+    "carga": {
+      "value": 0,
+      "max": 0,
+      "sobrecarga": false,
+      "valor_s": 0
+    },
+    "classe_social": "",
+    "deus": "",
+    "pontos_estagio": {
+      "value": 0,
+      "next": 0
+    },
+    "dinheiro": {
+      "mo": 0,
+      "mp": 0,
+      "mc": 0
+    },
+    "combos": "",
+    "carga_transp": {
+      "max": 0,
+      "value": 0,
+      "hasTransp": false
+    },
+    "carac_sort": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "carac_final": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "mod_racial": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "inf_ataque": {
+      "cat_def": "",
+      "valor_def": 0,
+      "bonus": 0
+    },
+    "bonus_habil": 0,
+    "hab_nata": "",
+    "ef_npc": {
+      "value": 14,
+      "min": 0,
+      "max": 14
+    },
+    "eh_npc": {
+      "value": 8,
+      "min": 0,
+      "max": 8
+    },
+    "karma_npc": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "moral": 3
+  },
+  "items": [
+    {
+      "name": "Defesa de referência — L1",
+      "type": "Defesa",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "defesa_base": {
+          "tipo": "L",
+          "valor": 1
+        },
+        "absorcao": 0,
+        "fis_min": 0,
+        "for_min": 0,
+        "peso": 0,
+        "preco": "",
+        "descricao": "<p>Marcador técnico para conservar a defesa da tabela ao abrir a ficha de PNJ. Não é uma armadura ou escudo adicional e não concede absorção. A tabela não diferencia defesa ativa e passiva; a passiva derivada pela ficha não deve ser tratada como um segundo dado canônico.</p>",
+        "equipado": true
+      },
+      "effects": [],
+      "flags": {},
+      "_id": "a4e2df04fe184872"
+    },
+    {
+      "name": "Gládio",
+      "type": "Combate",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "alcance": "",
+        "descricao": "<p>Perfil fixo da aventura. L/M/P finais: 4/0/-1; dano 100/75/50/25: 13/10/7/4.</p><p>Adaptação técnica do bloco resumido: CD=1 e nível=1 são uma base interna de cálculo, não treinamento comprado. As parcelas L/M/P foram reduzidas em 1 para que a soma exibida e rolada corresponda exatamente à tabela. Nenhum ponto de aquisição foi concedido.</p><p>Alcance, preço, peso físico, requisitos e munição não foram publicados no bloco. Zeros são campos neutros do modelo, não concessão de equipamento gratuito. Danos acima de 100% não foram fornecidos; não usar tais resultados sem revisar o item.</p>",
+        "favorito": true,
+        "custo": 0,
+        "nivel": 1,
+        "forca_min": 0,
+        "bonus": "",
+        "bonus_dano": "",
+        "peso": 0,
+        "preco": "",
+        "bonus_magico": 0,
+        "def_l": 3,
+        "def_m": -1,
+        "def_p": -2,
+        "dano": {
+          "d25": 4,
+          "d50": 7,
+          "d75": 10,
+          "d100": 13,
+          "d125": 0,
+          "d150": 0,
+          "d175": 0,
+          "d200": 0,
+          "d225": 0,
+          "d250": 0,
+          "d275": 0,
+          "d300": 0
+        },
+        "dano_base": {
+          "d25": 4,
+          "d50": 7,
+          "d75": 10,
+          "d100": 13,
+          "d125": 0,
+          "d150": 0,
+          "d175": 0,
+          "d200": 0,
+          "d225": 0,
+          "d250": 0,
+          "d275": 0,
+          "d300": 0
+        },
+        "penalidade": {
+          "p25": false,
+          "p50": false,
+          "p75": false,
+          "p100": false
+        },
+        "tipo": "CD",
+        "municao": 0
+      },
+      "effects": [],
+      "flags": {},
+      "_id": "cea9474e530053f2"
+    }
+  ],
+  "flags": {
+    "templo-casamento": {
+      "key": "raste",
+      "grupo": "01_Elenco_principal",
+      "status": "bloco_publicado",
+      "fonte": "pp. 6–7 e 45",
+      "versao_pacote": 1,
+      "bloco": "raste"
+    },
+    "tagmar-templo-casamento": {
+      "key": "raste",
+      "stage": "preparation",
+      "sourceStatus": "bloco_publicado",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/raste.webm"
+    }
+  },
+  "_id": "66eeaeb084001f12"
+}

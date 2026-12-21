@@ -1,0 +1,31 @@
+{
+  "_id": "2361b4e2068a1b66",
+  "name": "H11 · Boas-vindas e advertência dos obeliscos",
+  "pages": [
+    {
+      "_id": "48aee07c98455c86",
+      "name": "Boas-vindas e advertência dos obeliscos",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/H11.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "c2e795134a70684f",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 4200000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "H11",
+      "stage": "preparation"
+    }
+  }
+}

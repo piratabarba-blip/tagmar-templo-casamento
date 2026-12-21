@@ -1,0 +1,31 @@
+{
+  "_id": "88191b1c0b50c462",
+  "name": "H08 · Páginas para uma nova revelação",
+  "pages": [
+    {
+      "_id": "1711bc6eccd14da1",
+      "name": "Páginas para uma nova revelação",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/H08.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "c2e795134a70684f",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3900000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "H08",
+      "stage": "preparation"
+    }
+  }
+}

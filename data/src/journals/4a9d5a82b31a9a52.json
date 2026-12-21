@@ -1,0 +1,31 @@
+{
+  "_id": "4a9d5a82b31a9a52",
+  "name": "C12 · Escudo do dragão azul",
+  "pages": [
+    {
+      "_id": "79ccad7a9743480f",
+      "name": "Escudo do dragão azul",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C12.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1900000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C12",
+      "stage": "preparation"
+    }
+  }
+}

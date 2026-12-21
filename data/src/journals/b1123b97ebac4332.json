@@ -1,0 +1,31 @@
+{
+  "_id": "b1123b97ebac4332",
+  "name": "C24 · Livros que se desfazem",
+  "pages": [
+    {
+      "_id": "fcdb902b6d1c78f8",
+      "name": "Livros que se desfazem",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C24.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3100000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C24",
+      "stage": "preparation"
+    }
+  }
+}

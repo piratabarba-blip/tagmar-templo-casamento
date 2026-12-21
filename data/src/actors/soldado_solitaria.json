@@ -1,0 +1,44 @@
+{
+  "name": "Soldado ferido na solitária",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Soldado ferido na solitária",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9186cd56ff841f6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Soldado ferido na solitária</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Soldado encarcerado na Área 13b por reagir a um orco. Foi espancado e morrerá se não receber tratamento. Medicina em dificuldade Média ou Curas Físicas podem salvá-lo.</p><h3>Observações do mestre</h3><p>Sem nome ou quantidade numérica de EF restante. Não confundir automaticamente com Tarislar.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 13.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "soldado_solitaria",
+      "grupo": "04_Coadjuvantes",
+      "status": "somente_biografia",
+      "fonte": "p. 13",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "soldado_solitaria",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "fda189e4fad8bb57"
+}

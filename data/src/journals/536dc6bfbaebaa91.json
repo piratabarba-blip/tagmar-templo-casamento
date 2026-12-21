@@ -1,0 +1,410 @@
+{
+  "_id": "536dc6bfbaebaa91",
+  "name": "00 · Sequência dos acontecimentos — guia completo",
+  "folder": "23ff13ed8854299e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": -200000,
+  "pages": [
+    {
+      "_id": "f860f742c35932b6",
+      "name": "00 · Como usar a sequência",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Guia reservado ao mestre, conferido com o PDF atual, revisão 2 de 25/04/2019.</strong> A ordem abaixo organiza acontecimentos e condições; não obriga o grupo a explorar salas numa ordem fixa.</p><ul><li>Aventura 1: escolta → tempestade → forte ocupado → resgate → casamento. Aventura 2: contratação → rota → montanha → templo → regresso e confronto → prestação de contas.</li><li>A cidade inicial será renomeada; mantenha esse campo em aberto até a escolha do mestre.</li><li>Comece um registro de dias quando o grupo partir para o templo: encontrar Lidienne até o quinto dia pode salvá-la; depois desse prazo ela estará morta. Não confundir esse relógio com os dez dias da primeira escolta.</li><li>Registre provisões, pistas descobertas, sobreviventes, recursos dos NPCs e usos do Livro das Revelações.</li><li>As plantas são interpretações artísticas e ainda precisam de escala, paredes, portas e luzes. A arte do subsolo está em revisão conjunta.</li><li>O material dos jogadores fica nos Journals individuais de imagem. As soluções e antecedentes deste guia continuam privados.</li></ul><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 3–4, 8, 22–27, 35, 44 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "18a399aa55917dc9",
+      "name": "01 · O que já ocorreu — segredo do mestre",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>No passado, os sacerdotes do templo trabalharam sob orientação do Mais Sábio e criaram cinco armas de aprisionamento contra os demônios. O diário negro registra essa história; ele tem enorme valor histórico, mas não é mágico.</p><p>Cerca de dois meses antes da investigação, tremores atingiram a região de Tória e revelaram uma passagem. Os orcos migraram para a região e ocuparam o templo; também atacaram o Forte Águas Profundas. Uma primeira expedição partiu antes do ataque ao forte e desapareceu. Não fixe datas adicionais que o livro não determina.</p><p>O primeiro grupo era Archedi, Lidienne, Iriem, Mariel e Garbo. Durante a descida, os orcos cortaram as cordas: Mariel morreu na queda; Archedi morreu na batalha; os sobreviventes foram capturados. Iriem foi morto na cozinha; Lidienne pode ainda ser resgatada; Garbo fugiu e está ferido na caverna do regresso.</p><p>Um ocultista levou uma lamparina à biblioteca e libertou uma criatura poderosa. Ela matou o libertador e partiu, deixando dois demônios menores em busca do diário que pode indicar outras lamparinas. Licanor se manifestou para defender o templo; Garbo testemunhou uma batalha e o massacre dos orcos. <strong>Não revele essa explicação inteira ao grupo quando ele examinar a lamparina.</strong> A criatura libertada não deve ser automaticamente identificada como o Tipo III acorrentado do confronto final.</p><p>Existe um presságio de possível traidor entre os ganchos dos personagens, mas o livro esclarece que essa suspeita está errada: <strong>não há traidor</strong>. Rumores não confirmados não são fatos do cenário.</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 16–20, 35–37, 40–43 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "9fc53271b704b3d0",
+      "name": "02 · Festa no Barril de Cedro",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>A escolta se reúne ao anoitecer. Apresente vínculos entre os personagens, a família de Arnolfo e Tarislar. A noiva demonstra afeto pelo noivo e preocupação com sua profissão. Haroldo, 15 anos, quer acompanhar a expedição; Arnolfo não permite. Não tratar sua bravata como experiência marcial real.</p><p>Às 22h entram dez arruaceiros. Os oficiais e anões estão na sala reservada. Deixe o grupo agir: Persuasão Difícil pode convencê-los; uma atitude hostil pode levar a duelo entre Raste e um aventureiro. Argos pede que evitem derramamento de sangue. Se o aventureiro perde, a confusão atrai os convidados, que expulsam o grupo.</p><p><strong>Elenco:</strong> @UUID[Actor.222c5e9138da9848]{Arnolfo Mão Forte} · @UUID[Actor.d6f5d8f29b6b4a19]{Rosiem} · @UUID[Actor.4cccb8a2468662db]{Alina} · @UUID[Actor.e6ce6f6a21a8c894]{Haroldo} · @UUID[Actor.66eeaeb084001f12]{Raste} · @UUID[Actor.0c3cc5e15e89337f]{Argos} · @UUID[Actor.ebd6ff00b1f65986]{Arruaceiro da taberna}</p><p><strong>Transição:</strong> despedidas e partida cedo no dia seguinte. A viagem prevista dura dez dias; Arnolfo parte cinco dias depois da escolta.</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 5–7 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "ceadf0d51038cf48",
+      "name": "03 · A estrada e a tempestade",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>A primeira noite não tem ocorrência obrigatória. No nono dia, Seguir Trilhas Fácil pode revelar dezenas de pegadas de bípedes, apesar da tentativa de apagá-las. Depois vem uma tempestade intensa, com risco de deslizamentos, e o grupo encontra abrigo numa pequena caverna.</p><p>Quando a chuva diminui, ouvem tambores, cânticos e uma força em marcha se afastando. Ao sair, percebem que se desviaram da estrada e avistam o forte. O caminho de volta foi bloqueado por um desabamento; Seguir Trilhas Médio esclarece a situação. Escalar o trecho é Difícil; voltar à estrada pode levar a um grupo de caça orco do tamanho do grupo de aventureiros.</p><p><strong>Transição:</strong> ofereça o forte como objetivo natural da escolta. Se escolherem outra estratégia, resolva as condições da estrada e do abastecimento; não teletransporte o grupo de volta ao roteiro.</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 7–8 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "f299f578ede3d957",
+      "name": "04 · Portão e primeiro combate no forte",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>O portão está entreaberto; as bandeiras do Barão continuam hasteadas para disfarçar a ocupação. A passagem permite uma pessoa por vez. Ações Furtivas Fácil ajuda na aproximação; os sentinelas podem perceber e disparar o alarme. Sem detecção, o grupo pode planejar a iniciativa.</p><p>O trecho descreve cinco orcos na primeira defesa: dois vigias com arco e machado, dois na sala da guarda e um no posto. Os gritos desse combate não alertam automaticamente a torre principal, cujo vigia dorme. Considere a inclinação e as flechas se tentarem lutar fora do portão.</p><p><strong>Se forem derrotados:</strong> o livro prevê aprisionamento; os inconscientes despertam com 1 EF. Esta é uma ramificação da aventura, não o fim automático da história.</p><p><strong>Preparar:</strong> @UUID[Actor.676278c6c4dd6e3d]{Orco vigia do forte — arco e machado} · @UUID[Actor.a9f986ae3014706c]{Orco do forte — machado} · @UUID[Actor.48976277127f2158]{Soldado sobrevivente do forte}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 8–10 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "dd89ffc5115dce49",
+      "name": "05 · Exploração do forte — ordem livre",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<ul><li>Áreas 1–5: pátios, sala da guarda, torre do portão e passagem para o pátio principal. Baús da guarda estão vazios. A área 3a contém três lanças leves, um gládio e um machado.</li><li>O poço se liga ao rio subterrâneo, mas a passagem é estreita e gradeada sob a água. Não é uma entrada normal para a ilha. Sensitividade Médio pode indicar algo estranho.</li><li>Área 6: salão com sangue velho e ruídos de dor. Usar os Sentidos Médio identifica os gritos.</li><li>Áreas 8 e 9: quartos saqueados. Só ao procurar explicitamente pode surgir a busca pelo compartimento do Barão; Usar os Sentidos Muito Difícil o descobre. Contém malha completa, elmo fechado, escudo e espada ornamentada. Esses objetos não ganham bônus mágicos apenas pela aparência.</li><li>Área 11: Grutal dorme; pode negociar a fuga. Informação verdadeira: migração, tribo de cerca de 500 ou mais. O líder é um sacerdote, não um semideus; são quinze ogros, não os oitenta que ele pode alegar. Persuasão Médio ajuda a separar sua versão.</li></ul><p><strong>Achados do quarto:</strong> @UUID[JournalEntry.9bcd629d9f1a384a]{C11} · @UUID[JournalEntry.4a9d5a82b31a9a52]{C12} · @UUID[JournalEntry.2858c57c283eb8c5]{C13}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 10–12 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "001e2573dc3ad656",
+      "name": "06 · Escada, alarme e libertação",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>A escada da área 7 foi armadilhada com sinos. Uma busca declarada permite Manusear Armadilhas Fácil ou Usar os Sentidos Difícil. Se o alarme tocar, os quatro orcos da cozinha estarão prontos; o subchefe leva uma rodada para se armar e entrar.</p><p>Nas áreas 12–14 há prisioneiros, incluindo Tarislar, soldados, serviçais, Mana, damas e o Barão. Se Rosiem vê o noivo preso, corre e grita: os orcos podem perceber. A chave está na área 14a; Destravar Fechaduras Difícil é a alternativa publicada, lembrando que a habilidade é restrita.</p><p>O soldado na solitária da área 13b precisa de Medicina Médio ou Curas Físicas para não morrer. Na cozinha há outro prisioneiro sendo torturado. Sem alerta prévio, os quatro torturadores sofrem surpresa parcial na primeira rodada e chamam o chefe na segunda.</p><p>Na área 14a ficam o saque, doze moedas de prata, pratarias e a argola de chaves. <strong>Não transformar figuras genéricas em prisioneiros extras sem conferir a composição da cena.</strong></p><p><strong>Elenco:</strong> @UUID[Actor.30b3c003d67ad57c]{Tarislar} · @UUID[Actor.85b28bc56ba28141]{Barão Rimbard} · @UUID[Actor.112d0357ee4e3079]{Mana} · @UUID[Actor.822840e921ae8d77]{Subchefe orco do subterrâneo} · @UUID[Actor.fda189e4fad8bb57]{Soldado ferido na solitária} · @UUID[Actor.36ede1f53c920232]{Prisioneiro da cozinha do forte}</p><p><strong>Revelar após busca:</strong> @UUID[JournalEntry.5c6e0453ca76aa93]{C15} · @UUID[JournalEntry.3cdd0922bc8560d3]{C21}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 11–13 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "1994ecab6828e633",
+      "name": "07 · Rio e ilha — desvio opcional",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>Depois de liberto, o Barão pede o corpo do filho e oferece metade do tesouro recuperado. A água é fria e a corrente forte; o livro recomenda corda e pouco equipamento. A ligação até a segunda caverna fica submersa. Não confundir a abertura do poço com um trajeto transitável.</p><p>A ida a favor da corrente demora uma rodada e exige Natação Rotineira. O frio exige RF contra FA 3: falha tira 5 EH; sem EH, 2 EF. A volta só é possível com corda, demora três rodadas e repete as resistências ao frio. Há ainda resistência contra FA 6 e risco de inconsciência/afogamento conforme p. 14. Resolva os perigos deixando claras as condições que o personagem pode perceber.</p><p>Na ilha está o filho do Barão, um zumbi consciente incompleto, com <strong>15 EH</strong>. Ele vê os vivos como orcos e ataca. O baú já está aberto; restam dez moedas de ouro espalhadas e o Anel de Robus no corpo. A promessa do Barão não cria um segundo tesouro automático.</p><p><strong>Elenco:</strong> @UUID[Actor.73328a24a7991640]{Filho do Barão — zumbi da ilha}</p><p><strong>Revelações:</strong> @UUID[JournalEntry.2268e9b1cd2ec877]{C01} · @UUID[JournalEntry.20ce703dca1cc93e]{C02} · @UUID[JournalEntry.f89eea939229ecf2]{C16} · @UUID[JournalEntry.6a154b4b6bea12e7]{C22}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 13–14, 44 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "6628ab5506dbbe98",
+      "name": "08 · Casamento e gancho para a continuação",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>A comitiva de Arnolfo chega atrasada pela tempestade. O casamento ocorre ao escurecer do dia seguinte à chegada. O forte recebe os convidados, repara suas defesas, avisa Tória e manda patrulhas.</p><p>Cada integrante da escolta recebe presentes equivalentes a 1 MO em bens ou animais. Arnolfo e o chefe da comitiva pedem o relato dos acontecimentos. Cássius pode servir de mentor futuro. Um sacerdote pode investigar o surgimento do zumbi, conforme decisão do mestre.</p><p><strong>Dois dias após o casamento:</strong> Rimbard apresenta o interesse de Léon, que deseja conhecer os salvadores e recrutá-los. Se a segunda aventura for jogada isoladamente, use os ganchos próprios de Tória em vez desta transição.</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 15–18 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "b460c3710e63665f",
+      "name": "09 · Duas missões e a primeira expedição",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>Na reunião do forte, Léon e Rimbard pedem reconhecimento das forças orcas e notícias da expedição desaparecida. Se perguntarem, contam os nomes e oferecem apoio possível; não há um novo arsenal sobrando para distribuir.</p><p>Depois, Jarede oferece uma missão adicional: explorar as ruínas e resgatar livros e manuscritos. Paga 2 MO por personagem; Negociação Difícil pode elevar a oferta em no máximo mais 1 MO por pessoa. Diferencie o reconhecimento pedido pelo Barão da exploração pedida por Jarede.</p><p>Léon empresta cavalos; Rimbard dispõe de uma carroça. Eles partem na manhã seguinte. Rumores são opcionais e alguns são falsos. A notícia de que a primeira expedição fugiu com dinheiro é falsa; a suspeita de um traidor do gancho de sacerdote também é falsa.</p><p><strong>Elenco:</strong> @UUID[Actor.9c7920d6afea8f86]{Léon} · @UUID[Actor.85b28bc56ba28141]{Barão Rimbard} · @UUID[Actor.9bc6f79cb04435c7]{Jarede Tamuz} · @UUID[Actor.73e708b75f3bb43e]{Archedi} · @UUID[Actor.0223202f2df6ac81]{Lidienne} · @UUID[Actor.e8ee698750bd39f8]{Iriem} · @UUID[Actor.4f6bfc7768713d5f]{Mariel} · @UUID[Actor.7d512e5c902923ee]{Garbo}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 16–21 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "839563cf13221654",
+      "name": "10 · Partida: Príamo, mapa e provisões",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>Apresente Príamo como condutor, sem capacidades marciais publicadas. Jarede fornece um rascunho de mapa. Entregue o inventário quando o grupo conferir os suprimentos. O texto alterna referências à cidade e ao forte; nesta montagem, mantenha a partida na base previamente estabelecida sem criar uma viagem adicional.</p><p>O livro prevê provisões para três dias, ou cinco se houve negociação por abastecimento. Registre o tempo de viagem, atrasos, acampamentos e consumo; o tempo até encontrar Lidienne começa agora. Não presuma equipamentos ilimitados.</p><p><strong>Entregar:</strong> @UUID[JournalEntry.7004b05669709d53]{H01} · @UUID[JournalEntry.c0883fa5bb1408ce]{H02} · <strong>Elenco:</strong> @UUID[Actor.c7e94bc437160f8a]{Príamo}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 21–23, 35 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "d59cdc92dc1ed942",
+      "name": "11 · Escolha de rota — estrada OU atalho",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Estrada:</strong> melhor para cavalos e carroça. Cerca de duas horas depois há três mortos e dois lobos. Fogo ou Lidar com Animais pode afastá-los; atacados, fogem ao perder EF. Seguir Trilhas revela flechas e rastros de emboscada. A carroça dos mortos pode ser achada após cerca de cem metros.</p><p>Há três patrulhas possíveis. Vigilância declarada muda Usar os Sentidos de Difícil para Médio. Um sucesso permite evitar o encontro. A composição explicitamente listada é dois arqueiros e quatro orcos comuns; a descrição tática menciona apenas dois nos arbustos, uma inconsistência a ajustar ao preparar o combate. Um capturado pode revelar rotas com Persuasão Fácil e permitir evitar as demais patrulhas. Não obrigue três combates após obterem a informação.</p><p><strong>Atalho:</strong> depois de cinco horas ficam evidentes as dificuldades. Voltar ou buscar a estrada custa mais cinco horas; Navegação Médio para reencontrá-la. Prosseguir exige mais dois dias. Rastros podem denunciar uma aranha gigante que defende ovos; ela tenta surpreender e ataca o personagem de maior Físico. Negociação Médio avalia a bolsa conservada em pelo menos 2 MO.</p><p><strong>As alternativas convergem na subida da montanha.</strong> Não somar os encontros obrigatórios das duas rotas.</p><p><strong>Perfis:</strong> @UUID[Actor.978c723075aee337]{Lobo faminto da estrada} · @UUID[Actor.bd34dfa55adc15b5]{Orco Arqueiro} · @UUID[Actor.3aa216abf7218502]{Orco Comum — lança leve} · @UUID[Actor.d8111df188033978]{Aranha Gigante} · <strong>Achado:</strong> @UUID[JournalEntry.22629841c82c99b8]{C18}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 22–25 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "2aea01aa83b29f94",
+      "name": "12 · Acampamento, subida e descida",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>No sopé, a clareira permite repouso. Príamo fica com os animais e a carroça quando o terreno impede a passagem. O grupo escolhe o que carregar. Sobrevivência Fácil estima pelo menos quatro dias de ida e volta na montanha, fora a exploração; uma trilha de mineradores pode abreviar o caminho.</p><p>A liderança precisa de dois sucessos de Navegação Médio para chegar à passagem. Falhas custam tempo, elevam a dificuldade e consomem provisões. Na descida, Escalar Superfícies Médio; cordas e Ação Conjunta são alternativas úteis. Não converta toda decisão em um teste automático imposto antes de os jogadores proporem uma estratégia.</p><p>No fundo do vale, Usar os Sentidos Fácil encontra cordas cortadas e equipamento. Seguir Trilhas Médio revela que o primeiro grupo foi encurralado na descida, enfrentou muitos inimigos e não deixou os próprios corpos visíveis no local.</p><p><strong>Revelar se investigarem:</strong> @UUID[JournalEntry.90b08ca1053a3941]{C23}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 25–27 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "1537eb11d43fc83a",
+      "name": "13 · Templo: aproximação e pátio",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>Leões de pedra, dois obeliscos e uma inscrição recebem o grupo. Mostre a advertência sem explicar segredos futuros. O livro descreve proteção mágica das paredes e da cúpula e uma maldição condicional na aproximação; não transforme a redação cenográfica de H11 num novo efeito.</p><p>No pátio há cadáveres de orcos, uma fogueira apagada e uma emboscada de seis sobreviventes: quatro lanceiros perto da entrada e dois arqueiros perto da passagem seguinte. Estão exaustos e <strong>sem EH</strong>. Usar os Sentidos Difícil pode denunciá-los; atacarão se o grupo se aproximar da fogueira.</p><p>As doze colunas são uma pista do enigma da nave. Só faça a enumeração das divindades se houver investigação explícita: faltam Maira, Cruine e Crezir. Esta descoberta é útil adiante, não uma informação gratuita ao entrar.</p><p><strong>Revelações condicionais:</strong> @UUID[JournalEntry.2361b4e2068a1b66]{H11} · @UUID[JournalEntry.1885e89053da33fa]{H05}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 28–30 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "e32a0b87dee06dd5",
+      "name": "14 · Antecâmara: dois portões ligados",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>A primeira alavanca está travada. O grupo precisa iluminar o salão para examinar as inscrições. O mecanismo do portão para a nave foi adulterado: Manusear Armadilhas Médio pode perceber que dois dispositivos serão acionados juntos, sem revelar exatamente o efeito.</p><p>Ao liberar a passagem da nave, o portão por onde entraram fecha. Destruir a tranca fecha os dois; as barras são de liga anã e não podem ser dobradas com ferramentas comuns. A alavanca no início do pórtico reabre a passagem. Alcance, velocidade, cordas, varas, magia e soluções criativas podem permitir alcançá-la.</p><p>Se seguirem adiante, registrem o problema para a volta. A cúpula da nave pode ser aberta por uma alavanca encontrada mediante busca; a cúpula não precisa ser destruída.</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 31–34 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1500000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "40bc04a4a5ed4cec",
+      "name": "15 · Nave e enigma da porta de mármore",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>Apresente a estátua, o livro com os símbolos e a chama. Os corredores dão acesso às salas laterais; a exploração dessas salas é livre. A porta de mármore leva à sala de orações.</p><p><strong>Solução reservada:</strong> pressione os símbolos na ordem <strong>Maira → Cruine → Crezir</strong>. O enigma combina as três divindades ausentes do pátio com natureza tríplice, morte e destruição rubra. A ordem importa. Mostre H04 sem entregar a solução.</p><p><strong>Documento:</strong> @UUID[JournalEntry.b1d5732edf70ccf1]{H04}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 30, 33–34 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1600000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "0d37085707e5af41",
+      "name": "16 · Sala de reuniões, depósito e cozinha",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>A sala de reuniões tem um mapa manchado e sinais de luta. A porta ao depósito está escorada, não simplesmente trancada; Força Difícil, com possibilidade de Ação Conjunta, é uma solução. O orco assustado descreve homens santos e o massacre, mas seu relato é parcial. O depósito tem alimentos suficientes para reabastecer.</p><p>Na cozinha, os restos são de Iriem. Lidienne está acorrentada. <strong>Até cinco dias desde a partida do forte:</strong> pode estar viva. <strong>Mais de cinco dias:</strong> já morreu. Se viva, Medicina Médio ou Curas Físicas a estabiliza; sem cuidados, morre em 1d20 horas. Recupera a consciência em 1d10 horas após tratamento, ou imediatamente com os cuidados e recuperação espiritual previstos no livro.</p><p>O relato de Lidienne explica a emboscada e o destino dos companheiros que ela viu; ela acredita que Garbo foi capturado vivo. Não lhe dê conhecimento do que aconteceu enquanto estava inconsciente.</p><p><strong>Elenco:</strong> @UUID[Actor.2e61240c3f9dfda4]{Orco assustado do depósito} · @UUID[Actor.0223202f2df6ac81]{Lidienne} · @UUID[Actor.e8ee698750bd39f8]{Iriem} · <strong>Documento:</strong> @UUID[JournalEntry.79aea4a8c229df01]{H03}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 34–35 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1700000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "11121861bd9cc305",
+      "name": "17 · Biblioteca: combate e explicação incompleta",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>A porta está trancada; o livro prevê forçá-la. Dois demônios menores atacam. Depois que um morre, o outro tenta fugir voando pela nave. Não fornecem depoimento em língua humana.</p><p>Os livros antigos se desfazem; não trate a biblioteca como uma coleção intacta saqueável. No altar estão a lamparina danificada e o pergaminho chamuscado; um ocultista morto jaz próximo. Análise constata encantamento, mas não a natureza. Misticismo Médio identifica função de aprisionamento, sem nomear a criatura; outro teste identifica o ritual demoníaco de Quebra de Encantos.</p><p><strong>Segredo:</strong> a criatura libertada matou o ocultista e deixou servos procurando o diário sobre as outras lamparinas. Essa verdade não é um resultado automático dos testes. Garbo fornecerá parte da história na volta.</p><p><strong>Revelar gradualmente:</strong> @UUID[JournalEntry.ed603a6a5da25360]{C06} · @UUID[JournalEntry.b8102839c51380fd]{C07} · @UUID[JournalEntry.340d52e565e03c1f]{C08} · @UUID[JournalEntry.ecc2db8aa1f7b978]{C09} · @UUID[JournalEntry.b1123b97ebac4332]{C24} · @UUID[JournalEntry.a902ddcc5f2e4f51]{H10}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 35–36 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1800000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "21c317139e7a5839",
+      "name": "18 · Orações, alojamentos e laboratório",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>Depois do enigma, um único personagem — de preferência sacerdote ou maior Aura — vê um sacerdote espectral, que desaparece. Mais tarde, o retrato identifica Licanor, o Bravo, 18º Grão-Mestre. Ele não é inimigo por padrão; reage a profanação grave. Não revelar a visão como se todos tivessem visto.</p><p>Nos alojamentos há objetos deteriorados de valor histórico. O mestre decide se usa os ninhos de blatárias conforme o estado do grupo; a tabela sugere 1–3 em 1d10 por quarto e até dez adultas por ninho. Não torne toda exploração uma sequência inevitável desses combates.</p><p>O laboratório tem uma forja alimentada por lava e ferramentas de metal em maleta preservada. A maleta é portátil; a forja pertence à instalação. As conexões com as cinco armas antigas só ficam claras com o diário.</p><p><strong>Elenco:</strong> @UUID[Actor.1f24bf84795edac2]{Licanor, o Bravo} · @UUID[Actor.d10100fa3dab9c78]{Blatária} · <strong>Achados:</strong> @UUID[JournalEntry.091718f4a6e9ff12]{C14} · @UUID[JournalEntry.f9904ab1265bd22a]{C19} · @UUID[JournalEntry.13d824f2afa5278d]{H12}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 36–38 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1900000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "2516e715c2214b7f",
+      "name": "19 · Grão-Mestre: dois livros, três chaves",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>No aposento queimado há dois orcos mortos, e um segura um livro que não queimou: <strong>o Livro das Revelações está fora da arca</strong>. No quarto interno há o corpo do sacerdote, quatro anéis, quinze chaves e a arca presa ao piso. Profanação do cadáver provoca a maldição indicada no livro; não automatize uma interpretação do que constitui profanação.</p><p>A página do livro indica os 2º, 4º e 5º números primos: <strong>3, 7 e 11</strong>, correspondentes a Crezir, Lena e Parom. Qualquer uma das três chaves corretas serve em qualquer fechadura. Isto é um segundo enigma, diferente da ordem Maira–Cruine–Crezir da porta da nave.</p><p>Chaves erradas, tentativa de destruir a arca ou falhas ao abrir as trancas podem ativar a fornalha: a entrada fecha e a temperatura sobe. Manusear Armadilhas Fácil revela a armadilha; desarmar é Absurdo. Dar pistas e permitir soluções segue a orientação do livro; não invente dano automático por rodada sem definir a regra com o grupo. Resolver o enigma e abrir a arca libera a saída.</p><p><strong>Dentro da arca:</strong> o diário de capa negra, sem poder mágico, mas com o relato das cinco armas e informações procuradas pelos demônios. O Livro das Revelações tem só <strong>três folhas restantes</strong>; cada pergunta consome uma resposta/folha, inclusive dicas usadas para escapar. Ao terminar as folhas, perde os poderes.</p><p><strong>Handouts:</strong> @UUID[JournalEntry.2c1f75beff6adaf1]{C03} · @UUID[JournalEntry.fc5b38b4015dee36]{C04} · @UUID[JournalEntry.d22513b41b2c330d]{C05} · @UUID[JournalEntry.e9fa98e5fa88daae]{C10} · @UUID[JournalEntry.b45f306ef4961792]{C17} · @UUID[JournalEntry.643cdee5d6d56437]{C20} · @UUID[JournalEntry.90daa0ee0601d218]{H06} · @UUID[JournalEntry.4c00f6208c469953]{H07} · @UUID[JournalEntry.88191b1c0b50c462]{H08} · @UUID[JournalEntry.f473d0082bd73caa]{H09}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 38–41, 44 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 2000000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "e05a2b741b58d6a8",
+      "name": "20 · Regresso e encontro com Garbo",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>Resolva o portão da antecâmara caso ainda esteja fechado; a busca pela alavanca da cúpula é outra possibilidade prevista. Fora do templo, Usar os Sentidos Fácil acha uma escada rústica; Seguir Trilhas Fácil reconhece o tempo desde a última passagem.</p><p>A escada leva em cerca de trinta minutos à trilha; cinco minutos depois surgem dois orcos caídos e sangue seguindo para uma caverna. Usar os Sentidos Médio pode distinguir a tonalidade de outro sangue. Lá está Garbo ferido, exausto e consciente.</p><p>Ele relata a captura, o ocultista, a lamparina, a criatura poderosa e a aparição do sacerdote prateado. Garbo é testemunha, não narrador onisciente: não sabe exatamente quem atacou quem nem se a criatura fugiu naquele momento.</p><p><strong>Gatilho:</strong> durante o relato, o ambiente aquece, a luz diminui e surge cheiro de enxofre. Três demônios bloqueiam a entrada.</p><p><strong>Elenco:</strong> @UUID[Actor.7d512e5c902923ee]{Garbo}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 41–42 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 2100000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "f20cef0dde033089",
+      "name": "21 · Confronto: a exigência do diário",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>O Tipo I exige o livro. O objeto procurado é o <strong>diário negro com notícias das armas e lamparinas</strong>; o Livro das Revelações é o outro volume. Os adversários são um Menor, um Tipo I e um Tipo III com correntes e mordaça mágicas.</p><p><strong>Se recusarem a entrega:</strong> Menor e Tipo I combatem primeiro. O Menor pode usar Doenças 1 e Escuridão 1 antes do corpo a corpo. O Tipo I usa garras e hálito a cada quatro rodadas; observe a aura de medo e as regras para quem está sem EH. O Tipo III só entra quando os dois anteriores saem de combate.</p><p>O perfil publicado do Tipo III já está enfraquecido pelas correntes: usa garras, não hálito, magias ou chamas infernais. Não aplique essas reduções uma segunda vez. Depois de receber ataques por algumas rodadas, ele foge voando; sua derrota não exige necessariamente morte.</p><p><strong>Se entregarem o livro:</strong> o Tipo I ordena o ataque do Menor e realiza o ritual de libertação do Tipo III em uma rodada. A situação fica extremamente perigosa. Não usar a ficha enfraquecida como se representasse a criatura totalmente livre; a versão plena ainda precisa de perfil apropriado. Esta ramificação precisa ser preparada antes de jogar, sem oferecer uma falsa promessa de segurança.</p><p><strong>Perfis:</strong> @UUID[Actor.a7d3eb115299f05d]{Demônio Menor} · @UUID[Actor.131d856efd59316f]{Demônio Tipo I} · @UUID[Actor.4927df6139571273]{Demônio Tipo III — acorrentado}</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 42–43 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 2200000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "56698c1e9087d512",
+      "name": "22 · Retorno, pagamentos e continuidade",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p>Depois do confronto, Garbo precisa poupar forças. Ele indica a mina como atalho seguro, permitindo chegar ao vale de Príamo em duas ou três horas. Príamo está bem e ajuda a carregar os achados. A carroça e os animais não atravessaram a montanha com os aventureiros.</p><p>No forte, sobreviventes resgatados garantem uma recepção especialmente calorosa. Jarede escuta o relato, avalia e registra os achados e paga o acordo. O Livro das Revelações pode ficar com o grupo. Não devolver folhas gastas nem pagar tesouros duplicados por confundir promessa e saque.</p><p>Léon e Rimbard recebem as informações militares e o destino dos desaparecidos. Registre o que foi efetivamente descoberto e quem sobreviveu. Recompensas por interpretação, soluções e resgates seguem as listas de cada capítulo, sem soma automática neste módulo.</p><p>A continuação sugerida é O Arado de Ouro. Os ganchos alternativos incluem localizar os orcos, pedir ajuda na capital, escoltar refugiados e investigar emanações demoníacas. São possibilidades futuras, não acontecimentos obrigatórios desta aventura.</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 15, 41–44 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 2300000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "sequencia-completa",
+      "sourceChecked": true,
+      "printedPages": "3–44",
+      "privateGM": true
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "b087bc754a4b6c97",
+  "name": "02 · O forte e o resgate",
+  "pages": [
+    {
+      "_id": "253003db14ab8c2b",
+      "name": "02 · O forte e o resgate",
+      "type": "text",
+      "text": {
+        "content": "<p>O forte está numa montanha ligada por ponte sobre o abismo. As imagens do nível principal e do andar superior estão em cenas distintas.</p><p>Tarislar está entre os soldados presos no subterrâneo. Se Rosiem o enxergar amarrado, corre até as grades e grita, podendo alertar os ocupantes.</p><p>Licanor não é o guardião da ilha: o zumbi é o filho sem nome do Barão. As divergências entre armas descritas na cena e blocos publicados permanecem anotadas nas biografias.</p><p><strong>Elenco:</strong> @UUID[Actor.85b28bc56ba28141]{Barão Rimbard} · @UUID[Actor.112d0357ee4e3079]{Mana} · @UUID[Actor.78df22efe7c253c4]{Cássius} · @UUID[Actor.30b3c003d67ad57c]{Tarislar} · @UUID[Actor.0ae7aa4db91251a0]{Grutal} · @UUID[Actor.822840e921ae8d77]{Subchefe orco do subterrâneo} · @UUID[Actor.2e61240c3f9dfda4]{Orco assustado do depósito} · @UUID[Actor.73328a24a7991640]{Filho do Barão — zumbi da ilha}</p><p><strong>Revisão pendente:</strong> seleção final do mapa do subsolo, escala, paredes, portas e posições. Após a libertação do forte, a narrativa prevê o casamento. Conferir o capítulo O Casamento no livro.</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "23ff13ed8854299e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 200000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "forte",
+      "stage": "preparation"
+    }
+  }
+}

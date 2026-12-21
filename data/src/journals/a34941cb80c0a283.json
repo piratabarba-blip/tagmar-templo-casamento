@@ -1,0 +1,34 @@
+{
+  "_id": "a34941cb80c0a283",
+  "name": "03 · A expedição ao templo",
+  "pages": [
+    {
+      "_id": "c1995260cb7c1457",
+      "name": "03 · A expedição ao templo",
+      "type": "text",
+      "text": {
+        "content": "<p>Organize a preparação e os suprimentos com Jarede. Revele H01 quando entregarem o rascunho de rota e H02 ao conferir os suprimentos.</p><p>As artes da estrada, abrigo, clareira e covil da aranha foram recuperadas. A sequência e as condições dos encontros devem ser conferidas no capítulo O Templo de Todos os Deuses antes da sessão.</p><p><strong>Elenco:</strong> @UUID[Actor.9bc6f79cb04435c7]{Jarede Tamuz} · @UUID[Actor.c7e94bc437160f8a]{Príamo} · @UUID[Actor.0223202f2df6ac81]{Lidienne} · @UUID[Actor.7d512e5c902923ee]{Garbo} · @UUID[Actor.73e708b75f3bb43e]{Archedi} · @UUID[Actor.e8ee698750bd39f8]{Iriem} · @UUID[Actor.4f6bfc7768713d5f]{Mariel} · @UUID[Actor.d8111df188033978]{Aranha Gigante} · @UUID[Actor.978c723075aee337]{Lobo faminto da estrada} · @UUID[Actor.d10100fa3dab9c78]{Blatária}</p><p>Não conceder estatísticas ao lobo, às montarias ou aos demais NPCs narrativos por causa dos números padrão da ficha.</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "23ff13ed8854299e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 300000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "viagem",
+      "stage": "preparation"
+    }
+  }
+}

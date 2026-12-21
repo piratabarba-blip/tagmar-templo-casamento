@@ -1,0 +1,31 @@
+{
+  "tool": "@foundryvtt/foundryvtt-cli 3.0.5",
+  "liveFoundryTest": false,
+  "packs": [
+    {
+      "pack": "adventure",
+      "documents": 1,
+      "roundtrip": true
+    },
+    {
+      "pack": "actors",
+      "documents": 60,
+      "roundtrip": true
+    },
+    {
+      "pack": "scenes",
+      "documents": 10,
+      "roundtrip": true
+    },
+    {
+      "pack": "journals",
+      "documents": 61,
+      "roundtrip": true
+    },
+    {
+      "pack": "items",
+      "documents": 24,
+      "roundtrip": true
+    }
+  ]
+}

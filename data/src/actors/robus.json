@@ -1,0 +1,44 @@
+{
+  "name": "Robus CostaLarga",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Robus CostaLarga",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9afd7d75045774e9",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Robus CostaLarga</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Anão que liderava uma caravana acolhida no forte durante uma tempestade. Entregou ao Barão o anel de anilien com rubi como agradecimento pela hospedagem, reposição de materiais e escolta de volta à estrada.</p><p>A gema havia pertencido a um colar protetor de sua mãe; Robus mandou transformá-lo em anel. A peça termina com o filho do Barão e pode ser recuperada na ilha.</p><h3>Observações do mestre</h3><p>História do objeto mágico. Sem ficha de combate ou presença exigida nas cenas atuais.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 14 e 44.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "robus",
+      "grupo": "05_Historicos_e_mencoes",
+      "status": "somente_biografia",
+      "fonte": "pp. 14 e 44",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "robus",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "be42830ec6142936"
+}

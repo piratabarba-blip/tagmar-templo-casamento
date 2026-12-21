@@ -1,0 +1,31 @@
+{
+  "_id": "340d52e565e03c1f",
+  "name": "C08 · Pergaminho chamuscado",
+  "pages": [
+    {
+      "_id": "ac1ffbb1a5bf2831",
+      "name": "Pergaminho chamuscado",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C08.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1500000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C08",
+      "stage": "preparation"
+    }
+  }
+}

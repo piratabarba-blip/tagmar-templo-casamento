@@ -1,0 +1,31 @@
+{
+  "_id": "1885e89053da33fa",
+  "name": "H05 · Catálogo das doze colunas",
+  "pages": [
+    {
+      "_id": "83c9db4441bae8fb",
+      "name": "Catálogo das doze colunas",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/H05.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "c2e795134a70684f",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3600000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "H05",
+      "stage": "preparation"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Cássius",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/cassius.webp",
+  "prototypeToken": {
+    "name": "Cássius",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/cassius.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Cássius</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Chefe da guarda apresentado após a libertação do forte e o casamento. O mestre pode utilizá-lo como guerreiro veterano de estágio 5 ou superior, interessado nas capacidades marciais de um aventureiro.</p><p>Sua função opcional é aproximar o guerreiro do grupo de uma Academia e tornar-se um contato para uma futura especialização.</p><h3>Observações do mestre</h3><p>Estágio 5 é a opção mínima sugerida pelo livro, adotada apenas como referência narrativa; demais números e compras não foram inventados.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 15.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>",
+    "estagio": 5
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "cassius",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "p. 15",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "cassius",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/cassius.webm"
+    }
+  },
+  "_id": "78df22efe7c253c4"
+}

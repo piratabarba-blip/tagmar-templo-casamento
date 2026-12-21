@@ -1,0 +1,13 @@
+{
+  "attackRolls": 102,
+  "sheetChecks": 26,
+  "importer": {
+    "initial": 60,
+    "folders": 6,
+    "duplicateSafe": true,
+    "systemGuard": true,
+    "gmGuard": true,
+    "partialFailureRetry": true
+  },
+  "limite": "Teste com trechos reais do código público e ambiente simulado; não é execução no Foundry instalado."
+}

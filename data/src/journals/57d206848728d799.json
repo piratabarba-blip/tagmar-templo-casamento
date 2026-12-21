@@ -1,0 +1,31 @@
+{
+  "_id": "57d206848728d799",
+  "name": "Celebração sob o arco florido",
+  "pages": [
+    {
+      "_id": "36899d2843eab51a",
+      "name": "Celebração sob o arco florido",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/illustrations/scene-05.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "0b9427d541bc09ca",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 4900000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "illustration:5",
+      "stage": "preparation"
+    }
+  }
+}

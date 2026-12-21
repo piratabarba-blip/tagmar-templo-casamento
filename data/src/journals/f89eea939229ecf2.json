@@ -1,0 +1,31 @@
+{
+  "_id": "f89eea939229ecf2",
+  "name": "C16 · O que o rio deixou",
+  "pages": [
+    {
+      "_id": "1c759255a6e45d1a",
+      "name": "O que o rio deixou",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C16.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 2300000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C16",
+      "stage": "preparation"
+    }
+  }
+}

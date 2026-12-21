@@ -1,0 +1,34 @@
+{
+  "_id": "d14dbc25279b42c8",
+  "name": "05 · Biblioteca e relíquia",
+  "pages": [
+    {
+      "_id": "fca22d9dca225324",
+      "name": "05 · Biblioteca e relíquia",
+      "type": "text",
+      "text": {
+        "content": "<p>O perfil de Demônio Menor é reutilizado para os dois servos da biblioteca. A biografia preserva os poderes descritos e as limitações das estatísticas.</p><p>Mostre C06 para a lamparina antes de identificação. C07 revela sua função após os testes previstos no índice; não revela a criatura. C08 e H10 mostram o pergaminho. C09 é fragmento de ritual, sem magia utilizável inventada.</p><p>C24 apresenta os livros deteriorados. Não tratar as relíquias dos alojamentos como grimórios mágicos intactos.</p><p><strong>Elenco:</strong> @UUID[Actor.a7d3eb115299f05d]{Demônio Menor} · @UUID[Actor.1e53deaed9cb4e6f]{Ocultista da biblioteca}</p><p>Referência do índice recuperado: pp. 35–36. Consultar o livro para a condução completa.</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "23ff13ed8854299e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 500000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "biblioteca",
+      "stage": "preparation"
+    }
+  }
+}

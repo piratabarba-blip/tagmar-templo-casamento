@@ -1,0 +1,31 @@
+{
+  "_id": "b0c2c28b0bc6d723",
+  "name": "Fortaleza sobre o abismo entre montanhas",
+  "pages": [
+    {
+      "_id": "abc4aca6f8c6a702",
+      "name": "Fortaleza sobre o abismo entre montanhas",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/illustrations/scene-14.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "0b9427d541bc09ca",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 5800000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "illustration:14",
+      "stage": "preparation"
+    }
+  }
+}

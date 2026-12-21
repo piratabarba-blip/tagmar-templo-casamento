@@ -1,0 +1,31 @@
+{
+  "_id": "68c25120050772fc",
+  "name": "Oração espectral no templo antigo",
+  "pages": [
+    {
+      "_id": "c0f398fe9454aee9",
+      "name": "Oração espectral no templo antigo",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/illustrations/scene-08.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "0b9427d541bc09ca",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 5200000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "illustration:8",
+      "stage": "preparation"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "79aea4a8c229df01",
+  "name": "H03 · Mapa manchado da sala de reuniões",
+  "pages": [
+    {
+      "_id": "66ba2edf6d03251a",
+      "name": "Mapa manchado da sala de reuniões",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/H03.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "c2e795134a70684f",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3400000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "H03",
+      "stage": "preparation"
+    }
+  }
+}

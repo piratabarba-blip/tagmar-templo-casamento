@@ -1,0 +1,787 @@
+[
+  {
+    "path": "assets/handouts/C01.png",
+    "bytes": 1732531,
+    "sha256": "3fb2ce55438645dee2c3e7b6799b71d94ccc4c5ec7907c6d20773ede212ea2be"
+  },
+  {
+    "path": "assets/handouts/C02.png",
+    "bytes": 1742837,
+    "sha256": "f98a9ee4ba2f208542c07a639944f43b72b226e194b1785b1735b7414414b2e2"
+  },
+  {
+    "path": "assets/handouts/C03.png",
+    "bytes": 1890711,
+    "sha256": "4be7b0f25267a1c1df01193f9060a772b742f291382014c22db3900a4ad522d5"
+  },
+  {
+    "path": "assets/handouts/C04.png",
+    "bytes": 1914659,
+    "sha256": "304d00e3677daec62383f37a481d47dbbcada4eaf4e850e70a26bcb5393bbe7c"
+  },
+  {
+    "path": "assets/handouts/C05.png",
+    "bytes": 1589874,
+    "sha256": "8b4dc735050508e4fa8ba9b45f9867607a8c37fd134aa2ae39f1427704dcf1b7"
+  },
+  {
+    "path": "assets/handouts/C06.png",
+    "bytes": 1368260,
+    "sha256": "68bb4469f21a1a98358c5b430d0fd8b133838802f0a7620f346bb4647566a420"
+  },
+  {
+    "path": "assets/handouts/C07.png",
+    "bytes": 1374459,
+    "sha256": "e43820589f03253ef18c075799fc036148b9abe2fdd5ad8e2cfae6b369a22c64"
+  },
+  {
+    "path": "assets/handouts/C08.png",
+    "bytes": 1662891,
+    "sha256": "064601f33af338bb978e58d2237d3fde40bbb004aa4c5a3cb7383860eb834aff"
+  },
+  {
+    "path": "assets/handouts/C09.png",
+    "bytes": 1656104,
+    "sha256": "32c1dfce6ce32caf5bc34fe5865a69f7ab35bfc3ab71f41b526b59f0852e7cbc"
+  },
+  {
+    "path": "assets/handouts/C10.png",
+    "bytes": 1925431,
+    "sha256": "72cdd73f5b873fe1801239ae0bf09abd1954386b022c6b596c95272c6ab845ed"
+  },
+  {
+    "path": "assets/handouts/C11.png",
+    "bytes": 1483155,
+    "sha256": "09d76c299149ecd461bd420e4413c6971f9fbc3732d6b78a59fa5419a0030d54"
+  },
+  {
+    "path": "assets/handouts/C12.png",
+    "bytes": 1919229,
+    "sha256": "cb582fd784892745c172d5cdc98da7d2bd380b5b11f597e0c3483829e716adf4"
+  },
+  {
+    "path": "assets/handouts/C13.png",
+    "bytes": 1539378,
+    "sha256": "71ee0f904296e1033d695d6951a2f54b2ae1eebe098e235610adf666a8b54658"
+  },
+  {
+    "path": "assets/handouts/C14.png",
+    "bytes": 1926561,
+    "sha256": "c58fe1643b65579144cf2f32cab1315a6ec39ea9f219f381973a0407f5526edd"
+  },
+  {
+    "path": "assets/handouts/C15.png",
+    "bytes": 1755137,
+    "sha256": "1ea29ac990e0f0a7016985e3dcc7a3beac9a84bbc2e5f9aaf5396c1e0192b117"
+  },
+  {
+    "path": "assets/handouts/C16.png",
+    "bytes": 1887833,
+    "sha256": "730c5634c86bd194a94eb77350be78517b3d89155f7be2be63bf22142e99657b"
+  },
+  {
+    "path": "assets/handouts/C17.png",
+    "bytes": 1578116,
+    "sha256": "e5a846ef24a9f91de3e57630978e32c85ff6659c8b38f2cae0940308ee5401c8"
+  },
+  {
+    "path": "assets/handouts/C18.png",
+    "bytes": 1886881,
+    "sha256": "abfca3aa82a1be088052d76d96414589fe1357edfce4fa15de66a2f6476b8b93"
+  },
+  {
+    "path": "assets/handouts/C19.png",
+    "bytes": 1828270,
+    "sha256": "c154161b495a128cd2256ac3f5265992c3750fc47961e220089498bc35e69c10"
+  },
+  {
+    "path": "assets/handouts/C20.png",
+    "bytes": 1825434,
+    "sha256": "3ceee6163088ec70fa15d233b27c1961176cc928ce4b91047f1748798274e893"
+  },
+  {
+    "path": "assets/handouts/C21.png",
+    "bytes": 1791750,
+    "sha256": "06702515748892dd0601410b6e7a38339c46b2dfaee62473328c34b1a7acdf28"
+  },
+  {
+    "path": "assets/handouts/C22.png",
+    "bytes": 1911833,
+    "sha256": "6ad385a1cc2b34e4919e0b9594ccfc2e5826eb7932cf35c115aa1756473f7864"
+  },
+  {
+    "path": "assets/handouts/C23.png",
+    "bytes": 2001445,
+    "sha256": "9316aee7b1b6dbef60e45bd77df36c1c4ac0fdc37c2f06cb20d0fcda1765299e"
+  },
+  {
+    "path": "assets/handouts/C24.png",
+    "bytes": 2102571,
+    "sha256": "95f70acab5e24501f64f689275699e20929ad55e426b45ca96f8694e30a729e8"
+  },
+  {
+    "path": "assets/handouts/H01.png",
+    "bytes": 4602274,
+    "sha256": "bcbfbc0e6528a6274d760ddac10ed9482312f3c0c8ff5a2948b55870d182773f"
+  },
+  {
+    "path": "assets/handouts/H02.png",
+    "bytes": 4589872,
+    "sha256": "5e9e988ab1f0949fe9052597bc9fd759e0485fd6ad1f1523212b385c61d1cd1e"
+  },
+  {
+    "path": "assets/handouts/H03.png",
+    "bytes": 4603669,
+    "sha256": "662758eacdd08c2ad4df54cfcd1f7f49054c1c4172b41ad9d4270adb3e8c625a"
+  },
+  {
+    "path": "assets/handouts/H04.png",
+    "bytes": 4586611,
+    "sha256": "115741ef27888807ba423e1b306ec4b8f9066b16f14ff2e9aaf3018c3bde7d0a"
+  },
+  {
+    "path": "assets/handouts/H05.png",
+    "bytes": 4587352,
+    "sha256": "b7fd2bedf31f9df8febfbfbb295b8b57baadc0b49a2d2dbbc9e34e829dae9388"
+  },
+  {
+    "path": "assets/handouts/H06.png",
+    "bytes": 4591747,
+    "sha256": "7cf86f7553d449ded87941f36cdb6d717f56537534bbb33d4044bfda301a698c"
+  },
+  {
+    "path": "assets/handouts/H07.png",
+    "bytes": 3926838,
+    "sha256": "b35d1dea08e4b2fd5154f48672ce57dc45419d2812557103f62a292d17bb7f2b"
+  },
+  {
+    "path": "assets/handouts/H08.png",
+    "bytes": 3866883,
+    "sha256": "c75e13493710f84d5d09caf867d4cd024e73c65b772112e9c3db53876b1d5a79"
+  },
+  {
+    "path": "assets/handouts/H09.png",
+    "bytes": 3398450,
+    "sha256": "c282648e1ebf279ba3e970cd6905959783b15e3c31352f3ed7e80702ce6f1d4c"
+  },
+  {
+    "path": "assets/handouts/H10.png",
+    "bytes": 4654565,
+    "sha256": "a08fdbbc9d69f545da39ab5570de99f2897ce26bf8db78852d9bec29865dc052"
+  },
+  {
+    "path": "assets/handouts/H11.png",
+    "bytes": 4586319,
+    "sha256": "6765c6dd5bcc0bffcc4784710439acb9f631e5c54746f6e6d52f7ec359bf69c8"
+  },
+  {
+    "path": "assets/handouts/H12.png",
+    "bytes": 4614409,
+    "sha256": "ebdd49b05fb3cad6a0111ddbf68e8fad0c66c73e18db1bce30132f080f8910da"
+  },
+  {
+    "path": "assets/maps/taberna.png",
+    "bytes": 3634230,
+    "sha256": "477a8133385cff0cf113407ae3f39ced7c38b1383da89635691971e635b0f501"
+  },
+  {
+    "path": "assets/maps/abrigo.png",
+    "bytes": 4004160,
+    "sha256": "ca3d86fbba7aa7a19fa34f2367c9b4ac7c95b0e46d556e2eb54aa8f08714e28a"
+  },
+  {
+    "path": "assets/maps/estrada.png",
+    "bytes": 4141576,
+    "sha256": "920aee6f77fca6b0137da1fedd8c486241c6237c0e93fc918a52019f67f59dce"
+  },
+  {
+    "path": "assets/maps/aranha.png",
+    "bytes": 4134163,
+    "sha256": "2c6bc94a356eae32719423a3a66ac9c2b0d71859e9d5d8fae7769e9f50231944"
+  },
+  {
+    "path": "assets/maps/acampamento.png",
+    "bytes": 4114428,
+    "sha256": "3a9e61de896cd9112a63a00d987a44fe4c409208ca87a456c3238d4e237e8249"
+  },
+  {
+    "path": "assets/maps/forte.png",
+    "bytes": 4254254,
+    "sha256": "2bd724d25472dc14a37a3e44eeb4867b3976e97a6b3d7cd7c195da580a5e845f"
+  },
+  {
+    "path": "assets/maps/forte_superior.png",
+    "bytes": 4119243,
+    "sha256": "e5f208242a6e4cda08d6953985cf7ee18813646093e8df53cfbcf2af4830eae8"
+  },
+  {
+    "path": "assets/maps/templo.png",
+    "bytes": 4465643,
+    "sha256": "c3a00c2bcb470653ce611482c433d12108ef5df9556356c9ba002072210b2783"
+  },
+  {
+    "path": "assets/maps/confronto.png",
+    "bytes": 3902061,
+    "sha256": "83a57e05782135e481ef644a4effabb11bcb8b30b2bfb7bc1127ed144efbb2dd"
+  },
+  {
+    "path": "assets/illustrations/scene-01.png",
+    "bytes": 3018292,
+    "sha256": "7f1e96dd5fd7abfa9932d811bbd4fe553976c58fb739dbf9da9c7e33957ccc91"
+  },
+  {
+    "path": "assets/illustrations/scene-02.png",
+    "bytes": 2990980,
+    "sha256": "02db81a2c8267b236b1d50672733c13131a837e71d52b517e46d59e483983245"
+  },
+  {
+    "path": "assets/illustrations/scene-03.png",
+    "bytes": 3164514,
+    "sha256": "b31871d6abd5e100e1489c05841c2595e2c33365fc5703e0881375da1ead67af"
+  },
+  {
+    "path": "assets/illustrations/scene-04.png",
+    "bytes": 2872781,
+    "sha256": "3f6b9ffedfa154cbdae6453e104db5def925539694fc8857ff063182357654e7"
+  },
+  {
+    "path": "assets/illustrations/scene-05.png",
+    "bytes": 3232236,
+    "sha256": "b2f3c638adebbb02cc3281efcdae2569e2f268a6217ed46c976995f29339771c"
+  },
+  {
+    "path": "assets/illustrations/scene-06.png",
+    "bytes": 3439574,
+    "sha256": "d16d5a96d6151537d8c70b760fd3df8a5a65ec591429133b5b16f51e147becb7"
+  },
+  {
+    "path": "assets/illustrations/scene-07.png",
+    "bytes": 2890209,
+    "sha256": "e36d5e898e1b8ca28df3d3220aa2913c2252139e2a96f31b894792ed36f6e305"
+  },
+  {
+    "path": "assets/illustrations/scene-08.png",
+    "bytes": 2722467,
+    "sha256": "459db6aae812517f5cb5d9d52965fee3080610c7e12b339b9fa28e10eebf17e3"
+  },
+  {
+    "path": "assets/illustrations/scene-09.png",
+    "bytes": 3067195,
+    "sha256": "0671884cea31cecb8ace67f558b0a96d6b2fe007fe8fc4b77a64a0bda95385f7"
+  },
+  {
+    "path": "assets/illustrations/scene-10.png",
+    "bytes": 2902597,
+    "sha256": "1362f47617e9da30b28b489fdaecb22cff7731c0fce0b76471ab9f5db560f0c2"
+  },
+  {
+    "path": "assets/illustrations/scene-11.png",
+    "bytes": 2812916,
+    "sha256": "1ddff09b8962042eee05244cbdfec65857b08514ef4d1f576de54e9d0c5829dc"
+  },
+  {
+    "path": "assets/illustrations/scene-12.png",
+    "bytes": 2750179,
+    "sha256": "b6f3a21ac02b7e4a775836a5db31072bd0c0a88944ae81f61c5101c17953ecbb"
+  },
+  {
+    "path": "assets/illustrations/scene-13.png",
+    "bytes": 2729875,
+    "sha256": "d1bdd8bbf26b9955db9292e1e4faa7381501c975cabd6b1c229402195914234c"
+  },
+  {
+    "path": "assets/illustrations/scene-14.png",
+    "bytes": 3220446,
+    "sha256": "c48a734ffe21b3803804031c901ca1ada0ab599c1bc4a000188c4e9e0e25cd2c"
+  },
+  {
+    "path": "docs/Guia_Mestre_Auditoria.pdf",
+    "bytes": 94404,
+    "sha256": "1ce254c909c4a4578cd62e19db1ee3526f58fe2fc07a6615d432ef54adf40ff9"
+  },
+  {
+    "path": "docs/elenco/Auditoria_Elenco.html",
+    "bytes": 79728,
+    "sha256": "2158f4c952aa0f83bc5c27e057ce052daedd7c7fb39f39c2f0e67d1075421834"
+  },
+  {
+    "path": "docs/elenco/Indice_Elenco.csv",
+    "bytes": 12678,
+    "sha256": "dd393a2c378c910f4f613f4035745c3675fc4bbcf644241caf3021549af3e01c"
+  },
+  {
+    "path": "docs/elenco/Validacao.json",
+    "bytes": 457,
+    "sha256": "3bc119ae1ec13c7c324963b3f8337902ad89ca78d997e07a7f83dc5e9417008d"
+  },
+  {
+    "path": "docs/elenco/Validacao_Codigo.json",
+    "bytes": 330,
+    "sha256": "a6bbba85d12db47deae71a9e72caa688b3ba5da22193338e823f108294c16e92"
+  },
+  {
+    "path": "assets/maps/subsolo.webp",
+    "bytes": 380298,
+    "sha256": "761946facff7a7600052b2c027c772efb019f1ed591300c210079e2a5ca80061"
+  },
+  {
+    "path": "assets/tokens/alina.webm",
+    "bytes": 425322,
+    "sha256": "d87194b2013b11e309751552a3a3f5a57fe6d5a5d37cd3cf30ad832dc9370967"
+  },
+  {
+    "path": "assets/tokens/aranha.webm",
+    "bytes": 1795273,
+    "sha256": "86d9ec01db9e382cdd925be8e6d82ea22d227062fcdd3d0f9c6c96ce983aff42"
+  },
+  {
+    "path": "assets/tokens/archedi.webm",
+    "bytes": 773762,
+    "sha256": "2a1eca361c173a5a97af9b1c4a0b2ed4e35f04c05b6b2041f84c955243fc83cc"
+  },
+  {
+    "path": "assets/tokens/argos.webm",
+    "bytes": 639346,
+    "sha256": "2fa76e892d3e70ee0a95eba7fa865dc78432372d6edf96fbd248d8bb27583669"
+  },
+  {
+    "path": "assets/tokens/arnolfo.webm",
+    "bytes": 560643,
+    "sha256": "f781612e959a27528b888cf56f0543f3d743061a5df1a8852ce14ce6c6395d3d"
+  },
+  {
+    "path": "assets/tokens/arruaceiro.webm",
+    "bytes": 704205,
+    "sha256": "88716bbddb25bce8c97bfea8fbf958cd97772720471fcda846f4bc1b03b85762"
+  },
+  {
+    "path": "assets/tokens/blataria.webm",
+    "bytes": 961071,
+    "sha256": "22d4fb392ff43ad066ec522274348bd8765b994390b8b9fd438e3f2afe90bf89"
+  },
+  {
+    "path": "assets/tokens/cassius.webm",
+    "bytes": 696694,
+    "sha256": "1886023c8c8eebaea269d0503b8768a86b781b527ac5c6357ebfdf3dd3330116"
+  },
+  {
+    "path": "assets/tokens/demonio_1.webm",
+    "bytes": 873542,
+    "sha256": "ccbd053cc8c70efc7f553b67e49d6e7e2f4e83a5bf0a4668fd8d6cab1554cb3a"
+  },
+  {
+    "path": "assets/tokens/demonio_3.webm",
+    "bytes": 1135930,
+    "sha256": "87e9d5de8b0697b2710ba514072586813c8080fe284eecdb5316dbe4c63136be"
+  },
+  {
+    "path": "assets/tokens/demonio_menor.webm",
+    "bytes": 1007226,
+    "sha256": "dfcb4574a0ec17239e0bde511b44bb75372962ec12cac7d38c18ba6d2e2aafbb"
+  },
+  {
+    "path": "assets/tokens/filho_barao.webm",
+    "bytes": 865061,
+    "sha256": "ad68cfa1cdfec46465658ccdacc20b2356570c024764a324cae05ea8fd3cad48"
+  },
+  {
+    "path": "assets/tokens/garbo.webm",
+    "bytes": 1113647,
+    "sha256": "7fb94879c5328ca8933439b6a6be8d0222f1ba113952d737b47e772e95eaaea2"
+  },
+  {
+    "path": "assets/tokens/grutal.webm",
+    "bytes": 809924,
+    "sha256": "15eb02fa71f9d50e2e6b50d0aa6776f84cc391f36b9815f0e170933db57b5c68"
+  },
+  {
+    "path": "assets/tokens/guarda_arqueiro.webm",
+    "bytes": 1031565,
+    "sha256": "b665c35c190d25bccf48833a58fef687bb088e3aa7870db7bc591174631b736c"
+  },
+  {
+    "path": "assets/tokens/guarda_espada.webm",
+    "bytes": 749487,
+    "sha256": "8e2afdd9db47f66461a2b2938238db336b7b70cbf5487c1ef53ef1b3e0434f5f"
+  },
+  {
+    "path": "assets/tokens/haroldo.webm",
+    "bytes": 632335,
+    "sha256": "aeac4c63448572d9014013d13999f487968099fba910de1e3f8b2e9cde0ecdb1"
+  },
+  {
+    "path": "assets/tokens/iriem.webm",
+    "bytes": 680303,
+    "sha256": "01046bb7459028238ab441319a973eeb19147ceab33f57991192d17b8d345f4c"
+  },
+  {
+    "path": "assets/tokens/jarede.webm",
+    "bytes": 646180,
+    "sha256": "8fe11d07b1bf7a190fd9d69478ecb5bee90a2807a262ed44635416b77f845075"
+  },
+  {
+    "path": "assets/tokens/leon.webm",
+    "bytes": 827841,
+    "sha256": "189c82a2141621cf0f8cd6cfb34f75657223fbf19030a32505da2adaa985be48"
+  },
+  {
+    "path": "assets/tokens/licanor.webm",
+    "bytes": 761875,
+    "sha256": "402e8ad395390e5316e4d9c2d4b506fc1911f4f94f4575b8534163e43765363b"
+  },
+  {
+    "path": "assets/tokens/lidienne.webm",
+    "bytes": 555539,
+    "sha256": "abeedc725d8174c5b4216100b21a39c8749ca36e2e979035e730f0cc73a0ffb5"
+  },
+  {
+    "path": "assets/tokens/lobo.webm",
+    "bytes": 453934,
+    "sha256": "31370e5ca4884dd8da30c61614a3a685e19278894a1b4f67613bf8f2291bc8d1"
+  },
+  {
+    "path": "assets/tokens/mana.webm",
+    "bytes": 448670,
+    "sha256": "aec8945cabccd472804cb0ca0c6163c4d5f6c4d6b20af3de1a0b417731c0d205"
+  },
+  {
+    "path": "assets/tokens/mariel.webm",
+    "bytes": 570337,
+    "sha256": "f502a6104e00a3b1ab77162631865dcb36c7a0981eda9263be13d68891aee371"
+  },
+  {
+    "path": "assets/tokens/ocultista.webm",
+    "bytes": 480377,
+    "sha256": "52807df62da8dd301f3658d8b4a99c55bec277b07c1f08a07fe22d5fef9a44b5"
+  },
+  {
+    "path": "assets/tokens/orco_arqueiro.webm",
+    "bytes": 1056233,
+    "sha256": "bcc8ec4a694477967ceb1b4c93b008221236ad05be6eaaca90b9392c98273aa2"
+  },
+  {
+    "path": "assets/tokens/orco_comum.webm",
+    "bytes": 630226,
+    "sha256": "9300f3fdd914a5fb771326f69abf3e6b6fde8f71cc2e0374b2d17acf714a45d8"
+  },
+  {
+    "path": "assets/tokens/orco_deposito.webm",
+    "bytes": 526910,
+    "sha256": "2045d109618ef3e683b5b52adb8282db130e05e8607f1e3192d7a84239a247d6"
+  },
+  {
+    "path": "assets/tokens/orco_forte_machado.webm",
+    "bytes": 791623,
+    "sha256": "87f3bfd9815c5c7769bb29fd806feb3ba5b6568d59b000139b301751c0dfe290"
+  },
+  {
+    "path": "assets/tokens/orco_lider.webm",
+    "bytes": 762211,
+    "sha256": "b2360da070c1540d4d520a7eceb34352e6a586b6b6c7e32b47d0c0e5bd01f84b"
+  },
+  {
+    "path": "assets/tokens/priamo.webm",
+    "bytes": 649961,
+    "sha256": "59f2f787ea9cc6113ed8c45d87c0657c554f0358acf1ef6efa2e4a028f906430"
+  },
+  {
+    "path": "assets/tokens/raste.webm",
+    "bytes": 876473,
+    "sha256": "dbade409d44ce2638337ebd701fd8ef5265ced7df0fe7513735fc13f4939b35b"
+  },
+  {
+    "path": "assets/tokens/rimbard.webm",
+    "bytes": 495589,
+    "sha256": "86aadb7ae2ceb74b5c14454c185ebc7e0d0ac01ed5de8b0e4b81d620a8431a45"
+  },
+  {
+    "path": "assets/tokens/rosiem.webm",
+    "bytes": 690090,
+    "sha256": "ecd2ad88174c5d9a4b5eaf5aa5d6fc575929f8aa38d7965360c83a2ebd749672"
+  },
+  {
+    "path": "assets/tokens/subchefe.webm",
+    "bytes": 530292,
+    "sha256": "b123152626c452866ebcb484f92b4146ff693b26fcc0a5dc24c3a51daa915b6e"
+  },
+  {
+    "path": "assets/tokens/tarislar.webm",
+    "bytes": 660920,
+    "sha256": "84eec00a36b0af43f9abf5e402a82f4f1a880f9f5f26b80b52fa4001c53f6829"
+  },
+  {
+    "path": "assets/theatre/alina.webm",
+    "bytes": 1188451,
+    "sha256": "06a82ff975761dcd29d6a55b7bfb614138098452e06f19ca1c96a4b79a326541"
+  },
+  {
+    "path": "assets/theatre/archedi.webm",
+    "bytes": 1185108,
+    "sha256": "4b59c9267af00d4dd2a37d5d14a4abc0e100cdb5f6112a6ad805d45c0046f414"
+  },
+  {
+    "path": "assets/theatre/argos.webm",
+    "bytes": 1074757,
+    "sha256": "836536c374b998b4672ca99a77c2199484bfe0ef8955482c87837fe237c3799b"
+  },
+  {
+    "path": "assets/theatre/arnolfo.webm",
+    "bytes": 1596473,
+    "sha256": "569c9609b67e0661a4756da6ea69de3dad4da259a3abfda69e33dc7628299856"
+  },
+  {
+    "path": "assets/theatre/cassius.webm",
+    "bytes": 1306763,
+    "sha256": "324b9e18daa422a82974c7387db7a71b69118cce051c7a61ab06a09960db6e7c"
+  },
+  {
+    "path": "assets/theatre/demonio_1.webm",
+    "bytes": 1488998,
+    "sha256": "d54ec55e1876ee5b75184ee1fc6334935dcf85193f7c074ad166db1a1ce2e59c"
+  },
+  {
+    "path": "assets/theatre/demonio_3.webm",
+    "bytes": 2393117,
+    "sha256": "bd8a459b89b9ea62a04e94d52e87128aa7add04f041401220c489d2834af3f15"
+  },
+  {
+    "path": "assets/theatre/demonio_menor.webm",
+    "bytes": 1940448,
+    "sha256": "2321bcc8a3ab2a0c450cbd080d68415473c6b86ecea0b12b83a69267236a3f43"
+  },
+  {
+    "path": "assets/theatre/filho_barao.webm",
+    "bytes": 1680074,
+    "sha256": "e5595ca0f44ca66471cc8a6f087429f22c40b8a78e7f778edce1fa255258fd07"
+  },
+  {
+    "path": "assets/theatre/garbo.webm",
+    "bytes": 1572610,
+    "sha256": "3aa0996d5d260c3cd91b11da41eae84e007b55698b46d88baf39d54ce7abcd0e"
+  },
+  {
+    "path": "assets/theatre/grutal.webm",
+    "bytes": 1808499,
+    "sha256": "f02c6b92f50ce1ff4efe0d138016fb27cfa0825fa686a28010c940e8444561cb"
+  },
+  {
+    "path": "assets/theatre/haroldo.webm",
+    "bytes": 1285829,
+    "sha256": "7189793c0ab44f58a955dedf5db633a653d9b1e9e633bb71fbfb6ee0ff170f2f"
+  },
+  {
+    "path": "assets/theatre/iriem.webm",
+    "bytes": 1109412,
+    "sha256": "2a1a13d0fcf69fafe4075bd7ac755c6a6b382d1e0f19ad90d148681ed8eda95a"
+  },
+  {
+    "path": "assets/theatre/jarede.webm",
+    "bytes": 823871,
+    "sha256": "1ac1d89f93d119c9023a496f90c93f7f65341ea7e2662b5ea6e1228a56987535"
+  },
+  {
+    "path": "assets/theatre/leon.webm",
+    "bytes": 1817903,
+    "sha256": "7e8c594e2a646ad9a65f0e038dfdc2ec737985009e7244e00b82f2cc0451380c"
+  },
+  {
+    "path": "assets/theatre/licanor.webm",
+    "bytes": 1321638,
+    "sha256": "06dc19cc1e55f4c23f7dd51dbdbf8b371d92b22b1f0969aa91df3a1bce32cc62"
+  },
+  {
+    "path": "assets/theatre/lidienne.webm",
+    "bytes": 1082283,
+    "sha256": "8b2877181ded23d5484934295199f697a2ff3bedf1a7c512422b5ed202df8e6d"
+  },
+  {
+    "path": "assets/theatre/mana.webm",
+    "bytes": 1192950,
+    "sha256": "95e24f7a6d56539d0f415b932768f7ee599eca539e6e8cb51dddb744da86404c"
+  },
+  {
+    "path": "assets/theatre/mariel.webm",
+    "bytes": 1027682,
+    "sha256": "b7a2d6bd61e6c21f805edf1180632ad00fcf6133a0930f9706d1240184cae7e3"
+  },
+  {
+    "path": "assets/theatre/ocultista.webm",
+    "bytes": 890577,
+    "sha256": "11e67024e237a8043079cc15e92ed4be2a43ca7940980eefac35e5b89838f2d5"
+  },
+  {
+    "path": "assets/theatre/orco_deposito.webm",
+    "bytes": 1129179,
+    "sha256": "34536dbc45106e5dea6f7b0569fc6ca8e7f9232ec200370cf9ad9854fc1c265f"
+  },
+  {
+    "path": "assets/theatre/priamo.webm",
+    "bytes": 1024952,
+    "sha256": "21763f63ddf013efdc826192951534263b0ed12ad032ab7c7110979643d1bd7d"
+  },
+  {
+    "path": "assets/theatre/raste.webm",
+    "bytes": 1375627,
+    "sha256": "58c528c9bb9db9b5cf6744874ea2f8fcc2e69c2c9ed1e4a90eb3f22eb12e5828"
+  },
+  {
+    "path": "assets/theatre/rimbard.webm",
+    "bytes": 1057906,
+    "sha256": "80c93d1c5c042c6a53e3d80c162907c886a71a616f5a1ae955c83412eb866fce"
+  },
+  {
+    "path": "assets/theatre/rosiem.webm",
+    "bytes": 1401447,
+    "sha256": "0fe4e013d463c19dcd77b1817682bd6fac4131c58777630e744b8e6a8b282393"
+  },
+  {
+    "path": "assets/theatre/subchefe.webm",
+    "bytes": 1203848,
+    "sha256": "d952b7259458a9f3b73ee4026326e7f6ab1a26cd8a5fa4de5fc4a06887c81beb"
+  },
+  {
+    "path": "assets/theatre/tarislar.webm",
+    "bytes": 1574602,
+    "sha256": "ab6dbae0dae61266e50d6c628c06883ab7559fa26f30d2498b1cba95b0a8471f"
+  },
+  {
+    "path": "assets/portraits/alina.webp",
+    "bytes": 133488,
+    "sha256": "4ec672ee95cce997ca506b9b203a27b5c9ae875b8c28c0fd039d69432bac342e"
+  },
+  {
+    "path": "assets/portraits/archedi.webp",
+    "bytes": 117098,
+    "sha256": "15bef575437221d787b8b95aa20ad3daa3c2e0750d72b165670217f261a5dc1f"
+  },
+  {
+    "path": "assets/portraits/argos.webp",
+    "bytes": 107984,
+    "sha256": "87c3bf0a40dd35c6239202cb953604d276c2f863b4065ea64dbe1186ef9c6135"
+  },
+  {
+    "path": "assets/portraits/arnolfo.webp",
+    "bytes": 198526,
+    "sha256": "d61be21a5ddba5edf106de1c800496be60f13a0b2b173543f3c0fa64f8a81872"
+  },
+  {
+    "path": "assets/portraits/cassius.webp",
+    "bytes": 143064,
+    "sha256": "11d1f66ac28882c8bd0d589632d09cef5d9b720b536f7d30fda76fb940acb87a"
+  },
+  {
+    "path": "assets/portraits/demonio_1.webp",
+    "bytes": 136244,
+    "sha256": "17247f6ab207f948c774b57cc937b026c8b6f039301b766cfc5eaa970f3a1875"
+  },
+  {
+    "path": "assets/portraits/demonio_3.webp",
+    "bytes": 252930,
+    "sha256": "fe595d0b72fb679fe5adb75e6f8af580c5aace737221d22ce7762678e0f89f0f"
+  },
+  {
+    "path": "assets/portraits/demonio_menor.webp",
+    "bytes": 185938,
+    "sha256": "b9e3f73a5386c0b48738b4fea8de846ea5bec6e7881c3fd208458afdf38af8ca"
+  },
+  {
+    "path": "assets/portraits/filho_barao.webp",
+    "bytes": 154706,
+    "sha256": "5459acc4f8f1927f64303abc4f7d2e7dda1f6068ecb08a9afaf0e293205d6ec1"
+  },
+  {
+    "path": "assets/portraits/garbo.webp",
+    "bytes": 183360,
+    "sha256": "71ee1047d6f5d47b6ceee784790f356951e225797a86e05be2a5f8e26bb634ac"
+  },
+  {
+    "path": "assets/portraits/grutal.webp",
+    "bytes": 197148,
+    "sha256": "115c55077dc12aabcbf74c0086e82329e3c44b775fd237cfeba04a5011d25055"
+  },
+  {
+    "path": "assets/portraits/haroldo.webp",
+    "bytes": 134332,
+    "sha256": "0f234c531195596e19b8f5787d79a6f0c67bc1b534774c9f4275c496c6d18efb"
+  },
+  {
+    "path": "assets/portraits/iriem.webp",
+    "bytes": 130098,
+    "sha256": "050b069ec8d6cd97e1cda8020d9f7d85ed964c1e20ace1a2e675968e9092a1c2"
+  },
+  {
+    "path": "assets/portraits/jarede.webp",
+    "bytes": 115142,
+    "sha256": "4fc735dd48573f716a6a495a26e1421c94601a38cd487295e37da8ba1d54a296"
+  },
+  {
+    "path": "assets/portraits/leon.webp",
+    "bytes": 167766,
+    "sha256": "b45150636a16b0b774f95e2a4c0de77ca02518fc9c3bfe89a3deab8b565a28aa"
+  },
+  {
+    "path": "assets/portraits/licanor.webp",
+    "bytes": 180496,
+    "sha256": "d4dfdda2a47802d31146e409586c320b6396bb682bebf3a6c4273679d66ecb11"
+  },
+  {
+    "path": "assets/portraits/lidienne.webp",
+    "bytes": 154344,
+    "sha256": "d780caa970ec326eaf695f6818b6f29ef077df19c0c0ffbfa6e9c21159facac4"
+  },
+  {
+    "path": "assets/portraits/mana.webp",
+    "bytes": 122336,
+    "sha256": "dbb475083b7e8ff0e8d089614092ae5abac3a9251fca8c114f147f6107242829"
+  },
+  {
+    "path": "assets/portraits/mariel.webp",
+    "bytes": 118780,
+    "sha256": "5e7e32a1c571ebaccd62c38c09c65907648c86d7472fb8fb0ce1b9195b07a158"
+  },
+  {
+    "path": "assets/portraits/ocultista.webp",
+    "bytes": 121234,
+    "sha256": "fea306c9c5e8daf086904de227ffec19cce8091de97dca9009b79ca35d228280"
+  },
+  {
+    "path": "assets/portraits/orco_deposito.webp",
+    "bytes": 131248,
+    "sha256": "f859b8759519de376ed20edb2198820bbd144a6d4642b099c18a4db90b4fec82"
+  },
+  {
+    "path": "assets/portraits/priamo.webp",
+    "bytes": 128046,
+    "sha256": "2f5fa715bb839e88a3050dd7ebcae7b1d71f9b24e27667b9b7bc546176815454"
+  },
+  {
+    "path": "assets/portraits/raste.webp",
+    "bytes": 136826,
+    "sha256": "96c40eddbe2a9f8343f18830cbb2b948cf67fa9c0d92ec5c814ee029efdcdd51"
+  },
+  {
+    "path": "assets/portraits/rimbard.webp",
+    "bytes": 156718,
+    "sha256": "f1af529c03ca3543a9fa35bfe9a367dc510c14abf6302e0843ddc742db1ef20a"
+  },
+  {
+    "path": "assets/portraits/rosiem.webp",
+    "bytes": 155148,
+    "sha256": "08dfbd7d54dd18034b13a45387303bd94ad6577009ad8444004352e14a4dbf3b"
+  },
+  {
+    "path": "assets/portraits/subchefe.webp",
+    "bytes": 149370,
+    "sha256": "20d44f1f69bd38fdb69a7a1a1a2d9dcfe16a69fb5c8101b5cd1692a17a199fa0"
+  },
+  {
+    "path": "assets/portraits/tarislar.webp",
+    "bytes": 126308,
+    "sha256": "63db926cf9a9d30affd916c0980e67b8d04d83d6de80365d45285594273ff4d1"
+  },
+  {
+    "path": "assets/maps/subsolo-vertical.png",
+    "bytes": 3525075,
+    "sha256": "a359059eadf78eb21be86b1520813d4059204554e3698feb0b173b9b94a029df"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "_id": "7004b05669709d53",
+  "name": "H01 · Rascunho de Jarede",
+  "pages": [
+    {
+      "_id": "03428be71749f2fc",
+      "name": "Rascunho de Jarede",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/H01.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "c2e795134a70684f",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3200000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "H01",
+      "stage": "preparation"
+    }
+  }
+}

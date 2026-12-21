@@ -1,0 +1,24 @@
+{
+  "_id": "e968465c650916b3",
+  "name": "Relíquia de aprisionamento",
+  "type": "Pertence",
+  "img": "modules/tagmar-templo-casamento/assets/handouts/C07.png",
+  "folder": "09e14d52ed004f7e",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "quant": 1,
+    "peso": 0,
+    "preco": "",
+    "inTransport": false,
+    "descricao": "<p><strong>Ficha visual. Sem efeitos automáticos ou estatísticas de equipamento acrescentadas.</strong></p><p><img src=\"modules/tagmar-templo-casamento/assets/handouts/C07.png\" alt=\"Relíquia de aprisionamento\"></p>"
+  },
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C07",
+      "visualOnly": true
+    }
+  },
+  "effects": []
+}

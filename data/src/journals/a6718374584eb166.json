@@ -1,0 +1,31 @@
+{
+  "_id": "a6718374584eb166",
+  "name": "Lanterna prateada na biblioteca abandonada",
+  "pages": [
+    {
+      "_id": "b4723b922fc2dba2",
+      "name": "Lanterna prateada na biblioteca abandonada",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/illustrations/scene-11.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "0b9427d541bc09ca",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 5500000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "illustration:11",
+      "stage": "preparation"
+    }
+  }
+}

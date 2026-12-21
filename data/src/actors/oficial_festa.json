@@ -1,0 +1,44 @@
+{
+  "name": "Oficial do Exército Real",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Oficial do Exército Real",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9186cd56ff841f6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Oficial do Exército Real</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Convidado da festa em homenagem à filha de Arnolfo. Os oficiais e vários anões estão na sala reservada quando os arruaceiros chegam. A confusão pode atraí-los para expulsar os invasores.</p><p>Argos é o oficial identificado pelo nome no salão principal; este registro representa os demais.</p><h3>Observações do mestre</h3><p>Sem posto individual, armas ou números publicados.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 6–7.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "oficial_festa",
+      "grupo": "04_Coadjuvantes",
+      "status": "somente_biografia",
+      "fonte": "pp. 6–7",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "oficial_festa",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "27c4b2f80142fa2c"
+}

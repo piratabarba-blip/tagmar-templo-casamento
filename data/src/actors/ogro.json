@@ -1,0 +1,44 @@
+{
+  "name": "Ogro da tribo",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Ogro da tribo",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9186cd56ff841f6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Ogro da tribo</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Um dos quinze ogros que se juntaram à tribo orca. Sua presença aparece nas informações que podem ser obtidas com Grutal, que mente ao elevar o número para cerca de oitenta.</p><p>Não existe um encontro detalhado com ogros nem uma ficha deles na tabela desta aventura.</p><h3>Observações do mestre</h3><p>Sem estatísticas importadas de outro bestiário; ator apenas para referência e eventual expansão.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 12.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "ogro",
+      "grupo": "04_Coadjuvantes",
+      "status": "somente_biografia",
+      "fonte": "p. 12",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "ogro",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "6cbfeec4c63ea40b"
+}

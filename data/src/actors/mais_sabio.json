@@ -1,0 +1,44 @@
+{
+  "name": "O Mais Sábio",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "O Mais Sábio",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9afd7d75045774e9",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>O Mais Sábio</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Figura histórica decisiva para a vitória contra os demonistas Bankdis no Terceiro Ciclo. Jarede conta que seus planos mudaram o destino dos povos livres, embora pouco se saiba sobre ele.</p><p>O diário do grão-mestre agradece seus conselhos na criação dos cinco objetos sagrados. Uma tradição sobre o Livro das Revelações afirma que a obra deveria ter sido entregue a ele para a guerra, mas o apêndice apresenta isso como teoria de origem.</p><h3>Observações do mestre</h3><p>Não foi criado como um PNJ de combate ou como identidade secreta de outro personagem.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 20, 40–41 e 44.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "mais_sabio",
+      "grupo": "05_Historicos_e_mencoes",
+      "status": "somente_biografia",
+      "fonte": "pp. 20, 40–41 e 44",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "mais_sabio",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "faa0f2a315d901e1"
+}

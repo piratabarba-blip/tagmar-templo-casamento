@@ -1,0 +1,24 @@
+{
+  "_id": "6124176fd74d7475",
+  "name": "Livro de capa negra",
+  "type": "Pertence",
+  "img": "modules/tagmar-templo-casamento/assets/handouts/C05.png",
+  "folder": "09e14d52ed004f7e",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "quant": 1,
+    "peso": 0,
+    "preco": "",
+    "inTransport": false,
+    "descricao": "<p><strong>Ficha visual. Sem efeitos automáticos ou estatísticas de equipamento acrescentadas.</strong></p><p><img src=\"modules/tagmar-templo-casamento/assets/handouts/C05.png\" alt=\"Livro de capa negra\"></p>"
+  },
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C05",
+      "visualOnly": true
+    }
+  },
+  "effects": []
+}

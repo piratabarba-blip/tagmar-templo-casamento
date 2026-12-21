@@ -1,0 +1,47 @@
+{
+  "name": "Jarede Tamuz",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/jarede.webp",
+  "prototypeToken": {
+    "name": "Jarede Tamuz",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/jarede.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Jarede Tamuz</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Pesquisador, colecionador de livros antigos e mago de um Colégio a ser escolhido pelo mestre. Parece ter entre trinta e trinta e cinco anos; é alto, magro, de olhos grandes e cabelos penteados para trás. Também aparece grafado como Jered.</p><p>Financia a recuperação de manuscritos e explica a história dos Templos de Todos os Deuses e da guerra contra os Bankdis. Oferece duas moedas de ouro por aventureiro, podendo chegar a três por negociação. Ao retorno examina os achados, registra os relatos e paga o combinado; o Livro das Revelações pode ficar com o grupo.</p><h3>Observações do mestre</h3><p>Colégio, estágio atual, magias e atributos não publicados. Não é apresentado como traidor; não confundir com o ocultista morto na biblioteca.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 16, 18–22 e 43.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "jarede",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "pp. 16, 18–22 e 43",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "jarede",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/jarede.webm"
+    }
+  },
+  "_id": "9bc6f79cb04435c7"
+}

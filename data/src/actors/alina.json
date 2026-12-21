@@ -1,0 +1,48 @@
+{
+  "name": "Alina",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/alina.webp",
+  "prototypeToken": {
+    "name": "Alina",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/alina.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Alina</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Irmã mais nova de Rosiem e filha de Arnolfo. Tem 17 anos e participa da festa de despedida no Barril de Cedro. O texto oferece interações sociais com os convidados e a possibilidade de Arnolfo reagir aos acontecimentos envolvendo sua filha.</p><h3>Observações do mestre</h3><p>Idade publicada: 17 anos. Sem atributos, profissão ou equipamento de combate definidos.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 6.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>",
+    "idade": 17
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "alina",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "p. 6",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "alina",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/alina.webm"
+    }
+  },
+  "_id": "4cccb8a2468662db"
+}

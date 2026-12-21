@@ -1,0 +1,24 @@
+{
+  "_id": "0c1598a22b0cc045",
+  "name": "Quatro anéis de ouro",
+  "type": "Pertence",
+  "img": "modules/tagmar-templo-casamento/assets/handouts/C17.png",
+  "folder": "09e14d52ed004f7e",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "quant": 1,
+    "peso": 0,
+    "preco": "",
+    "inTransport": false,
+    "descricao": "<p><strong>Ficha visual. Sem efeitos automáticos ou estatísticas de equipamento acrescentadas.</strong></p><p><img src=\"modules/tagmar-templo-casamento/assets/handouts/C17.png\" alt=\"Quatro anéis de ouro\"></p>"
+  },
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C17",
+      "visualOnly": true
+    }
+  },
+  "effects": []
+}

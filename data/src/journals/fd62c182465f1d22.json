@@ -1,0 +1,35 @@
+{
+  "_id": "fd62c182465f1d22",
+  "name": "01 · Consulta rápida — resumo da aventura",
+  "folder": "23ff13ed8854299e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": -100000,
+  "pages": [
+    {
+      "_id": "5f0ad053447f2ed4",
+      "name": "Consulta rápida",
+      "type": "text",
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Somente para o mestre.</strong> @UUID[JournalEntry.536dc6bfbaebaa91]{Abrir a sequência completa}</p><table><thead><tr><th>Momento</th><th>Essencial</th><th>Página do guia</th></tr></thead><tbody><tr><td>Festa</td><td>22h: dez arruaceiros. Persuasão ou duelo; Argos pede contenção.</td><td>02</td></tr><tr><td>Escolta</td><td>Dez dias previstos. No nono: rastros, tempestade, abrigo e caminho desviado.</td><td>03</td></tr><tr><td>Portão do forte</td><td>Cinco orcos. Aproximação furtiva ou alarme. Derrota pode levar à prisão.</td><td>04</td></tr><tr><td>Interior e resgate</td><td>Exploração livre; sinos na escada; Tarislar preso; soldado da solitária precisa de cuidados.</td><td>05–06</td></tr><tr><td>Ilha opcional</td><td>Corda, água fria e trecho submerso. Filho do Barão = zumbi com 15 EH. Restam dez MO e o anel.</td><td>07</td></tr><tr><td>Casamento</td><td>Arnolfo chega atrasado. Festa ao escurecer do dia seguinte; 1 MO em bens por escoltante.</td><td>08</td></tr><tr><td>Léon e Jarede</td><td>Dois dias após o casamento: convite. Espionar os orcos e buscar desaparecidos; livros são a missão adicional.</td><td>09</td></tr><tr><td>Partida ao templo</td><td>Iniciar relógio de dias. Príamo, H01 e H02; provisões de três ou cinco dias conforme negociação.</td><td>10</td></tr><tr><td>Rota</td><td>Estrada OU atalho. Estrada: lobos/patrulhas; atalho: demora e aranha. Não juntar as duas rotas.</td><td>11</td></tr><tr><td>Montanha</td><td>Príamo fica com carroça e animais. Navegação, provisões e cordas cortadas como pista.</td><td>12</td></tr><tr><td>Pátio</td><td>Seis orcos exaustos, sem EH. Investigar colunas: faltam Maira, Cruine e Crezir.</td><td>13</td></tr><tr><td>Antecâmara</td><td>Abrir a passagem para a nave fecha a entrada anterior. Preservar mecanismo e buscar a alavanca.</td><td>14</td></tr><tr><td>Porta da nave</td><td>Ordem da solução: Maira → Cruine → Crezir. Salas laterais em ordem livre.</td><td>15</td></tr><tr><td>Lidienne</td><td>Encontrada até o quinto dia: viva, requer estabilização. Depois do quinto: morta. Iriem já morreu.</td><td>16</td></tr><tr><td>Biblioteca</td><td>Dois Menores; sobrevivente foge se o outro morrer. Lamparina e ritual não revelam toda a verdade.</td><td>17</td></tr><tr><td>Licanor</td><td>Fantasma visto por um personagem; não hostil por padrão. Blatárias são encontro ajustável.</td><td>18</td></tr><tr><td>Arca</td><td>Livro das Revelações FORA. Chaves 3, 7 e 11, em qualquer tranca. Diário negro DENTRO.</td><td>19</td></tr><tr><td>Volta e Garbo</td><td>Escada orca → orcos caídos → sangue → caverna. Demônios chegam durante o relato.</td><td>20</td></tr><tr><td>Confronto</td><td>Recusa: Menor + Tipo I primeiro; Tipo III depois, já enfraquecido. Hálito do Tipo I: quatro rodadas.</td><td>21</td></tr><tr><td>Entrega do diário</td><td>Tipo I liberta o Tipo III em uma rodada. Ramo de alto risco; perfil pleno precisa ser preparado.</td><td>21</td></tr><tr><td>Encerramento</td><td>Mina → Príamo em duas ou três horas → forte. Relatos, sobreviventes e pagamento acordado.</td><td>22</td></tr></tbody></table><p><strong>Não esquecer:</strong> Licanor ≠ zumbi da ilha; diário negro ≠ Livro das Revelações; o livro mágico só tem três folhas; 47 NPCs não têm bloco completo. Não há traidor canônico entre os ganchos. O mapa do subsolo está em revisão; a configuração das cenas ainda está pendente.</p><hr><p><small>Referência: O Templo e o Casamento, revisão 2, Projeto Tagmar, pp. 3–44 (numeração impressa; no PDF a página é uma posição adiante). Adaptação para o mestre, com spoilers.</small></p>"
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "consulta-rapida",
+      "sourceChecked": true,
+      "privateGM": true
+    }
+  }
+}

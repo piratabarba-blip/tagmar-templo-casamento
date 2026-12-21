@@ -1,0 +1,31 @@
+{
+  "_id": "ed603a6a5da25360",
+  "name": "C06 · Lamparina retorcida",
+  "pages": [
+    {
+      "_id": "04673765fb505bd1",
+      "name": "Lamparina retorcida",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C06.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1300000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C06",
+      "stage": "preparation"
+    }
+  }
+}

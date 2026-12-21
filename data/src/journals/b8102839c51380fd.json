@@ -1,0 +1,31 @@
+{
+  "_id": "b8102839c51380fd",
+  "name": "C07 · Relíquia de aprisionamento",
+  "pages": [
+    {
+      "_id": "48856f9eb3b42ee0",
+      "name": "Relíquia de aprisionamento",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C07.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1400000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C07",
+      "stage": "preparation"
+    }
+  }
+}

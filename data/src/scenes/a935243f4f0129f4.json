@@ -1,0 +1,4003 @@
+{
+  "_id": "a935243f4f0129f4",
+  "name": "06 · Forte com ponte — nível principal",
+  "folder": "64ed152b8f3c0b58",
+  "active": false,
+  "navigation": false,
+  "ownership": {
+    "default": 0
+  },
+  "width": 5322,
+  "height": 2661,
+  "padding": 0,
+  "grid": {
+    "type": 0,
+    "size": 60,
+    "distance": 1,
+    "units": "m"
+  },
+  "tokenVision": true,
+  "levels": [
+    {
+      "_id": "1f1019e36ef47a76",
+      "name": "Planta",
+      "background": {
+        "src": "modules/tagmar-templo-casamento/assets/maps/forte.png"
+      },
+      "sort": 0
+    }
+  ],
+  "initialLevel": "1f1019e36ef47a76",
+  "walls": [
+    {
+      "_id": "d7085c297e4c89fe",
+      "c": [
+        0,
+        2118,
+        156,
+        1902
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "9ed35f7e1da94eed",
+      "c": [
+        96,
+        1482,
+        156,
+        1902
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "cdeb2dc6edf0384c",
+      "c": [
+        96,
+        1482,
+        132,
+        852
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "613ed69979e3a3dd",
+      "c": [
+        132,
+        852,
+        258,
+        732
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "fedbb4979cd561d0",
+      "c": [
+        258,
+        732,
+        702,
+        588
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "026e54994fdd6a5f",
+      "c": [
+        702,
+        588,
+        1086,
+        726
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "97449bcc4efc5736",
+      "c": [
+        1086,
+        726,
+        1164,
+        822
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "a2f2c81aa2b168aa",
+      "c": [
+        1122,
+        1134,
+        1164,
+        822
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "1d26d509ef5be040",
+      "c": [
+        1122,
+        1134,
+        2412,
+        1134
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "rail",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "157d07b99eaa015a",
+      "c": [
+        1116,
+        1338,
+        2406,
+        1338
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "rail",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "6adae4e0020a5219",
+      "c": [
+        1116,
+        1338,
+        1134,
+        1542
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "849542affd67a232",
+      "c": [
+        498,
+        1998,
+        534,
+        2100
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "cf228e68720f7119",
+      "c": [
+        306,
+        2502,
+        534,
+        2100
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "ad9af6e6a6d93a56",
+      "c": [
+        264,
+        2658,
+        306,
+        2502
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "13af6af16ada9be1",
+      "c": [
+        288,
+        1794,
+        288,
+        1896
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "rail",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "dd477b2dbae3a791",
+      "c": [
+        288,
+        1896,
+        342,
+        1896
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "rail",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "8a2625edbcd3dce6",
+      "c": [
+        342,
+        1896,
+        420,
+        1896
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 1,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": "Portão avariado"
+        }
+      }
+    },
+    {
+      "_id": "cd970ae467f94bc1",
+      "c": [
+        420,
+        1896,
+        498,
+        1896
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "rail",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "de061e4d4612253f",
+      "c": [
+        156,
+        1902,
+        288,
+        1896
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "eee08cca791595c6",
+      "c": [
+        120,
+        1314,
+        288,
+        1314
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "5ad5d433d4534635",
+      "c": [
+        288,
+        1314,
+        288,
+        1416
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "b580dcaa9c6e5345",
+      "c": [
+        288,
+        1416,
+        288,
+        1494
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "734da853f2555ffe",
+      "c": [
+        288,
+        1494,
+        288,
+        1794
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "03b6c1770849b019",
+      "c": [
+        498,
+        1770,
+        498,
+        1896
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "bb2f2d18beaa24b8",
+      "c": [
+        498,
+        1896,
+        498,
+        1998
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "8b1e542a0a113e5c",
+      "c": [
+        498,
+        1998,
+        1134,
+        1998
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "d939421cee0acfb4",
+      "c": [
+        1134,
+        1542,
+        1134,
+        1998
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "79baf81aad10b419",
+      "c": [
+        510,
+        1542,
+        1134,
+        1542
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "437cd17b021d5eea",
+      "c": [
+        498,
+        1668,
+        510,
+        1542
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "6b8b17b636ceb0e3",
+      "c": [
+        498,
+        1668,
+        498,
+        1770
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "0ac0d8199414ab29",
+      "c": [
+        456,
+        870,
+        630,
+        798
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "2c2314c80ba49d85",
+      "c": [
+        630,
+        798,
+        690,
+        906
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "a90805caa86c1e3e",
+      "c": [
+        516,
+        1014,
+        690,
+        906
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "186c7b808d266565",
+      "c": [
+        456,
+        870,
+        516,
+        1014
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "18b0cd8eb0576bfc",
+      "c": [
+        2412,
+        1134,
+        2466,
+        1134
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "61dab6691a78dd0b",
+      "c": [
+        2466,
+        1134,
+        2580,
+        1134
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 1,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "62ef47394949e0e5",
+      "c": [
+        2580,
+        1134,
+        2628,
+        1134
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "b6898c63333c1765",
+      "c": [
+        2406,
+        1338,
+        2466,
+        1338
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "0b4781023cdec0d3",
+      "c": [
+        2466,
+        1338,
+        2574,
+        1338
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 1,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "63610baba1beb3fa",
+      "c": [
+        2574,
+        1338,
+        2622,
+        1338
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "7c5286bb991f2e0e",
+      "c": [
+        2406,
+        1020,
+        2412,
+        1134
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "50a1916b46415208",
+      "c": [
+        2346,
+        924,
+        2406,
+        1020
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "5c6ec3decea24cf4",
+      "c": [
+        2346,
+        924,
+        2376,
+        798
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "6a6f1497087c3af6",
+      "c": [
+        2376,
+        798,
+        2466,
+        726
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "0688292cc14d4fc2",
+      "c": [
+        2466,
+        726,
+        2502,
+        726
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "9e709d20a006bbed",
+      "c": [
+        2502,
+        726,
+        2580,
+        726
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "854aaf455a53edb2",
+      "c": [
+        2580,
+        726,
+        2676,
+        804
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "d79183d71fb638c0",
+      "c": [
+        2676,
+        804,
+        2682,
+        936
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "317cada8af5f0dc7",
+      "c": [
+        2622,
+        1026,
+        2682,
+        936
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "1ca28b4d3e3e32e8",
+      "c": [
+        2622,
+        1026,
+        2628,
+        1134
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "192f08af5e7f0877",
+      "c": [
+        2340,
+        1410,
+        2406,
+        1338
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "24eecabae9b38318",
+      "c": [
+        2340,
+        1410,
+        2352,
+        1524
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "58eeea243a8eff88",
+      "c": [
+        2352,
+        1524,
+        2442,
+        1602
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "cc67a92fe64dedbe",
+      "c": [
+        2442,
+        1602,
+        2562,
+        1620
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "9e3e714802364c35",
+      "c": [
+        2562,
+        1620,
+        2670,
+        1548
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "f804128789540f73",
+      "c": [
+        2670,
+        1548,
+        2682,
+        1422
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "eea7f094dd214b34",
+      "c": [
+        2622,
+        1338,
+        2682,
+        1422
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "ed56486b9d3f341b",
+      "c": [
+        2622,
+        1338,
+        2628,
+        1134
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 1,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": "Pátio"
+        }
+      }
+    },
+    {
+      "_id": "20811c2a43c3b8ad",
+      "c": [
+        2502,
+        726,
+        2616,
+        534
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "1adecc33a56acd38",
+      "c": [
+        2616,
+        534,
+        2838,
+        402
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "94fac23053ea4bce",
+      "c": [
+        2838,
+        402,
+        3216,
+        258
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "e9dcedc60bb73e78",
+      "c": [
+        3216,
+        258,
+        3546,
+        192
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "27adcc95ea1dd45f",
+      "c": [
+        3546,
+        192,
+        3846,
+        234
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "6170180777f9fa4f",
+      "c": [
+        3846,
+        234,
+        4086,
+        378
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "d4ceacb4aa87fb30",
+      "c": [
+        4086,
+        378,
+        4194,
+        414
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "501dc0e6eed682da",
+      "c": [
+        2538,
+        1614,
+        2628,
+        1824
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "8a57766f915b10c1",
+      "c": [
+        2628,
+        1824,
+        2910,
+        2064
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "4487fb81da6f6d06",
+      "c": [
+        2910,
+        2064,
+        3192,
+        2178
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "e1f3bb5392de15a6",
+      "c": [
+        3192,
+        2178,
+        3564,
+        2232
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "b6f9d8302ad14c34",
+      "c": [
+        3564,
+        2232,
+        3876,
+        2184
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "c67637691981da3c",
+      "c": [
+        3876,
+        2184,
+        4104,
+        2070
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "454764322bb88895",
+      "c": [
+        4104,
+        2070,
+        4194,
+        1908
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "edge",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "9f3ea8c131e64482",
+      "c": [
+        3281,
+        1637,
+        3306,
+        1578
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "5f126c88cf71618b",
+      "c": [
+        3222,
+        1662,
+        3281,
+        1637
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "42fdc09059ee23f7",
+      "c": [
+        3163,
+        1637,
+        3222,
+        1662
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "6af1d79954d164f4",
+      "c": [
+        3138,
+        1578,
+        3163,
+        1637
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "b9de11a5753f7121",
+      "c": [
+        3138,
+        1578,
+        3163,
+        1519
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "f376ff0bcdbcd264",
+      "c": [
+        3163,
+        1519,
+        3222,
+        1494
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "5e734f31fa4c93a7",
+      "c": [
+        3222,
+        1494,
+        3281,
+        1519
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "1c1382a8dd801bdf",
+      "c": [
+        3281,
+        1519,
+        3306,
+        1578
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "0438da160849855d",
+      "c": [
+        3720,
+        1068,
+        3744,
+        876
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "13672e0a3cfab8d2",
+      "c": [
+        3744,
+        876,
+        3834,
+        696
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "5ac85473c37548e3",
+      "c": [
+        3834,
+        696,
+        3942,
+        546
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "3e27d12dc0856e82",
+      "c": [
+        3942,
+        546,
+        4128,
+        420
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "650c10ebef85eadf",
+      "c": [
+        4128,
+        420,
+        4290,
+        354
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "4b12d9413fee4c1e",
+      "c": [
+        4290,
+        354,
+        4446,
+        336
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "c26a9193cce7c1a2",
+      "c": [
+        4446,
+        336,
+        4650,
+        366
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "1fd5114b72e4a95d",
+      "c": [
+        4650,
+        366,
+        4830,
+        456
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "b984885ad6f14716",
+      "c": [
+        4830,
+        456,
+        4992,
+        612
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "7eab24a2e80b5b33",
+      "c": [
+        4992,
+        612,
+        5106,
+        810
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "bedbabbef6576e93",
+      "c": [
+        5148,
+        1416,
+        5190,
+        1182
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "0228ba74df3f45a6",
+      "c": [
+        5070,
+        1590,
+        5148,
+        1416
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "843db72a46afa090",
+      "c": [
+        4962,
+        1740,
+        5070,
+        1590
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "17001212d1da8328",
+      "c": [
+        4794,
+        1860,
+        4962,
+        1740
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "61d6dbdb1a730f14",
+      "c": [
+        4608,
+        1944,
+        4794,
+        1860
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "7d619fb084f2b59c",
+      "c": [
+        4404,
+        1962,
+        4608,
+        1944
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "69f5869693483fdd",
+      "c": [
+        4224,
+        1926,
+        4404,
+        1962
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "bafafff4b5fc7724",
+      "c": [
+        4044,
+        1830,
+        4224,
+        1926
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "b922c0949d26d080",
+      "c": [
+        3882,
+        1668,
+        4044,
+        1830
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "9e08c1732b551b4b",
+      "c": [
+        3774,
+        1488,
+        3882,
+        1668
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "5962ce37ba5b32b3",
+      "c": [
+        3720,
+        1284,
+        3774,
+        1488
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "fb5b0e2fe7cfb494",
+      "c": [
+        3720,
+        1068,
+        3888,
+        1068
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "40a1f383e725acaf",
+      "c": [
+        3888,
+        1068,
+        4086,
+        1068
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "f0cd5a29b5fe057e",
+      "c": [
+        3720,
+        1284,
+        3888,
+        1284
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "ae59c77f404d508a",
+      "c": [
+        3888,
+        1284,
+        4086,
+        1284
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "d00cbb2c80632cd5",
+      "c": [
+        3888,
+        1068,
+        3888,
+        1128
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "5a81efb4cc0762ea",
+      "c": [
+        3888,
+        1128,
+        3888,
+        1224
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 1,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": "Salão"
+        }
+      }
+    },
+    {
+      "_id": "f64cd05f01fb50a9",
+      "c": [
+        3888,
+        1224,
+        3888,
+        1284
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "9345aa49d08ad5fc",
+      "c": [
+        4146,
+        960,
+        4260,
+        852
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "e52df7be3560a0da",
+      "c": [
+        4260,
+        852,
+        4368,
+        816
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "26252662da15502a",
+      "c": [
+        4368,
+        816,
+        4494,
+        816
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": "Quarto 9"
+        }
+      }
+    },
+    {
+      "_id": "cf9a2459fd9c5e04",
+      "c": [
+        4494,
+        816,
+        4632,
+        864
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "a72d999767f4cf67",
+      "c": [
+        4632,
+        864,
+        4746,
+        990
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "8385a1f7fb6ad661",
+      "c": [
+        4740,
+        1332,
+        4770,
+        1242
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "4d1f2fee328fdcef",
+      "c": [
+        4374,
+        1512,
+        4494,
+        1512
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": "Quarto 8"
+        }
+      }
+    },
+    {
+      "_id": "09a71da7c141690b",
+      "c": [
+        4236,
+        1464,
+        4374,
+        1512
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "176bf880ca2455c1",
+      "c": [
+        4128,
+        1368,
+        4236,
+        1464
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "2e3007ca975df5b4",
+      "c": [
+        4086,
+        1068,
+        4086,
+        1284
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 1,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": "Passagem"
+        }
+      }
+    },
+    {
+      "_id": "0525f8b3e0c997db",
+      "c": [
+        4152,
+        444,
+        4260,
+        852
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "62e309107ede125f",
+      "c": [
+        4122,
+        1872,
+        4236,
+        1464
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "bc8c88f0bd645782",
+      "c": [
+        4926,
+        1272,
+        5172,
+        1308
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "2d34bd65e2a309b8",
+      "c": [
+        4086,
+        1068,
+        4146,
+        960
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": "10 · Subida"
+        }
+      }
+    },
+    {
+      "_id": "4cf4fdcdfa7b04a6",
+      "c": [
+        4086,
+        1284,
+        4128,
+        1368
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": "7 · Descida"
+        }
+      }
+    },
+    {
+      "_id": "84d91a7824812524",
+      "c": [
+        4746,
+        990,
+        4770,
+        1098
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "ea296d967fbb7bde",
+      "c": [
+        4770,
+        1098,
+        4770,
+        1242
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "c421b814f448a18a",
+      "c": [
+        5106,
+        810,
+        5124,
+        840
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "8d4cdcaf97956e13",
+      "c": [
+        5124,
+        840,
+        5166,
+        978
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "06777fcc349bb10a",
+      "c": [
+        5166,
+        978,
+        5190,
+        1182
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "d509a0b7efe2acfc",
+      "c": [
+        4650,
+        1440,
+        4740,
+        1332
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "7218b5b4ddc59f9b",
+      "c": [
+        4494,
+        1512,
+        4650,
+        1440
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "72f0e3048fa98139",
+      "c": [
+        4746,
+        990,
+        4824,
+        960
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "0206b721b7d0cee1",
+      "c": [
+        4824,
+        960,
+        4920,
+        918
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 2,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "secret",
+          "label": "Nicho do Barão"
+        }
+      }
+    },
+    {
+      "_id": "792808b9f2b63d9b",
+      "c": [
+        4920,
+        918,
+        5124,
+        840
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "e811861eebe138f0",
+      "c": [
+        4824,
+        960,
+        4854,
+        1032
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "d3a167e5a2acd8fb",
+      "c": [
+        4854,
+        1032,
+        4950,
+        990
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "cee8f38a75efa24d",
+      "c": [
+        4920,
+        918,
+        4950,
+        990
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "a3089327c76c0f09",
+      "c": [
+        4770,
+        1242,
+        4830,
+        1254
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "wall",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "61b815792f4cedba",
+      "c": [
+        4830,
+        1254,
+        4926,
+        1272
+      ],
+      "move": 20,
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "door",
+          "label": "Vestíbulo"
+        }
+      }
+    },
+    {
+      "_id": "f3836504cb407217",
+      "c": [
+        4506,
+        1236,
+        4536,
+        1164
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "6d57dd14e59815a2",
+      "c": [
+        4434,
+        1266,
+        4506,
+        1236
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "f269d4262a8d88d8",
+      "c": [
+        4362,
+        1236,
+        4434,
+        1266
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "95c00d68deb13ef4",
+      "c": [
+        4332,
+        1164,
+        4362,
+        1236
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "473102c7893dc700",
+      "c": [
+        4332,
+        1164,
+        4362,
+        1092
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "a89216b781c54475",
+      "c": [
+        4362,
+        1092,
+        4434,
+        1062
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "93be8afb36cc77ec",
+      "c": [
+        4434,
+        1062,
+        4506,
+        1092
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    },
+    {
+      "_id": "74c2c434e75be436",
+      "c": [
+        4506,
+        1092,
+        4536,
+        1164
+      ],
+      "move": 20,
+      "light": 0,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "tagmar-templo-casamento": {
+          "kind": "low",
+          "label": ""
+        }
+      }
+    }
+  ],
+  "lights": [
+    {
+      "_id": "9e1b207b315fa552",
+      "x": 258,
+      "y": 1530,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "9ef343c64f1f6a4b",
+      "x": 252,
+      "y": 1758,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "a1adf1eb7d9d0f5b",
+      "x": 2544,
+      "y": 870,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "6c29dd637e00ea60",
+      "x": 2514,
+      "y": 1476,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "9a8d5c097cf8595d",
+      "x": 2796,
+      "y": 516,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "6b7e9f0a45cb8ad3",
+      "x": 3834,
+      "y": 900,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "917b712fb5014319",
+      "x": 4140,
+      "y": 708,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "4c21dc3b3d882064",
+      "x": 4110,
+      "y": 1500,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "528db7bd0fa7224d",
+      "x": 4290,
+      "y": 510,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "78e558eb75ac7cc9",
+      "x": 4752,
+      "y": 552,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "545ca2d5c1ca5c65",
+      "x": 5082,
+      "y": 1146,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "c6a8e7e757ff6d19",
+      "x": 4776,
+      "y": 1482,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "ec8ab5a963f67a00",
+      "x": 4716,
+      "y": 1764,
+      "name": "Tocha",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 1.3,
+        "dim": 4,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "d20386764e71f6de",
+      "x": 822,
+      "y": 1638,
+      "name": "Lareira",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 2,
+        "dim": 6,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "239831334e1959b3",
+      "x": 4434,
+      "y": 1164,
+      "name": "Braseiro",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 3,
+        "dim": 7,
+        "alpha": 0.3,
+        "color": "#ff9a46",
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2
+        }
+      }
+    },
+    {
+      "_id": "c6a943d3ee3cc4b1",
+      "x": 666,
+      "y": 1218,
+      "name": "Céu encoberto",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 6.45,
+        "dim": 15,
+        "alpha": 0.19,
+        "color": "#d8e9ff",
+        "attenuation": 0.65,
+        "luminosity": 0.5
+      }
+    },
+    {
+      "_id": "24706ee1bb75f1b0",
+      "x": 1890,
+      "y": 1236,
+      "name": "Céu encoberto",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 5.59,
+        "dim": 13,
+        "alpha": 0.19,
+        "color": "#d8e9ff",
+        "attenuation": 0.65,
+        "luminosity": 0.5
+      }
+    },
+    {
+      "_id": "ff9221696ad7221c",
+      "x": 3264,
+      "y": 1062,
+      "name": "Céu encoberto",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 8.6,
+        "dim": 20,
+        "alpha": 0.19,
+        "color": "#d8e9ff",
+        "attenuation": 0.65,
+        "luminosity": 0.5
+      }
+    },
+    {
+      "_id": "73463fe8f1f6488c",
+      "x": 3198,
+      "y": 1866,
+      "name": "Céu encoberto",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 5.59,
+        "dim": 13,
+        "alpha": 0.19,
+        "color": "#d8e9ff",
+        "attenuation": 0.65,
+        "luminosity": 0.5
+      }
+    },
+    {
+      "_id": "1d7bd4e4ed826c48",
+      "x": 444,
+      "y": 2106,
+      "name": "Céu encoberto",
+      "rotation": 0,
+      "vision": false,
+      "walls": true,
+      "hidden": false,
+      "flags": {},
+      "config": {
+        "angle": 360,
+        "bright": 4.3,
+        "dim": 10,
+        "alpha": 0.19,
+        "color": "#d8e9ff",
+        "attenuation": 0.65,
+        "luminosity": 0.5
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "_id": "75c1247e06fa735a",
+      "actorId": "676278c6c4dd6e3d",
+      "actorLink": false,
+      "delta": null,
+      "name": "Orco vigia do forte — arco e machado",
+      "displayName": 0,
+      "displayBars": 0,
+      "disposition": -1,
+      "texture": {
+        "src": "modules/tagmar-templo-casamento/assets/tokens/orco_arqueiro.webm"
+      },
+      "x": 150,
+      "y": 1404,
+      "width": 1,
+      "height": 1,
+      "level": "1f1019e36ef47a76",
+      "hidden": true,
+      "sight": {
+        "enabled": false
+      },
+      "flags": {
+        "tagmar-templo-casamento": {
+          "group": "Vigia"
+        }
+      }
+    },
+    {
+      "_id": "8268a947f4b0ef4b",
+      "actorId": "676278c6c4dd6e3d",
+      "actorLink": false,
+      "delta": null,
+      "name": "Orco vigia do forte — arco e machado",
+      "displayName": 0,
+      "displayBars": 0,
+      "disposition": -1,
+      "texture": {
+        "src": "modules/tagmar-templo-casamento/assets/tokens/orco_arqueiro.webm"
+      },
+      "x": 180,
+      "y": 1632,
+      "width": 1,
+      "height": 1,
+      "level": "1f1019e36ef47a76",
+      "hidden": true,
+      "sight": {
+        "enabled": false
+      },
+      "flags": {
+        "tagmar-templo-casamento": {
+          "group": "Vigia"
+        }
+      }
+    },
+    {
+      "_id": "2f179e8664755846",
+      "actorId": "a9f986ae3014706c",
+      "actorLink": false,
+      "delta": null,
+      "name": "Orco do forte — machado",
+      "displayName": 0,
+      "displayBars": 0,
+      "disposition": -1,
+      "texture": {
+        "src": "modules/tagmar-templo-casamento/assets/tokens/orco_forte_machado.webm"
+      },
+      "x": 348,
+      "y": 1542,
+      "width": 1,
+      "height": 1,
+      "level": "1f1019e36ef47a76",
+      "hidden": true,
+      "sight": {
+        "enabled": false
+      },
+      "flags": {
+        "tagmar-templo-casamento": {
+          "group": "Posto e guarda"
+        }
+      }
+    },
+    {
+      "_id": "c56e8d78a07a7ee2",
+      "actorId": "a9f986ae3014706c",
+      "actorLink": false,
+      "delta": null,
+      "name": "Orco do forte — machado",
+      "displayName": 0,
+      "displayBars": 0,
+      "disposition": -1,
+      "texture": {
+        "src": "modules/tagmar-templo-casamento/assets/tokens/orco_forte_machado.webm"
+      },
+      "x": 612,
+      "y": 1650,
+      "width": 1,
+      "height": 1,
+      "level": "1f1019e36ef47a76",
+      "hidden": true,
+      "sight": {
+        "enabled": false
+      },
+      "flags": {
+        "tagmar-templo-casamento": {
+          "group": "Posto e guarda"
+        }
+      }
+    },
+    {
+      "_id": "7c1dae14ffa04b17",
+      "actorId": "a9f986ae3014706c",
+      "actorLink": false,
+      "delta": null,
+      "name": "Orco do forte — machado",
+      "displayName": 0,
+      "displayBars": 0,
+      "disposition": -1,
+      "texture": {
+        "src": "modules/tagmar-templo-casamento/assets/tokens/orco_forte_machado.webm"
+      },
+      "x": 882,
+      "y": 1824,
+      "width": 1,
+      "height": 1,
+      "level": "1f1019e36ef47a76",
+      "hidden": true,
+      "sight": {
+        "enabled": false
+      },
+      "flags": {
+        "tagmar-templo-casamento": {
+          "group": "Posto e guarda"
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "_id": "26b580ee7e0d3087",
+      "x": 372,
+      "y": 1842,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "entryId": "536dc6bfbaebaa91",
+      "pageId": "f299f578ede3d957",
+      "iconSize": 36,
+      "global": false,
+      "text": "01 · Portão",
+      "fontSize": 22,
+      "flags": {}
+    },
+    {
+      "_id": "9c33c9b2916a80d6",
+      "x": 954,
+      "y": 1692,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "entryId": "536dc6bfbaebaa91",
+      "pageId": "dd89ffc5115dce49",
+      "iconSize": 36,
+      "global": false,
+      "text": "02 · Guarda",
+      "fontSize": 22,
+      "flags": {}
+    },
+    {
+      "_id": "4778d2cf3f9e8bf3",
+      "x": 2514,
+      "y": 1380,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "entryId": "536dc6bfbaebaa91",
+      "pageId": "dd89ffc5115dce49",
+      "iconSize": 36,
+      "global": false,
+      "text": "03 · Alçapão",
+      "fontSize": 22,
+      "flags": {}
+    },
+    {
+      "_id": "178a2455e6f3f94c",
+      "x": 3228,
+      "y": 1452,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "entryId": "536dc6bfbaebaa91",
+      "pageId": "dd89ffc5115dce49",
+      "iconSize": 36,
+      "global": false,
+      "text": "04 · Poço",
+      "fontSize": 22,
+      "flags": {}
+    },
+    {
+      "_id": "2f18fd5e853c0191",
+      "x": 3966,
+      "y": 1470,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "entryId": "536dc6bfbaebaa91",
+      "pageId": "001e2573dc3ad656",
+      "iconSize": 36,
+      "global": false,
+      "text": "05 · Escada 7–12",
+      "fontSize": 22,
+      "flags": {}
+    },
+    {
+      "_id": "0714311660cb4441",
+      "x": 3990,
+      "y": 816,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "entryId": "536dc6bfbaebaa91",
+      "pageId": "dd89ffc5115dce49",
+      "iconSize": 36,
+      "global": false,
+      "text": "06 · Escada 10–11",
+      "fontSize": 22,
+      "flags": {}
+    },
+    {
+      "_id": "3e95f7c9b0df4956",
+      "x": 4590,
+      "y": 852,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "entryId": "536dc6bfbaebaa91",
+      "pageId": "dd89ffc5115dce49",
+      "iconSize": 36,
+      "global": false,
+      "text": "07 · Quarto",
+      "fontSize": 22,
+      "flags": {}
+    }
+  ],
+  "sounds": [],
+  "tiles": [],
+  "drawings": [],
+  "regions": [],
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "forte",
+      "stage": "test",
+      "scaleValidated": false,
+      "wallsReady": true,
+      "mapChoicePending": false,
+      "originalFile": "Fortaleza montanhosa com ponte sobre o abismo-1.png",
+      "artSelectionStatus": "revisao_conjunta_pendente",
+      "geometryStage": "configured",
+      "lightsReady": true,
+      "liveTest": false
+    }
+  },
+  "fog": {
+    "mode": 1
+  },
+  "environment": {
+    "darknessLevel": 0.37,
+    "globalLight": {
+      "enabled": false
+    },
+    "cycle": false
+  },
+  "journal": "ab1006e674f6f535",
+  "journalEntryPage": "392d5ef352f4e541",
+  "initial": {
+    "x": 378,
+    "y": 2094,
+    "scale": 0.85
+  },
+  "sort": 600000,
+  "navName": "Forte com ponte — nível principal"
+}

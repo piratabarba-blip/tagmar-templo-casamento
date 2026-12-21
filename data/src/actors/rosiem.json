@@ -1,0 +1,47 @@
+{
+  "name": "Rosiem",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/rosiem.webp",
+  "prototypeToken": {
+    "name": "Rosiem",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/rosiem.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Rosiem</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Filha de Arnolfo e noiva de Tarislar. Gentil, apaixonada e feliz com o casamento, mas teme pela segurança do noivo por conhecer o preço que a carreira militar cobrou do pai. Os aventureiros são sua escolta de honra até o Forte Águas Profundas.</p><p>Se acompanhar o grupo até a prisão e avistar Tarislar amarrado, corre para as grades e grita, podendo alertar os ocupantes. Depois da libertação do forte, o casamento é celebrado.</p><h3>Observações do mestre</h3><p>Sem ficha de combate. Não confundir com uma pequenina: o texto usa amizade com pequeninos como vínculo dos jogadores.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 5–7, 13 e 15.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "rosiem",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "pp. 5–7, 13 e 15",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "rosiem",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/rosiem.webm"
+    }
+  },
+  "_id": "d6f5d8f29b6b4a19"
+}

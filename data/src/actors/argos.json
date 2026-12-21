@@ -1,0 +1,47 @@
+{
+  "name": "Argos",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/argos.webp",
+  "prototypeToken": {
+    "name": "Argos",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/argos.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Argos</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Oficial presente no salão da taberna quando os arruaceiros provocam o grupo. Antes do duelo, pede aos aventureiros que evitem um banho de sangue. Os demais oficiais e anões estão em uma sala reservada e podem intervir se a confusão crescer.</p><h3>Observações do mestre</h3><p>Sem estatísticas ou armamento específico publicados.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 7.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "argos",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "p. 7",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "argos",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/argos.webm"
+    }
+  },
+  "_id": "0c3cc5e15e89337f"
+}

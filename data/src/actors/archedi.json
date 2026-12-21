@@ -1,0 +1,47 @@
+{
+  "name": "Archedi",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/archedi.webp",
+  "prototypeToken": {
+    "name": "Archedi",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/archedi.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Archedi</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Jovem aspirante a cavaleiro e membro da primeira expedição ao templo. Conhecido pelo Barão Rimbard desde criança. É morto durante a emboscada dos orcos, atingido na cabeça por uma lança, conforme o relato de Lidienne.</p><p>Este registro serve para reconhecimento, lembranças e cenas anteriores à expedição. Sua presença como sobrevivente exigiria uma mudança deliberada do mestre.</p><h3>Observações do mestre</h3><p>Morto na aventura. Sem ficha numérica publicada.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 19, 35 e 41.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "archedi",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "pp. 19, 35 e 41",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "archedi",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/archedi.webm"
+    }
+  },
+  "_id": "73e708b75f3bb43e"
+}

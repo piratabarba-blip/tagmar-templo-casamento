@@ -1,0 +1,47 @@
+{
+  "name": "Iriem",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/iriem.webp",
+  "prototypeToken": {
+    "name": "Iriem",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/iriem.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Iriem</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Meio-elfo integrante da primeira expedição ao templo. Sobrevive à captura e fica ferido e preso ao lado de Lidienne. É morto pelos orcos e seus restos são encontrados na cozinha; as orelhas permitem identificá-lo.</p><p>Sua profissão e suas capacidades não são detalhadas. O registro permite usar sua identidade nas investigações, relatos e cenas anteriores à missão.</p><h3>Observações do mestre</h3><p>Morto antes do resgate. Não foi atribuída profissão de rastreador, ladino ou guerreiro.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 19 e 34–35.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "iriem",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "pp. 19 e 34–35",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "iriem",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/iriem.webm"
+    }
+  },
+  "_id": "e8ee698750bd39f8"
+}

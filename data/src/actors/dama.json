@@ -1,0 +1,44 @@
+{
+  "name": "Dama de companhia de Mana",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Dama de companhia de Mana",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9186cd56ff841f6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Dama de companhia de Mana</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Uma das duas damas de companhia que estão presas com Mana e o Barão Rimbard. Integra o grupo de moradores que pode ser libertado pelos aventureiros.</p><p>Este ator representa qualquer uma das duas mulheres, sem atribuir nomes, parentesco ou competências inexistentes no texto.</p><h3>Observações do mestre</h3><p>Duas pessoas na cena; ficha reutilizável.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 13.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "dama",
+      "grupo": "04_Coadjuvantes",
+      "status": "somente_biografia",
+      "fonte": "p. 13",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "dama",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "2d8e21e86cd60f94"
+}

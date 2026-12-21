@@ -1,0 +1,47 @@
+{
+  "name": "Subchefe orco do subterrâneo",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/subchefe.webp",
+  "prototypeToken": {
+    "name": "Subchefe orco do subterrâneo",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/subchefe.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "dd7c01ad20e54b81",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Subchefe orco do subterrâneo</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Subalterno responsável por manter em ordem a ocupação do Forte Águas Profundas. Ocupa o antigo dormitório dos serviçais, na Área 14a, conta o saque e dá ordens aos demais.</p><p>Ao ouvir a luta na cozinha, pega a espada da parede e demora uma rodada para entrar no combate. No quarto estão as chaves do forte, pratarias, colares e doze moedas de prata.</p><h3>Observações do mestre</h3><p>Sem perfil individual inequívoco na revisão 2: a cena descreve espada e a tabela de Orco Líder descreve machado. Ficha narrativa; há uma opção antiga com espada separada.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 13.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "subchefe",
+      "grupo": "02_Personagens_sem_nome",
+      "status": "somente_biografia",
+      "fonte": "p. 13",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "subchefe",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/subchefe.webm"
+    }
+  },
+  "_id": "822840e921ae8d77"
+}

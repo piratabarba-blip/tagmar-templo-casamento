@@ -1,0 +1,204 @@
+{
+  "_id": "ab1006e674f6f535",
+  "name": "00 · Comece aqui",
+  "pages": [
+    {
+      "_id": "50a88194cd5ef536",
+      "name": "00 · Comece aqui",
+      "type": "text",
+      "text": {
+        "content": "<p><strong>VERSÃO DE TESTE 0.2.1. Ainda não é a aventura final revisada para distribuir.</strong></p><p>Importe pelo compêndio de Adventure em um mundo de teste do Tagmar XXX no Foundry 14. Todos os documentos começam privados. Revele somente o item, documento ou cena que os jogadores já puderem conhecer.</p><p>60 atores NPC: 13 têm blocos publicados; 47 são principalmente narrativos. Os valores padrão não substituem estatísticas ausentes. Itens são fichas visuais sem automação. Magias e poderes narrados nas biografias não foram convertidos em efeitos automáticos.</p><p>As dez cenas têm configuração de teste. As páginas seguintes ligam cada mapa aos pontos de entrada, personagens e eventos. Use os alfinetes para consultar a sequência. Os controles do templo são macros manuais. Guarde este diário e as macros para o mestre.</p><p>O elenco tem 27 retratos de Theatre, 27 imagens de ficha e 37 tokens animados. O arqueiro do pátio usa a mesma arte do orco arqueiro e mantém sua própria ficha. Os dois guardas genéricos estão em assets/tokens. Os WebM duram quatro segundos. Faça o teste no palco e no mapa.</p><p>O subchefe aparece com machado no retrato e entra em combate com espada. Para o encontro, use a espada do token. Archedi, Iriem, Mariel e o ocultista vivos servem a lembranças ou relatos.</p><p>A cidade de partida receberá um nome novo; ainda não definido. Novas peças: somente Tagmar Zero.</p><p>@UUID[JournalEntry.536dc6bfbaebaa91]{00 · Sequência dos acontecimentos — guia completo} • @UUID[JournalEntry.fd62c182465f1d22]{01 · Consulta rápida — resumo da aventura}</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "2df765408053eabf",
+      "name": "01 · Taberna O Barril de Cedro",
+      "type": "text",
+      "text": {
+        "content": "<p>@UUID[Scene.e3bb238b07ee5b05]{01 · Taberna O Barril de Cedro}</p><p>A entrada fica ao sul. Deixe o corredor central desimpedido para o duelo. Às 22h, revele Raste com os nove arruaceiros do lado de fora e avance em grupos. Argos está no reservado. A passagem de serviço a sudeste foi adaptada para alcançar o depósito.</p><h2>Elenco</h2><ul><li>Festa · 8 · visível</li><li>22h · 10 · oculto</li></ul><h2>Rotas e referências</h2><p>@UUID[Scene.317f886d1c16a3c5]{02 · Estrada e abrigo da tempestade}</p><p>@UUID[JournalEntry.536dc6bfbaebaa91]{00 · Sequência dos acontecimentos — guia completo}</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "2de8b185330e17ce",
+      "name": "02 · Estrada e abrigo da tempestade",
+      "type": "text",
+      "text": {
+        "content": "<p>@UUID[Scene.317f886d1c16a3c5]{02 · Estrada e abrigo da tempestade}</p><p>Nono dia da escolta. Siga a estrada desde o sudoeste até a reentrância a noroeste. Rosiem fica no abrigo. A fogueira começa apagada. Narre os tambores à distância e a obstrução da estrada antes da decisão do grupo.</p><h2>Elenco</h2><ul><li>Escolta · 1 · visível</li></ul><h2>Rotas e referências</h2><p>@UUID[Scene.a935243f4f0129f4]{06 · Forte com ponte — nível principal}</p><p>@UUID[JournalEntry.536dc6bfbaebaa91]{00 · Sequência dos acontecimentos — guia completo}</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "2f064312a2667d58",
+      "name": "03 · Estrada na floresta",
+      "type": "text",
+      "text": {
+        "content": "<p>@UUID[Scene.44a90a6a27735a37]{03 · Estrada na floresta}</p><p>Na segunda viagem, use esta cena OU o atalho. Revele dois lobos junto aos vestígios e narre os três mortos. A carroça desenhada ao norte representa o achado cem metros adiante, fora de escala. Retire os lobos antes de usar os seis orcos como uma patrulha independente. Repita só se a rota exigir.</p><h2>Elenco</h2><ul><li>Vestígios · 2 · oculto</li><li>Patrulha · 6 · oculto</li></ul><h2>Rotas e referências</h2><p>@UUID[Scene.ddc3ceb1c84f7e6c]{05 · Acampamento na clareira} • @UUID[Scene.35d1f2731f372135]{04 · Trilha e covil da aranha}</p><p>@UUID[JournalEntry.536dc6bfbaebaa91]{00 · Sequência dos acontecimentos — guia completo}</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "805df6882ca8b371",
+      "name": "04 · Trilha e covil da aranha",
+      "type": "text",
+      "text": {
+        "content": "<p>@UUID[Scene.35d1f2731f372135]{04 · Trilha e covil da aranha}</p><p>Atalho. Desde o sul, a trilha se divide entre o bosque e os degraus de pedra. A gruta fica no alto à direita. Revele a aranha conforme a percepção do grupo. Ela protege os ovos. O achado C18 só entra depois da busca.</p><h2>Elenco</h2><ul><li>Ovos · 1 · oculto</li></ul><h2>Rotas e referências</h2><p>@UUID[Scene.ddc3ceb1c84f7e6c]{05 · Acampamento na clareira} • @UUID[Scene.44a90a6a27735a37]{03 · Estrada na floresta}</p><p>@UUID[JournalEntry.536dc6bfbaebaa91]{00 · Sequência dos acontecimentos — guia completo}</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "4f3a2f1015b4744c",
+      "name": "05 · Acampamento na clareira",
+      "type": "text",
+      "text": {
+        "content": "<p>@UUID[Scene.ddc3ceb1c84f7e6c]{05 · Acampamento na clareira}</p><p>A carroça permanece no sul da clareira com Príamo e os animais. Deixe a fogueira apagada até alguém acendê-la. Se anoitecer, desative a luz global e aumente a escuridão. Confira as provisões e resolva a subida antes de passar ao templo.</p><h2>Elenco</h2><ul><li>Carroça · 1 · visível</li><li>Montaria · 1 · visível</li></ul><h2>Rotas e referências</h2><p>@UUID[Scene.e29f8b599d0dfce8]{09 · Templo conectado}</p><p>@UUID[JournalEntry.536dc6bfbaebaa91]{00 · Sequência dos acontecimentos — guia completo}</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "392d5ef352f4e541",
+      "name": "06 · Forte com ponte — nível principal",
+      "type": "text",
+      "text": {
+        "content": "<p>@UUID[Scene.a935243f4f0129f4]{06 · Forte com ponte — nível principal}</p><p>Entre pelo portão estreito a sudoeste. Dois vigias, dois guardas no alojamento e um no posto. Atravesse a ponte até o pátio e entre pela abertura oeste do torreão. Olhando para a lareira, a porta à direita, sudoeste, desce pelos sinos (7 → 12). A porta à esquerda, noroeste, sobe até Grutal (10 → 11). O poço é gradeado. Mova os heróis manualmente entre cenas.</p><p>Use a arte de arqueiro como variação dos vigias. A escada do posto oeste e o alçapão na torre sul da ponte levam a passagens separadas do piso superior. A arma de cada vigia e os adversários de machado exigem revisão de ficha antes de rolar combate.</p><h2>Elenco</h2><ul><li>Vigia · 2 · oculto</li><li>Posto e guarda · 3 · oculto</li></ul><h2>Rotas e referências</h2><p>@UUID[Scene.996e1a154964f6e0]{07 · Forte — andar superior} • @UUID[Scene.6b741f6ff508554d]{08 · Subsolo do forte}</p><p>@UUID[JournalEntry.536dc6bfbaebaa91]{00 · Sequência dos acontecimentos — guia completo}</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "6ea943a05f835ec4",
+      "name": "07 · Forte — andar superior",
+      "type": "text",
+      "text": {
+        "content": "<p>@UUID[Scene.996e1a154964f6e0]{07 · Forte — andar superior}</p><p>Há três espaços altos separados. Na torre redonda, chegue pelo noroeste. Grutal dorme junto à cama a leste. A escada em espiral leva ao arco vazio sobre a ponte, com três mortos. A escada do portão leva ao posto oeste. O chão dos pátios é só referência neste andar. Volte ao piso principal para caminhar por ele.</p><h2>Elenco</h2><ul><li>Vigia adormecido · 1 · oculto</li></ul><h2>Rotas e referências</h2><p>@UUID[Scene.a935243f4f0129f4]{06 · Forte com ponte — nível principal}</p><p>@UUID[JournalEntry.536dc6bfbaebaa91]{00 · Sequência dos acontecimentos — guia completo}</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "875541345f5aa0b5",
+      "name": "08 · Subsolo do forte",
+      "type": "text",
+      "text": {
+        "content": "<p>@UUID[Scene.6b741f6ff508554d]{08 · Subsolo do forte}</p><p>Chegada à área 12 pela escada sudoeste. A grade da forja está trancada. O depósito central é a solitária. A passagem de madeira no alto à esquerda está aberta e a porta do dormitório está fechada. O subchefe guarda as chaves. Transfira quem vencer a travessia submersa da margem esquerda para a ilha, sem abrir a parede do sifão. O zumbi é o filho do Barão.</p><p>MAP42 em avaliação. O rio desenhado parece aberto, mas o percurso é submerso. A ilha comporta o filho do Barão com 15 EH. Na prisão, Tarislar conta entre os quatro soldados. O homem da cozinha e o da solitária ficam em separado. Os ícones neutros sinalizam figurantes sem arte específica.</p><h2>Elenco</h2><ul><li>Cozinha · 5 · oculto</li><li>Reforço · 1 · oculto</li><li>Forja · 13 · oculto</li><li>Solitária · 1 · oculto</li><li>Ilha · 1 · oculto</li></ul><h2>Rotas e referências</h2><p>@UUID[Scene.a935243f4f0129f4]{06 · Forte com ponte — nível principal}</p><p>@UUID[JournalEntry.536dc6bfbaebaa91]{00 · Sequência dos acontecimentos — guia completo}</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "8f929d3a394bd999",
+      "name": "09 · Templo conectado",
+      "type": "text",
+      "text": {
+        "content": "<p>@UUID[Scene.e29f8b599d0dfce8]{09 · Templo conectado}</p><p>Oeste → leste. Os leões são estátuas. No pátio, descreva os mortos e mantenha a fogueira apagada. Quatro lanceiros perto da entrada e dois arqueiros perto dos degraus aguardam a aproximação às cinzas. Ilumine a antecâmara somente se o grupo acender as lanternas. Use as macros do mestre para operar as grades, a cúpula e a fornalha. A porta de mármore abre após Maira, Cruine e Crezir, nessa ordem. Licanor aparece a uma pessoa apenas.</p><p>As fileiras de oeste para leste representam, ao norte, Sevides, Quiris, Liris, Ganis, Blator e Crizagom. Ao sul, Selimon, Lena, Plandis, Cambu, Palier e Parom. A ordem espacial é uma adaptação. Os símbolos são narrados. Somente identifique as ausências se investigarem.</p><p>A ala norte usa uma divisória virtual para a cozinha. Narre os restos de Iriem. Confira o prazo de cinco dias para Lidienne. O ninho é opcional. A porta escorada usa um bloqueio do mestre. Na arca, use 3, 7 e 11. Após a solução, libere a saída para a sala de orações.</p><p>@UUID[Macro.dd9a55b93d5dad86]{Templo · Grades da antecâmara} • @UUID[Macro.976f80bbbfdc6d5b]{Templo · Luzes do templo} • @UUID[Macro.63cec7005f1295e0]{Templo · Arca do Grão-Mestre}</p><h2>Elenco</h2><ul><li>Cinzas · 6 · oculto</li><li>Escoras · 1 · oculto</li><li>Conferir prazo · 1 · oculto</li><li>Biblioteca · 2 · oculto</li><li>Visão individual · 1 · oculto</li><li>Ninho opcional · 1 · oculto</li></ul><h2>Rotas e referências</h2><p>@UUID[Scene.6b13391dfd2bcf59]{10 · Caverna do confronto}</p><p>@UUID[JournalEntry.536dc6bfbaebaa91]{00 · Sequência dos acontecimentos — guia completo}</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "_id": "d7d35f8c50bcae71",
+      "name": "10 · Caverna do confronto",
+      "type": "text",
+      "text": {
+        "content": "<p>@UUID[Scene.6b13391dfd2bcf59]{10 · Caverna do confronto}</p><p>Entrada ao sul. Revele Garbo no abrigo a nordeste. Quando o grupo avançar para ouvi-lo, apague a luz da entrada, acenda o brilho das correntes e revele os três à retaguarda. Se recusarem o diário, o Tipo III espera os outros dois saírem de combate. Se for solto, a ficha acorrentada deixa de valer.</p><h2>Elenco</h2><ul><li>Relato · 1 · oculto</li><li>Entrada · 3 · oculto</li></ul><h2>Rotas e referências</h2><p>@UUID[Scene.ddc3ceb1c84f7e6c]{05 · Acampamento na clareira}</p><p>@UUID[JournalEntry.536dc6bfbaebaa91]{00 · Sequência dos acontecimentos — guia completo}</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "23ff13ed8854299e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 0,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "start",
+      "stage": "preparation"
+    }
+  }
+}

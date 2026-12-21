@@ -1,0 +1,44 @@
+{
+  "name": "Soldado sobrevivente do forte",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Soldado sobrevivente do forte",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9186cd56ff841f6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Soldado sobrevivente do forte</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Um dos soldados capturados durante a invasão. Quatro sobreviventes, incluindo Tarislar, são citados entre os presos da Área 13. Depois da libertação, a guarda repara as muralhas e organiza patrulhas.</p><p>Use cópias deste ator para os soldados sem nome; o texto não fornece fichas individuais.</p><h3>Observações do mestre</h3><p>Contagens da prisão, do homem torturado e da solitária não esclarecem totalmente possíveis sobreposições. Evite somar todos sem decidir a distribuição da cena.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 13 e 15.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "soldado",
+      "grupo": "04_Coadjuvantes",
+      "status": "somente_biografia",
+      "fonte": "pp. 13 e 15",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "soldado",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "48976277127f2158"
+}

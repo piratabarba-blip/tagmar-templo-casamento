@@ -1,0 +1,44 @@
+{
+  "name": "Cavalo da expedição",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Cavalo da expedição",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "ceab3d2b6cfd904f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Cavalo da expedição</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Montaria emprestada para a investigação do templo. Léon consegue um cavalo para cada aventureiro. O terreno do atalho dificulta a marcha e os ataques da aranha podem exigir testes para não cair da sela.</p><p>Reutilize este ator para os animais da comitiva; a aventura não fornece nomes nem fichas de montaria.</p><h3>Observações do mestre</h3><p>Sem estatísticas de cavalo ou capacidade de carga inventadas.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 21–24.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "cavalo",
+      "grupo": "03_Criaturas_e_combate",
+      "status": "somente_biografia",
+      "fonte": "pp. 21–24",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "cavalo",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "1fbd859e69caf3ee"
+}

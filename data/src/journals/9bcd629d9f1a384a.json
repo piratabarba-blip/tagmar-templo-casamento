@@ -1,0 +1,31 @@
+{
+  "_id": "9bcd629d9f1a384a",
+  "name": "C11 · Espada ornamentada",
+  "pages": [
+    {
+      "_id": "243cd598b40a70bc",
+      "name": "Espada ornamentada",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C11.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1800000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C11",
+      "stage": "preparation"
+    }
+  }
+}

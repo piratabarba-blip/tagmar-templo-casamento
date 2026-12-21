@@ -1,0 +1,44 @@
+{
+  "name": "Amiga de Rosiem",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Amiga de Rosiem",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9186cd56ff841f6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Amiga de Rosiem</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Uma das amigas da noiva presentes à festa do Barril de Cedro. O grupo de arruaceiros entra no local e começa a importunar as convidadas, criando o conflito que pode levar ao duelo com Raste.</p><p>O mestre pode usar este registro para conduzir conversas e reações da festa sem estabelecer um nome definitivo.</p><h3>Observações do mestre</h3><p>Template social; não é uma personagem nomeada adicional do livro.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 6.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "amiga_noiva",
+      "grupo": "04_Coadjuvantes",
+      "status": "somente_biografia",
+      "fonte": "p. 6",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "amiga_noiva",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "f717afbe6b8ca9ad"
+}

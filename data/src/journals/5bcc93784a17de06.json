@@ -1,0 +1,31 @@
+{
+  "_id": "5bcc93784a17de06",
+  "name": "Guardião morto-vivo no rio subterrâneo",
+  "pages": [
+    {
+      "_id": "e9ac9461499ef4a1",
+      "name": "Guardião morto-vivo no rio subterrâneo",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/illustrations/scene-04.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "0b9427d541bc09ca",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 4800000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "illustration:4",
+      "stage": "preparation"
+    }
+  }
+}

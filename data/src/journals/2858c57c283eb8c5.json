@@ -1,0 +1,31 @@
+{
+  "_id": "2858c57c283eb8c5",
+  "name": "C13 · Malha e elmo fechado",
+  "pages": [
+    {
+      "_id": "6fb227141c1d9546",
+      "name": "Malha e elmo fechado",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C13.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 2000000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C13",
+      "stage": "preparation"
+    }
+  }
+}

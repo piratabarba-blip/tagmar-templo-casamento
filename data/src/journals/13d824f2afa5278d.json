@@ -1,0 +1,31 @@
+{
+  "_id": "13d824f2afa5278d",
+  "name": "H12 · Transcrição dos relevos antigos",
+  "pages": [
+    {
+      "_id": "e4e505906878f6b5",
+      "name": "Transcrição dos relevos antigos",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/H12.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "c2e795134a70684f",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 4300000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "H12",
+      "stage": "preparation"
+    }
+  }
+}

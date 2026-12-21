@@ -1,0 +1,294 @@
+{
+  "name": "Filho do Barão — zumbi da ilha",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/filho_barao.webp",
+  "prototypeToken": {
+    "name": "Filho do Barão — zumbi da ilha",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/filho_barao.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "dd7c01ad20e54b81",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Filho do Barão — zumbi da ilha</h2><p><strong>BLOCO PUBLICADO — dados ausentes continuam pendentes.</strong></p><p>Filho sem nome do Barão Rimbard. Caiu no rio ao tentar esconder a arca com o ouro da família depois de enfrentar vários invasores. Sua raiva persistiu após a morte e originou um zumbi consciente, que confunde qualquer pessoa com um orco.</p><p>Na ilha usa cota de malha parcial rasgada, elmo e empunha uma espada. A transformação ainda incompleta reduz sua EH a 15. Ao ser derrotado, seu espírito pode descansar; o Anel de Robus está em seu dedo.</p><h3>Observações do mestre</h3><p>A descrição usa espada; a tabela atual fornece Mordida. Este ator preserva Mordida da tabela e EH 15 da cena. A alternativa antiga com espada está separada; nenhuma estatística de espada foi inventada.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 13–14 e 45.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p><h3>Representação técnica e pendências</h3><p>Adaptação técnica do bloco resumido: CD=1 e nível=1 são uma base interna de cálculo, não treinamento comprado. As parcelas L/M/P foram reduzidas em 1 para que a soma exibida e rolada corresponda exatamente à tabela. Nenhum ponto de aquisição foi concedido.</p><p>Atributos, Karma, iniciativa, absorção separada, grupos comprados e recursos não listados estão pendentes; zeros herdados são apenas valores neutros. As magias e efeitos especiais narrados não estão automatizados.</p>",
+    "raca": "",
+    "profissao": "",
+    "estagio": 4,
+    "especializacao": "",
+    "atributos": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "valor_teste": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "eh": {
+      "value": 15,
+      "min": 0,
+      "max": 15
+    },
+    "absorcao": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "ef": {
+      "value": 18,
+      "min": 0,
+      "max": 18
+    },
+    "karma": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "defesa": {
+      "categoria": "L",
+      "valor": 1
+    },
+    "focus": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "vb": 15,
+    "vbe": 0,
+    "rm": 5,
+    "rf": 5,
+    "iniciativa": 0,
+    "d_ativa": {
+      "categoria": "L",
+      "valor": 1
+    },
+    "d_passiva": {
+      "categoria": "L",
+      "valor": 1
+    },
+    "v_base": 0,
+    "grupos": {
+      "CD": 1,
+      "CI": 0,
+      "CL": 0,
+      "CLD": 0,
+      "EL": 0,
+      "CmE": 0,
+      "CmM": 0,
+      "EM": 0,
+      "PmA": 0,
+      "PmL": 0,
+      "CpE": 0,
+      "CpM": 0,
+      "EP": 0,
+      "PP": 0,
+      "PpA": 0,
+      "PpB": 0
+    },
+    "pontos_aqui": 0,
+    "max_hab": 0,
+    "pontos_comb": 0,
+    "pontos_tec": 0,
+    "pontos_mag": 0,
+    "idade": 0,
+    "altura": "",
+    "peso": 0,
+    "carga": {
+      "value": 0,
+      "max": 0,
+      "sobrecarga": false,
+      "valor_s": 0
+    },
+    "classe_social": "",
+    "deus": "",
+    "pontos_estagio": {
+      "value": 0,
+      "next": 0
+    },
+    "dinheiro": {
+      "mo": 0,
+      "mp": 0,
+      "mc": 0
+    },
+    "combos": "",
+    "carga_transp": {
+      "max": 0,
+      "value": 0,
+      "hasTransp": false
+    },
+    "carac_sort": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "carac_final": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "mod_racial": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "inf_ataque": {
+      "cat_def": "",
+      "valor_def": 0,
+      "bonus": 0
+    },
+    "bonus_habil": 0,
+    "hab_nata": "",
+    "ef_npc": {
+      "value": 18,
+      "min": 0,
+      "max": 18
+    },
+    "eh_npc": {
+      "value": 15,
+      "min": 0,
+      "max": 15
+    },
+    "karma_npc": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "moral": 6
+  },
+  "items": [
+    {
+      "name": "Defesa de referência — L1",
+      "type": "Defesa",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "defesa_base": {
+          "tipo": "L",
+          "valor": 1
+        },
+        "absorcao": 0,
+        "fis_min": 0,
+        "for_min": 0,
+        "peso": 0,
+        "preco": "",
+        "descricao": "<p>Marcador técnico para conservar a defesa da tabela ao abrir a ficha de PNJ. Não é uma armadura ou escudo adicional e não concede absorção. A tabela não diferencia defesa ativa e passiva; a passiva derivada pela ficha não deve ser tratada como um segundo dado canônico.</p>",
+        "equipado": true
+      },
+      "effects": [],
+      "flags": {},
+      "_id": "2083d8cd6c1b8fe9"
+    },
+    {
+      "name": "Mordida — tabela da revisão 2",
+      "type": "Combate",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "alcance": "",
+        "descricao": "<p>Perfil fixo da aventura. L/M/P finais: 6/5/4; dano 100/75/50/25: 15/12/9/6.</p><p>Adaptação técnica do bloco resumido: CD=1 e nível=1 são uma base interna de cálculo, não treinamento comprado. As parcelas L/M/P foram reduzidas em 1 para que a soma exibida e rolada corresponda exatamente à tabela. Nenhum ponto de aquisição foi concedido.</p><p>Alcance, preço, peso físico, requisitos e munição não foram publicados no bloco. Zeros são campos neutros do modelo, não concessão de equipamento gratuito. Danos acima de 100% não foram fornecidos; não usar tais resultados sem revisar o item.</p>",
+        "favorito": true,
+        "custo": 0,
+        "nivel": 1,
+        "forca_min": 0,
+        "bonus": "",
+        "bonus_dano": "",
+        "peso": 0,
+        "preco": "",
+        "bonus_magico": 0,
+        "def_l": 5,
+        "def_m": 4,
+        "def_p": 3,
+        "dano": {
+          "d25": 6,
+          "d50": 9,
+          "d75": 12,
+          "d100": 15,
+          "d125": 0,
+          "d150": 0,
+          "d175": 0,
+          "d200": 0,
+          "d225": 0,
+          "d250": 0,
+          "d275": 0,
+          "d300": 0
+        },
+        "dano_base": {
+          "d25": 6,
+          "d50": 9,
+          "d75": 12,
+          "d100": 15,
+          "d125": 0,
+          "d150": 0,
+          "d175": 0,
+          "d200": 0,
+          "d225": 0,
+          "d250": 0,
+          "d275": 0,
+          "d300": 0
+        },
+        "penalidade": {
+          "p25": false,
+          "p50": false,
+          "p75": false,
+          "p100": false
+        },
+        "tipo": "CD",
+        "municao": 0
+      },
+      "effects": [],
+      "flags": {},
+      "_id": "fc0ca876c7e67993"
+    }
+  ],
+  "flags": {
+    "templo-casamento": {
+      "key": "filho_barao",
+      "grupo": "02_Personagens_sem_nome",
+      "status": "bloco_publicado",
+      "fonte": "pp. 13–14 e 45",
+      "versao_pacote": 1,
+      "bloco": "filho"
+    },
+    "tagmar-templo-casamento": {
+      "key": "filho_barao",
+      "stage": "preparation",
+      "sourceStatus": "bloco_publicado",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/filho_barao.webm"
+    }
+  },
+  "_id": "73328a24a7991640"
+}

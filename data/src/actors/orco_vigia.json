@@ -1,0 +1,44 @@
+{
+  "name": "Orco vigia do forte — arco e machado",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Orco vigia do forte — arco e machado",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "ceab3d2b6cfd904f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Orco vigia do forte — arco e machado</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Um dos dois orcos que discutem na vigia do portão. Possuem arcos e machados; se perceberem a aproximação dos aventureiros, dão o alarme e tentam atacá-los a distância.</p><p>A discussão permite que os heróis se aproximem furtivamente. A chuva e a distância impedem que o vigia adormecido do torreão ouça o combate.</p><h3>Observações do mestre</h3><p>A cena não fornece estágio ou perfil próprio; o arqueiro da tabela usa gládio como arma secundária. Sem mistura automática de perfis.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 8–9.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "orco_vigia",
+      "grupo": "03_Criaturas_e_combate",
+      "status": "somente_biografia",
+      "fonte": "pp. 8–9",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "orco_vigia",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "676278c6c4dd6e3d"
+}

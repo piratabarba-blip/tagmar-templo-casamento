@@ -1,0 +1,47 @@
+{
+  "name": "Mariel",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/mariel.webp",
+  "prototypeToken": {
+    "name": "Mariel",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/mariel.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Mariel</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Jovem de mente sagaz e interesses eruditos, integrante da primeira expedição. Morre quando os orcos cortam as cordas e os exploradores despencam pelo vale; Garbo afirma ter visto sua cabeça atingir uma pedra.</p><p>O registro pode ser usado em relatos, reconhecimento ou cenas anteriores ao desastre. Seu interesse por conhecimento não confirma uma profissão de mago.</p><h3>Observações do mestre</h3><p>Morta na emboscada. Sem profissão ou estatísticas definidas.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 19, 35 e 41.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "mariel",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "pp. 19, 35 e 41",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "mariel",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/mariel.webm"
+    }
+  },
+  "_id": "4f6bfc7768713d5f"
+}

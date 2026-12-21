@@ -1,0 +1,44 @@
+{
+  "name": "Prisioneiro da cozinha do forte",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Prisioneiro da cozinha do forte",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9186cd56ff841f6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Prisioneiro da cozinha do forte</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Humano suspenso e torturado por quatro orcos na Área 14. Seus gritos e os risos dos agressores podem ser ouvidos antes da entrada. Os torturadores estão distraídos e podem sofrer surpresa parcial.</p><p>O livro não dá nome, cargo ou ficha ao prisioneiro.</p><h3>Observações do mestre</h3><p>É diferente da cena de Lidienne na cozinha do templo.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 11–13.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "prisioneiro_torturado",
+      "grupo": "04_Coadjuvantes",
+      "status": "somente_biografia",
+      "fonte": "pp. 11–13",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "prisioneiro_torturado",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "36ede1f53c920232"
+}

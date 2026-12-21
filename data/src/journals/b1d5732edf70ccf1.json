@@ -1,0 +1,31 @@
+{
+  "_id": "b1d5732edf70ccf1",
+  "name": "H04 · Inscrição da porta de mármore",
+  "pages": [
+    {
+      "_id": "af90b54c8d6c0ff9",
+      "name": "Inscrição da porta de mármore",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/H04.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "c2e795134a70684f",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3500000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "H04",
+      "stage": "preparation"
+    }
+  }
+}

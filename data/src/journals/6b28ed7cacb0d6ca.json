@@ -1,0 +1,34 @@
+{
+  "_id": "6b28ed7cacb0d6ca",
+  "name": "06 · Quarto do Grão-Mestre",
+  "pages": [
+    {
+      "_id": "82c61b591a38a378",
+      "name": "06 · Quarto do Grão-Mestre",
+      "type": "text",
+      "text": {
+        "content": "<p>Revele C10 e H06 quando investigarem as quinze chaves e o relevo; nenhuma chave correta está destacada.</p><p>O Livro das Revelações está fora da arca, junto de um dos orcos queimados. C03 e H07 apresentam o achado; C04 mostra sua função após descoberta. H08 é um modelo em branco. Controlar as folhas restantes.</p><p>O diário de capa negra está dentro da arca de pedra; C05 e H09 só são mostrados após os acessos correspondentes. C20 não deve revelar o mecanismo da fornalha antes da investigação ou ativação.</p><p>Referências do índice: pp. 39–41 e 44. A solução completa do enigma e as consequências precisam de conferência no livro.</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "23ff13ed8854299e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 600000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "grao_mestre",
+      "stage": "preparation"
+    }
+  }
+}

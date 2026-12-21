@@ -1,0 +1,12 @@
+{
+  "atores": 60,
+  "com_bloco": 13,
+  "narrativos": 47,
+  "variantes_antigas_opcionais": 2,
+  "verificacoes": 398,
+  "resultado": "PASSOU",
+  "importacao_no_foundry": "Nao executada no mundo do usuario",
+  "schema_modelo": "tagmar_rpg / 2.7.0-v14.1-rc.64",
+  "npc_template_referencia_sha": "14071ac26445c90647565016df32434898df7fc4",
+  "limite": "Ataques e defesas de perfil fixo usam adaptacao tecnica documentada. Dados ausentes permanecem pendentes."
+}

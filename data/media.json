@@ -1,0 +1,200 @@
+[
+  {
+    "key": "arnolfo",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/arnolfo.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/arnolfo.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/arnolfo.webm"
+  },
+  {
+    "key": "alina",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/alina.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/alina.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/alina.webm"
+  },
+  {
+    "key": "archedi",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/archedi.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/archedi.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/archedi.webm"
+  },
+  {
+    "key": "argos",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/argos.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/argos.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/argos.webm"
+  },
+  {
+    "key": "cassius",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/cassius.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/cassius.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/cassius.webm"
+  },
+  {
+    "key": "demonio_1",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/demonio_1.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/demonio_1.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/demonio_1.webm"
+  },
+  {
+    "key": "demonio_3",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/demonio_3.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/demonio_3.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/demonio_3.webm"
+  },
+  {
+    "key": "demonio_menor",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/demonio_menor.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/demonio_menor.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/demonio_menor.webm"
+  },
+  {
+    "key": "filho_barao",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/filho_barao.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/filho_barao.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/filho_barao.webm"
+  },
+  {
+    "key": "garbo",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/garbo.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/garbo.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/garbo.webm"
+  },
+  {
+    "key": "grutal",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/grutal.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/grutal.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/grutal.webm"
+  },
+  {
+    "key": "haroldo",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/haroldo.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/haroldo.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/haroldo.webm"
+  },
+  {
+    "key": "iriem",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/iriem.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/iriem.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/iriem.webm"
+  },
+  {
+    "key": "jarede",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/jarede.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/jarede.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/jarede.webm"
+  },
+  {
+    "key": "leon",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/leon.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/leon.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/leon.webm"
+  },
+  {
+    "key": "licanor",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/licanor.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/licanor.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/licanor.webm"
+  },
+  {
+    "key": "lidienne",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/lidienne.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/lidienne.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/lidienne.webm"
+  },
+  {
+    "key": "mana",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/mana.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/mana.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/mana.webm"
+  },
+  {
+    "key": "mariel",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/mariel.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/mariel.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/mariel.webm"
+  },
+  {
+    "key": "ocultista",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/ocultista.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/ocultista.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/ocultista.webm"
+  },
+  {
+    "key": "orco_deposito",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/orco_deposito.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/orco_deposito.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/orco_deposito.webm"
+  },
+  {
+    "key": "priamo",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/priamo.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/priamo.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/priamo.webm"
+  },
+  {
+    "key": "raste",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/raste.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/raste.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/raste.webm"
+  },
+  {
+    "key": "rimbard",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/rimbard.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/rimbard.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/rimbard.webm"
+  },
+  {
+    "key": "rosiem",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/rosiem.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/rosiem.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/rosiem.webm"
+  },
+  {
+    "key": "subchefe",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/subchefe.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/subchefe.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/subchefe.webm"
+  },
+  {
+    "key": "tarislar",
+    "portrait": "modules/tagmar-templo-casamento/assets/portraits/tarislar.webp",
+    "theatre": "modules/tagmar-templo-casamento/assets/theatre/tarislar.webm",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/tarislar.webm"
+  },
+  {
+    "key": "aranha",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/aranha.webm"
+  },
+  {
+    "key": "arruaceiro",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/arruaceiro.webm"
+  },
+  {
+    "key": "blataria",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/blataria.webm"
+  },
+  {
+    "key": "lobo",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/lobo.webm"
+  },
+  {
+    "key": "orco_arqueiro",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/orco_arqueiro.webm"
+  },
+  {
+    "key": "orco_comum",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/orco_comum.webm"
+  },
+  {
+    "key": "orco_forte_machado",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/orco_forte_machado.webm"
+  },
+  {
+    "key": "orco_lider",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/orco_lider.webm"
+  },
+  {
+    "key": "orco_arqueiro_patio",
+    "token": "modules/tagmar-templo-casamento/assets/tokens/orco_arqueiro.webm"
+  }
+]

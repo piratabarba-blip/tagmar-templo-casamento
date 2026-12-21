@@ -1,0 +1,44 @@
+{
+  "name": "Líder do templo de Tória",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+    "name": "Líder do templo de Tória",
+    "actorLink": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "9186cd56ff841f6f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Líder do templo de Tória</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Sacerdote sem nome usado como vínculo de entrada para um personagem sacerdote. Envia o aventureiro à expedição após ter um sonho profético, cujo conteúdo mantém em segredo.</p><p>Suspeita de um traidor entre os envolvidos, mas a própria aventura informa ao mestre que essa suspeita está errada: não há traidor.</p><h3>Observações do mestre</h3><p>Contato opcional da introdução. Não identificar automaticamente com o sacerdote visitante do casamento.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 17.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "lider_templo_toria",
+      "grupo": "04_Coadjuvantes",
+      "status": "somente_biografia",
+      "fonte": "p. 17",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "lider_templo_toria",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    }
+  },
+  "_id": "dd8255138a035ccb"
+}

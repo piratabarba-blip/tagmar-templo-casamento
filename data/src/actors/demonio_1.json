@@ -1,0 +1,354 @@
+{
+  "name": "Demônio Tipo I",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/demonio_1.webp",
+  "prototypeToken": {
+    "name": "Demônio Tipo I",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/demonio_1.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "ceab3d2b6cfd904f",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Demônio Tipo I</h2><p><strong>BLOCO PUBLICADO — dados ausentes continuam pendentes.</strong></p><p>Demônio de tamanho humano, pele escura, pernas de bode, cabeça humana com chifres de carneiro e três garras negras no lugar dos dedos. Intercepta o grupo e exige a entrega do livro.</p><p>Combate com garras e hálito flamejante, utilizável a cada quatro rodadas. Considere a aura de medo conforme a regra de criaturas quando os alvos estiverem sem EH. Se receber o livro, usa uma rodada para realizar o ritual de libertação do demônio maior.</p><h3>Observações do mestre</h3><p>Intervalo do hálito registrado na descrição, sem automação FX. O bloco não fornece raio, alcance ou FA da aura.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 42–43 e 45.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p><h3>Representação técnica e pendências</h3><p>Adaptação técnica do bloco resumido: CD=1 e nível=1 são uma base interna de cálculo, não treinamento comprado. As parcelas L/M/P foram reduzidas em 1 para que a soma exibida e rolada corresponda exatamente à tabela. Nenhum ponto de aquisição foi concedido.</p><p>Atributos, Karma, iniciativa, absorção separada, grupos comprados e recursos não listados estão pendentes; zeros herdados são apenas valores neutros. As magias e efeitos especiais narrados não estão automatizados.</p>",
+    "raca": "",
+    "profissao": "",
+    "estagio": 3,
+    "especializacao": "",
+    "atributos": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "valor_teste": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "eh": {
+      "value": 33,
+      "min": 0,
+      "max": 33
+    },
+    "absorcao": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "ef": {
+      "value": 23,
+      "min": 0,
+      "max": 23
+    },
+    "karma": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "defesa": {
+      "categoria": "M",
+      "valor": 0
+    },
+    "focus": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "vb": 20,
+    "vbe": 0,
+    "rm": 4,
+    "rf": 4,
+    "iniciativa": 0,
+    "d_ativa": {
+      "categoria": "M",
+      "valor": 0
+    },
+    "d_passiva": {
+      "categoria": "M",
+      "valor": 0
+    },
+    "v_base": 0,
+    "grupos": {
+      "CD": 1,
+      "CI": 0,
+      "CL": 0,
+      "CLD": 0,
+      "EL": 0,
+      "CmE": 0,
+      "CmM": 0,
+      "EM": 0,
+      "PmA": 0,
+      "PmL": 0,
+      "CpE": 0,
+      "CpM": 0,
+      "EP": 0,
+      "PP": 0,
+      "PpA": 0,
+      "PpB": 0
+    },
+    "pontos_aqui": 0,
+    "max_hab": 0,
+    "pontos_comb": 0,
+    "pontos_tec": 0,
+    "pontos_mag": 0,
+    "idade": 0,
+    "altura": "",
+    "peso": 0,
+    "carga": {
+      "value": 0,
+      "max": 0,
+      "sobrecarga": false,
+      "valor_s": 0
+    },
+    "classe_social": "",
+    "deus": "",
+    "pontos_estagio": {
+      "value": 0,
+      "next": 0
+    },
+    "dinheiro": {
+      "mo": 0,
+      "mp": 0,
+      "mc": 0
+    },
+    "combos": "",
+    "carga_transp": {
+      "max": 0,
+      "value": 0,
+      "hasTransp": false
+    },
+    "carac_sort": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "carac_final": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "mod_racial": {
+      "INT": 0,
+      "AUR": 0,
+      "CAR": 0,
+      "FOR": 0,
+      "FIS": 0,
+      "AGI": 0,
+      "PER": 0
+    },
+    "inf_ataque": {
+      "cat_def": "",
+      "valor_def": 0,
+      "bonus": 0
+    },
+    "bonus_habil": 0,
+    "hab_nata": "",
+    "ef_npc": {
+      "value": 23,
+      "min": 0,
+      "max": 23
+    },
+    "eh_npc": {
+      "value": 33,
+      "min": 0,
+      "max": 33
+    },
+    "karma_npc": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "moral": 4
+  },
+  "items": [
+    {
+      "name": "Defesa de referência — M0",
+      "type": "Defesa",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "defesa_base": {
+          "tipo": "M",
+          "valor": 0
+        },
+        "absorcao": 0,
+        "fis_min": 0,
+        "for_min": 0,
+        "peso": 0,
+        "preco": "",
+        "descricao": "<p>Marcador técnico para conservar a defesa da tabela ao abrir a ficha de PNJ. Não é uma armadura ou escudo adicional e não concede absorção. A tabela não diferencia defesa ativa e passiva; a passiva derivada pela ficha não deve ser tratada como um segundo dado canônico.</p>",
+        "equipado": true
+      },
+      "effects": [],
+      "flags": {},
+      "_id": "146745b605dd09b8"
+    },
+    {
+      "name": "Garras",
+      "type": "Combate",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "alcance": "",
+        "descricao": "<p>Perfil fixo da aventura. L/M/P finais: 6/3/0; dano 100/75/50/25: 19/15/11/7.</p><p>Adaptação técnica do bloco resumido: CD=1 e nível=1 são uma base interna de cálculo, não treinamento comprado. As parcelas L/M/P foram reduzidas em 1 para que a soma exibida e rolada corresponda exatamente à tabela. Nenhum ponto de aquisição foi concedido.</p><p>Alcance, preço, peso físico, requisitos e munição não foram publicados no bloco. Zeros são campos neutros do modelo, não concessão de equipamento gratuito. Danos acima de 100% não foram fornecidos; não usar tais resultados sem revisar o item.</p>",
+        "favorito": true,
+        "custo": 0,
+        "nivel": 1,
+        "forca_min": 0,
+        "bonus": "",
+        "bonus_dano": "",
+        "peso": 0,
+        "preco": "",
+        "bonus_magico": 0,
+        "def_l": 5,
+        "def_m": 2,
+        "def_p": -1,
+        "dano": {
+          "d25": 7,
+          "d50": 11,
+          "d75": 15,
+          "d100": 19,
+          "d125": 0,
+          "d150": 0,
+          "d175": 0,
+          "d200": 0,
+          "d225": 0,
+          "d250": 0,
+          "d275": 0,
+          "d300": 0
+        },
+        "dano_base": {
+          "d25": 7,
+          "d50": 11,
+          "d75": 15,
+          "d100": 19,
+          "d125": 0,
+          "d150": 0,
+          "d175": 0,
+          "d200": 0,
+          "d225": 0,
+          "d250": 0,
+          "d275": 0,
+          "d300": 0
+        },
+        "penalidade": {
+          "p25": false,
+          "p50": false,
+          "p75": false,
+          "p100": false
+        },
+        "tipo": "CD",
+        "municao": 0
+      },
+      "effects": [],
+      "flags": {},
+      "_id": "2cd48dc698030d13"
+    },
+    {
+      "name": "Hálito Flamejante",
+      "type": "Combate",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "alcance": "",
+        "descricao": "<p>Perfil fixo da aventura. L/M/P finais: 5/5/5; dano 100/75/50/25: 17/13/9/5.</p><p>Adaptação técnica do bloco resumido: CD=1 e nível=1 são uma base interna de cálculo, não treinamento comprado. As parcelas L/M/P foram reduzidas em 1 para que a soma exibida e rolada corresponda exatamente à tabela. Nenhum ponto de aquisição foi concedido.</p><p>Alcance, preço, peso físico, requisitos e munição não foram publicados no bloco. Zeros são campos neutros do modelo, não concessão de equipamento gratuito. Danos acima de 100% não foram fornecidos; não usar tais resultados sem revisar o item.</p><p>Reutilização: uma vez a cada quatro rodadas. Sem controle automático de recarga. O alcance do hálito permanece pendente.</p>",
+        "favorito": true,
+        "custo": 0,
+        "nivel": 1,
+        "forca_min": 0,
+        "bonus": "",
+        "bonus_dano": "",
+        "peso": 0,
+        "preco": "",
+        "bonus_magico": 0,
+        "def_l": 4,
+        "def_m": 4,
+        "def_p": 4,
+        "dano": {
+          "d25": 5,
+          "d50": 9,
+          "d75": 13,
+          "d100": 17,
+          "d125": 0,
+          "d150": 0,
+          "d175": 0,
+          "d200": 0,
+          "d225": 0,
+          "d250": 0,
+          "d275": 0,
+          "d300": 0
+        },
+        "dano_base": {
+          "d25": 5,
+          "d50": 9,
+          "d75": 13,
+          "d100": 17,
+          "d125": 0,
+          "d150": 0,
+          "d175": 0,
+          "d200": 0,
+          "d225": 0,
+          "d250": 0,
+          "d275": 0,
+          "d300": 0
+        },
+        "penalidade": {
+          "p25": false,
+          "p50": false,
+          "p75": false,
+          "p100": false
+        },
+        "tipo": "CD",
+        "municao": 0
+      },
+      "effects": [],
+      "flags": {},
+      "_id": "fc5772cf18cc78ab"
+    }
+  ],
+  "flags": {
+    "templo-casamento": {
+      "key": "demonio_1",
+      "grupo": "03_Criaturas_e_combate",
+      "status": "bloco_publicado",
+      "fonte": "pp. 42–43 e 45",
+      "versao_pacote": 1,
+      "bloco": "tipo1"
+    },
+    "tagmar-templo-casamento": {
+      "key": "demonio_1",
+      "stage": "preparation",
+      "sourceStatus": "bloco_publicado",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/demonio_1.webm"
+    }
+  },
+  "_id": "131d856efd59316f"
+}

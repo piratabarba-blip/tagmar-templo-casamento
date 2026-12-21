@@ -1,0 +1,31 @@
+{
+  "_id": "3a58ca2d9c826c0d",
+  "name": "Celebração no Barril de Cedro",
+  "pages": [
+    {
+      "_id": "f3ffe007068777b2",
+      "name": "Celebração no Barril de Cedro",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/illustrations/scene-01.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "0b9427d541bc09ca",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 4500000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "illustration:1",
+      "stage": "preparation"
+    }
+  }
+}

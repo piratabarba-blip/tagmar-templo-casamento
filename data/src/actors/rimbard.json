@@ -1,0 +1,47 @@
+{
+  "name": "Barão Rimbard",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/rimbard.webp",
+  "prototypeToken": {
+    "name": "Barão Rimbard",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/rimbard.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Barão Rimbard</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Senhor do Forte Águas Profundas e pai de Mana e do jovem morto no rio subterrâneo. É encontrado entre os prisioneiros dos orcos e torna-se profundamente grato aos libertadores. Pede que recuperem o corpo do filho para realizar os ritos funerários de Cruine.</p><p>Mais tarde recebe o grupo no forte, participa do planejamento da investigação do templo e procura notícias da primeira expedição. Seu brasão é um prato azul em campo branco com bordura cinza. Rimbardi é uma variação de grafia do mesmo personagem.</p><h3>Observações do mestre</h3><p>O escudo com dragão azul no tesouro não é o brasão familiar. Não há ficha numérica publicada.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 9, 13–15 e 18–22.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "rimbard",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "pp. 9, 13–15 e 18–22",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "rimbard",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/rimbard.webm"
+    }
+  },
+  "_id": "85b28bc56ba28141"
+}

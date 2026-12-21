@@ -1,0 +1,24 @@
+{
+  "_id": "41dcdc434dfa76cd",
+  "name": "Fragmento de um ritual",
+  "type": "Pertence",
+  "img": "modules/tagmar-templo-casamento/assets/handouts/C09.png",
+  "folder": "09e14d52ed004f7e",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "quant": 1,
+    "peso": 0,
+    "preco": "",
+    "inTransport": false,
+    "descricao": "<p><strong>Ficha visual. Sem efeitos automáticos ou estatísticas de equipamento acrescentadas.</strong></p><p><img src=\"modules/tagmar-templo-casamento/assets/handouts/C09.png\" alt=\"Fragmento de um ritual\"></p>"
+  },
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C09",
+      "visualOnly": true
+    }
+  },
+  "effects": []
+}

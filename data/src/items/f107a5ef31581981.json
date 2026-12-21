@@ -1,0 +1,24 @@
+{
+  "_id": "f107a5ef31581981",
+  "name": "Espada ornamentada",
+  "type": "Pertence",
+  "img": "modules/tagmar-templo-casamento/assets/handouts/C11.png",
+  "folder": "09e14d52ed004f7e",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "quant": 1,
+    "peso": 0,
+    "preco": "",
+    "inTransport": false,
+    "descricao": "<p><strong>Ficha visual. Sem efeitos automáticos ou estatísticas de equipamento acrescentadas.</strong></p><p><img src=\"modules/tagmar-templo-casamento/assets/handouts/C11.png\" alt=\"Espada ornamentada\"></p>"
+  },
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C11",
+      "visualOnly": true
+    }
+  },
+  "effects": []
+}

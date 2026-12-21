@@ -1,0 +1,48 @@
+{
+  "name": "Garbo",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/garbo.webp",
+  "prototypeToken": {
+    "name": "Garbo",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/garbo.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Garbo</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Pequenino e integrante da primeira expedição. Amigo de infância do Barão Rimbard, com quem já se aventurou. Foi capturado após a emboscada; seu arco não bastou contra a quantidade de orcos.</p><p>Escapou durante a manifestação do sacerdote guardião e é encontrado ferido e exausto numa caverna, depois de enfrentar dois orcos. Conta a chegada do ocultista, a libertação do grande demônio e o massacre no templo. Pode ter estágio 5 se usado como contato de guilda e mentor de habilidades restritas; essa possibilidade não determina sua condição física atual.</p><h3>Observações do mestre</h3><p>Estágio 5 adotado somente como opção narrativa do final. Arco confirmado, sem valores de arma ou recursos feridos publicados.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 19 e 41–43.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>",
+    "estagio": 5
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "garbo",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "pp. 19 e 41–43",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "garbo",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/garbo.webm"
+    }
+  },
+  "_id": "7d512e5c902923ee"
+}

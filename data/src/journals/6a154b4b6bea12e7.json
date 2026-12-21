@@ -1,0 +1,31 @@
+{
+  "_id": "6a154b4b6bea12e7",
+  "name": "C22 · Armas do guardião",
+  "pages": [
+    {
+      "_id": "d0eb6acd1f330735",
+      "name": "Armas do guardião",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C22.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 2900000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C22",
+      "stage": "preparation"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "8c85a5eebb0d6ec4",
+  "name": "04 · Entrada e dependências do templo",
+  "pages": [
+    {
+      "_id": "97cfd07edca31880",
+      "name": "04 · Entrada e dependências do templo",
+      "type": "text",
+      "text": {
+        "content": "<p>Use a aproximação dos leões e os obeliscos para apresentar o local. H11 é uma redação de ambientação; não acrescenta efeitos mecânicos. H05 só deve ser mostrado após investigação e identificação das divindades do pátio.</p><p>O mapa conectado é uma interpretação artística. A planta deve ser auditada contra as áreas do livro para ligar cada sala ao Journal definitivo.</p><p>H04 contém a inscrição da porta, sem revelar sua solução. H12 reúne transcrições resumidas dos relevos, para revelar conforme a investigação.</p><p><strong>Elenco:</strong> @UUID[Actor.1f24bf84795edac2]{Licanor, o Bravo} · @UUID[Actor.1e53deaed9cb4e6f]{Ocultista da biblioteca}</p><p><strong>Próxima edição:</strong> criar chaves de área e notas de cena conferidas com o PDF atual, sem reaproveitar material de Ganis, Trina ou do labirinto.</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "23ff13ed8854299e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 400000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "templo",
+      "stage": "preparation"
+    }
+  }
+}

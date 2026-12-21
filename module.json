@@ -1,0 +1,100 @@
+{
+  "id": "tagmar-templo-casamento",
+  "title": "Tagmar Zero · O Templo e o Casamento (Laboratório)",
+  "description": "<p><strong>Tagmar Zero • Laboratório 0.2.1</strong></p><p>10 cenas com luzes, paredes e encontros, 60 NPCs, 24 itens e 61 diários. Inclui 37 tokens animados, 27 vídeos para Theatre e 27 retratos de ficha.</p><p>Importe em um mundo de teste. Consulte o diário Comece aqui. Escalas, mídias e mecanismos aguardam validação no Foundry 14. Algumas fichas são narrativas.</p>",
+  "version": "0.2.1",
+  "authors": [
+    {
+      "name": "Vinícius Fernandez (Pirata) / Tagmar Zero"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "tagmar_rpg",
+        "type": "system"
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "adventure",
+      "label": "O Templo e o Casamento · Comece aqui — importar aventura",
+      "path": "packs/adventure",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "GAMEMASTER": "OWNER"
+      },
+      "system": "tagmar_rpg"
+    },
+    {
+      "name": "actors",
+      "label": "O Templo e o Casamento · NPCs",
+      "path": "packs/actors",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "NONE",
+        "GAMEMASTER": "OWNER"
+      },
+      "system": "tagmar_rpg"
+    },
+    {
+      "name": "scenes",
+      "label": "O Templo e o Casamento · Cenas",
+      "path": "packs/scenes",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "NONE",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "journals",
+      "label": "O Templo e o Casamento · Journals e handouts",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "items",
+      "label": "O Templo e o Casamento · Itens visuais — sem automação",
+      "path": "packs/items",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "NONE",
+        "GAMEMASTER": "OWNER"
+      },
+      "system": "tagmar_rpg"
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Tagmar Zero · O Templo e o Casamento",
+      "sorting": "m",
+      "color": "#9d793d",
+      "packs": [
+        "adventure",
+        "actors",
+        "scenes",
+        "journals",
+        "items"
+      ]
+    }
+  ],
+  "esmodules": [
+    "scripts/media.mjs"
+  ],
+  "license": "LICENSE.md",
+  "readme": "README.md",
+  "url": "https://github.com/piratabarba-blip/tagmar-templo-casamento",
+  "manifest": "https://raw.githubusercontent.com/piratabarba-blip/tagmar-templo-casamento/v14/module.json",
+  "download": "https://github.com/piratabarba-blip/tagmar-templo-casamento/releases/download/tagmar-templo-casamento-v0.2.1/tagmar-templo-casamento.zip"
+}

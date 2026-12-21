@@ -1,0 +1,31 @@
+{
+  "_id": "93384a374c4f0862",
+  "name": "Portões Entreabertos após a Tempestade",
+  "pages": [
+    {
+      "_id": "6dde234ef39d6a4a",
+      "name": "Portões Entreabertos após a Tempestade",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/illustrations/scene-03.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "0b9427d541bc09ca",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 4700000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "illustration:3",
+      "stage": "preparation"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "643cdee5d6d56437",
+  "name": "C20 · Arca de pedra",
+  "pages": [
+    {
+      "_id": "b9ba4cc6521aa0d7",
+      "name": "Arca de pedra",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C20.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 2700000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C20",
+      "stage": "preparation"
+    }
+  }
+}

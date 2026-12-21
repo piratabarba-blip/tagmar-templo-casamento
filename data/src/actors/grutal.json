@@ -1,0 +1,47 @@
+{
+  "name": "Grutal",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/grutal.webp",
+  "prototypeToken": {
+    "name": "Grutal",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/grutal.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Grutal</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Orco encontrado dormindo junto à lareira no segundo andar do torreão. Fala Kurng e Malês. Se ameaçado, implora por piedade e tenta negociar a fuga, oferecendo informações sobre a migração da tribo.</p><p>Sabe que centenas de orcos vieram das montanhas de Verrogar e que o líder é um sacerdote. Exagera a presença dos ogros: diz que há cerca de oitenta, mas o mestre sabe que são quinze. Os testes de Persuasão determinam a ordem das mentiras e verdades.</p><h3>Observações do mestre</h3><p>Sem bloco individual. Não recebeu automaticamente o perfil de chefe orco ou uma arma inventada.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; p. 12.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "grutal",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "p. 12",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "grutal",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/grutal.webm"
+    }
+  },
+  "_id": "0ae7aa4db91251a0"
+}

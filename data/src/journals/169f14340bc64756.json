@@ -1,0 +1,31 @@
+{
+  "_id": "169f14340bc64756",
+  "name": "A noiva diante da tempestade",
+  "pages": [
+    {
+      "_id": "87989591264dd165",
+      "name": "A noiva diante da tempestade",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/illustrations/scene-02.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "0b9427d541bc09ca",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 4600000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "illustration:2",
+      "stage": "preparation"
+    }
+  }
+}

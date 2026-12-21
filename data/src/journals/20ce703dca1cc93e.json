@@ -1,0 +1,31 @@
+{
+  "_id": "20ce703dca1cc93e",
+  "name": "C02 · Anel de Robus",
+  "pages": [
+    {
+      "_id": "336c69d70647a57f",
+      "name": "Anel de Robus",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C02.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 900000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C02",
+      "stage": "preparation"
+    }
+  }
+}

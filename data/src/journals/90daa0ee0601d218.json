@@ -1,0 +1,31 @@
+{
+  "_id": "90daa0ee0601d218",
+  "name": "H06 · Relevo numerado dos quinze deuses",
+  "pages": [
+    {
+      "_id": "0f5cafb57425d3de",
+      "name": "Relevo numerado dos quinze deuses",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/H06.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "c2e795134a70684f",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3700000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "H06",
+      "stage": "preparation"
+    }
+  }
+}

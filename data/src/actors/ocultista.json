@@ -1,0 +1,47 @@
+{
+  "name": "Ocultista da biblioteca",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/ocultista.webp",
+  "prototypeToken": {
+    "name": "Ocultista da biblioteca",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/ocultista.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "dd7c01ad20e54b81",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Ocultista da biblioteca</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Humano sem nome encontrado morto aos pés do altar improvisado na biblioteca. Usa roupas negras e símbolos demoníacos. O pergaminho e a lanterna danificada revelam o ritual de quebra de encantos.</p><p>Libertou uma criatura poderosa que extraiu dele as informações necessárias e depois o matou. O demônio deixou dois servos menores procurando um livro. É o homem de negro mencionado por Garbo, com autoridade sobre os orcos.</p><h3>Observações do mestre</h3><p>Morto antes da chegada. Sem estágio, atributos ou lista pessoal de magias; o ritual não foi adicionado como poder jogável.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 35–36 e 42.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "ocultista",
+      "grupo": "02_Personagens_sem_nome",
+      "status": "somente_biografia",
+      "fonte": "pp. 35–36 e 42",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "ocultista",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/ocultista.webm"
+    }
+  },
+  "_id": "1e53deaed9cb4e6f"
+}

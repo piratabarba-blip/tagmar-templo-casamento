@@ -1,0 +1,31 @@
+{
+  "_id": "d22513b41b2c330d",
+  "name": "C05 · Livro de capa negra",
+  "pages": [
+    {
+      "_id": "20ef06e39efedb9b",
+      "name": "Livro de capa negra",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C05.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1200000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C05",
+      "stage": "preparation"
+    }
+  }
+}

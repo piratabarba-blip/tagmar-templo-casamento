@@ -1,0 +1,34 @@
+{
+  "_id": "04ec8b9160480b53",
+  "name": "07 · Confronto e continuidade",
+  "pages": [
+    {
+      "_id": "d8026c466adcef2d",
+      "name": "07 · Confronto e continuidade",
+      "type": "text",
+      "text": {
+        "content": "<p>Separe as mídias e os perfis dos demônios Menor, Tipo I e Tipo III. O Tipo III é o demônio acorrentado. As biografias contêm descrições e dados publicados recuperados.</p><p><strong>Elenco:</strong> @UUID[Actor.a7d3eb115299f05d]{Demônio Menor} · @UUID[Actor.131d856efd59316f]{Demônio Tipo I} · @UUID[Actor.4927df6139571273]{Demônio Tipo III — acorrentado} · @UUID[Actor.7d512e5c902923ee]{Garbo} · @UUID[Actor.0223202f2df6ac81]{Lidienne}</p><p>Não usar somente a ilustração para deduzir o estado das correntes, gatilhos do combate ou objetivos da cena. Conferir o capítulo final antes de posicionar inimigos.</p><p><strong>Próxima edição:</strong> consolidar os gatilhos, consequências e ganchos em Journals completos a partir do PDF atual.</p>",
+        "format": 1
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "23ff13ed8854299e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 700000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "final",
+      "stage": "preparation"
+    }
+  }
+}

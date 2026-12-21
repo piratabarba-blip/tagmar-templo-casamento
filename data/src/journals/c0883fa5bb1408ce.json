@@ -1,0 +1,31 @@
+{
+  "_id": "c0883fa5bb1408ce",
+  "name": "H02 · Inventário da expedição",
+  "pages": [
+    {
+      "_id": "48dfe4dc324b0721",
+      "name": "Inventário da expedição",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/H02.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "c2e795134a70684f",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3300000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "H02",
+      "stage": "preparation"
+    }
+  }
+}

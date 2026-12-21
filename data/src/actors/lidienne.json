@@ -1,0 +1,47 @@
+{
+  "name": "Lidienne",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/lidienne.webp",
+  "prototypeToken": {
+    "name": "Lidienne",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/lidienne.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Lidienne</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Jovem estudante de misticismo e integrante da primeira expedição, ao lado de Archedi, Iriem, Mariel e Garbo. Seu noivo Glore foi morto por orcos na estrada; a busca por vingança contribuiu para que aceitasse a missão.</p><p>É encontrada gravemente ferida e acorrentada na cozinha do templo. Se o grupo chegar em até cinco dias desde a saída do forte, ainda pode estar viva; depois desse prazo, o texto a considera morta. Precisa de Medicina ou cura para estabilização. Seu relato esclarece a emboscada, a morte de Mariel e Archedi e o destino de Iriem.</p><h3>Observações do mestre</h3><p>Estado inicial depende do tempo transcorrido. Sem EF/EH atual numérica, lista de magias ou ficha completa.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 19 e 34–35.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "lidienne",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "pp. 19 e 34–35",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "lidienne",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/lidienne.webm"
+    }
+  },
+  "_id": "0223202f2df6ac81"
+}

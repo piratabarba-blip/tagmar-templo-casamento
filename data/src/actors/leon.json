@@ -1,0 +1,48 @@
+{
+  "name": "Léon",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/leon.webp",
+  "prototypeToken": {
+    "name": "Léon",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/leon.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Léon</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Pequenino, Alto Conselheiro e magistrado responsável pela região de Tória. Aparenta quase quarenta anos, veste roupas nobres, porta uma rapieira de cabo folheado a ouro e se apresenta com cortesia e um sorriso encantador.</p><p>Recruta os heróis para investigar a presença dos orcos e o desaparecimento da primeira expedição. Está preocupado também com sua posição política caso outra missão fracasse. É um bardo de estágio 8 ou superior e pode aproximar o bardo do grupo de uma Confraria.</p><h3>Observações do mestre</h3><p>Estágio 8 é o mínimo publicado, adotado como referência. Não há ficha completa ou dados da rapieira.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 16–19.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>",
+    "estagio": 8
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "leon",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "pp. 16–19",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "leon",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/leon.webm"
+    }
+  },
+  "_id": "9c7920d6afea8f86"
+}

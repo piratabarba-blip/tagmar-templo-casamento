@@ -1,0 +1,31 @@
+{
+  "_id": "22629841c82c99b8",
+  "name": "C18 · Bolsa de ovos",
+  "pages": [
+    {
+      "_id": "1108a89918af35b5",
+      "name": "Bolsa de ovos",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C18.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 2500000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C18",
+      "stage": "preparation"
+    }
+  }
+}

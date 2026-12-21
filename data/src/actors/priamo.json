@@ -1,0 +1,47 @@
+{
+  "name": "Príamo",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/priamo.webp",
+  "prototypeToken": {
+    "name": "Príamo",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/priamo.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Príamo</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>Jovem condutor da carroça disponibilizada para a expedição. É corajoso, mas expressamente desprovido de capacidade marcial. Seu pai era um minerador morto por batedores orcos, e Príamo deseja ajudar como forma de buscar reparação.</p><p>Acompanha o grupo até onde a carroça consegue ir e permanece no acampamento do vale. No retorno está bem e auxilia os sobreviventes e a organização da carga.</p><h3>Observações do mestre</h3><p>Não foi equipado ou transformado em combatente.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 22 e 43.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "priamo",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "pp. 22 e 43",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "priamo",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/priamo.webm"
+    }
+  },
+  "_id": "c7e94bc437160f8a"
+}

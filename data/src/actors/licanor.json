@@ -1,0 +1,47 @@
+{
+  "name": "Licanor, o Bravo",
+  "type": "NPC",
+  "img": "modules/tagmar-templo-casamento/assets/portraits/licanor.webp",
+  "prototypeToken": {
+    "name": "Licanor, o Bravo",
+    "actorLink": false,
+    "texture": {
+      "src": "modules/tagmar-templo-casamento/assets/tokens/licanor.webm"
+    },
+    "bar1": {
+      "attribute": "eh_npc"
+    },
+    "bar2": {
+      "attribute": "ef_npc"
+    }
+  },
+  "effects": [],
+  "folder": "bb6ed8f4f55e70c0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "descricao": "<h2>Licanor, o Bravo</h2><p><strong>FICHA NARRATIVA — nome e biografia; números padrão da ficha não são estatísticas publicadas.</strong></p><p>18º Grão-Mestre da Ordem e último grão-mestre do templo. Seu fantasma recusou o descanso no Reino dos Mortos e jurou proteger o santuário pela eternidade. Aparece em oração, com vestes cerimoniais e luz fria azulada; um retrato na sala permite reconhecê-lo.</p><p>Não ataca os aventureiros normalmente. Só oferece risco caso profanem gravemente o templo, como ao invocar demônios ou tentar destruir suas obras sacras. Os relatos dos sobreviventes associam a intervenção de um sacerdote de todos os deuses ao massacre dos invasores.</p><h3>Observações do mestre</h3><p>Sem ficha de fantasma publicada. É personagem diferente do filho do barão na ilha.</p><p><strong>Fonte:</strong> O Templo e o Casamento, revisão 2, Projeto Tagmar, 25/04/2019; pp. 36–37 e 42.</p><p><strong>Uso:</strong> contém spoilers e informações do mestre. Compartilhe com os jogadores apenas o que já descobrirem.</p>"
+  },
+  "items": [],
+  "flags": {
+    "templo-casamento": {
+      "key": "licanor",
+      "grupo": "01_Elenco_principal",
+      "status": "somente_biografia",
+      "fonte": "pp. 36–37 e 42",
+      "versao_pacote": 1
+    },
+    "tagmar-templo-casamento": {
+      "key": "licanor",
+      "stage": "preparation",
+      "sourceStatus": "somente_biografia",
+      "sourceSystemVersion": "2.7.0-v14.1-rc.64"
+    },
+    "theatre": {
+      "baseinsert": "modules/tagmar-templo-casamento/assets/theatre/licanor.webm"
+    }
+  },
+  "_id": "1f24bf84795edac2"
+}

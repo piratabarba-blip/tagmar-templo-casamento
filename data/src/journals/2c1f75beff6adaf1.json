@@ -1,0 +1,31 @@
+{
+  "_id": "2c1f75beff6adaf1",
+  "name": "C03 · Um tomo intacto",
+  "pages": [
+    {
+      "_id": "5c08a3f9cb42928f",
+      "name": "Um tomo intacto",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C03.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1000000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C03",
+      "stage": "preparation"
+    }
+  }
+}

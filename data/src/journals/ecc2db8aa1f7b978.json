@@ -1,0 +1,31 @@
+{
+  "_id": "ecc2db8aa1f7b978",
+  "name": "C09 · Fragmento de um ritual",
+  "pages": [
+    {
+      "_id": "61164dc8f70c9b7b",
+      "name": "Fragmento de um ritual",
+      "type": "image",
+      "src": "modules/tagmar-templo-casamento/assets/handouts/C09.png",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": "683e6829cfda3b4e",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1600000,
+  "flags": {
+    "tagmar-templo-casamento": {
+      "key": "C09",
+      "stage": "preparation"
+    }
+  }
+}

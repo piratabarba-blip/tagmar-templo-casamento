@@ -1,0 +1,169 @@
+{
+  "stage": "test",
+  "version": "0.2.1",
+  "system": "tagmar_rpg",
+  "sourceSystemVersion": "2.7.0-v14.1-rc.64",
+  "schemaReviewedAgainst": "2.7.0-v14.1-rc.81",
+  "foundryMajor": 14,
+  "liveFoundryTest": false,
+  "actors": 60,
+  "publishedBlocks": 13,
+  "narrativeActors": 47,
+  "scenes": 10,
+  "visualItems": 24,
+  "handoutJournals": 36,
+  "illustrationJournals": 14,
+  "pending": [
+    "Revisão conjunta das imagens por local e andar, incluindo a nova proposta do subsolo",
+    "Teste real de importação em mundo limpo",
+    "Validar a escala, oclusão, rotas, luzes, encontros e macros no Foundry 14.",
+    "Journals completos por área e etapa conferidos com o PDF atual",
+    "Testar reprodução no mundo e revisar recortes no palco",
+    "Revisão dos blocos de combate e poderes sem automação",
+    "Nome novo para a cidade inicial",
+    "Corrigir arma do subchefe, H12 e moedas de C15; conferir efeito do anel no Tagmar XXX"
+  ],
+  "subsoloMapApproved": false,
+  "timelineCheckedAgainstPDF": true,
+  "timelinePages": 23,
+  "journals": 61,
+  "artSelectionStatus": "revisao_conjunta_pendente",
+  "imageAudit": {
+    "images": 220,
+    "pixelDuplicateFiles": 6,
+    "equivalentNames": 23,
+    "review": "visual_e_narrativa",
+    "liveVTTTest": false,
+    "selection": "pendente",
+    "source": "data/image-audit.json"
+  },
+  "templeArtSelection": {
+    "auditID": "MAP24",
+    "pixelEquivalent": "MAP02",
+    "layoutApprovedByGM": true,
+    "correctionsPending": true,
+    "singleSceneIncludesEntrance": true,
+    "standaloneCropScenes": false
+  },
+  "sceneAcceptance": [
+    "Validar a escala e a passagem de tokens",
+    "Conferir colisão e visão em paredes, pilares e obstáculos",
+    "Validar portas, grades, alavancas e vãos virtuais nas artes.",
+    "Testar iluminação, sombras, visão de jogador e exploração",
+    "Conferir encontros, notas reservadas e conexões entre andares",
+    "Testar cada cena no Foundry 14"
+  ],
+  "pilot": {
+    "scene": "taberna",
+    "walls": 77,
+    "doors": 5,
+    "lights": 24,
+    "liveTest": false
+  },
+  "animationV2": {
+    "theatre": 27,
+    "tokens": 37,
+    "portraits": 27,
+    "actorsWithMedia": 36,
+    "tokenOnly": 9,
+    "manualGuards": 2,
+    "sharedOrcArcher": true,
+    "sourceImages": 64,
+    "framesChecked": 6144,
+    "liveFoundryTest": false
+  },
+  "sceneSetup": [
+    {
+      "key": "taberna",
+      "segments": 77,
+      "doors": 5,
+      "lights": 24,
+      "tokens": 18,
+      "hidden": 10,
+      "notes": 2
+    },
+    {
+      "key": "abrigo",
+      "segments": 34,
+      "doors": 0,
+      "lights": 2,
+      "tokens": 1,
+      "hidden": 0,
+      "notes": 2
+    },
+    {
+      "key": "estrada",
+      "segments": 130,
+      "doors": 0,
+      "lights": 1,
+      "tokens": 8,
+      "hidden": 8,
+      "notes": 3
+    },
+    {
+      "key": "aranha",
+      "segments": 126,
+      "doors": 0,
+      "lights": 1,
+      "tokens": 1,
+      "hidden": 1,
+      "notes": 2
+    },
+    {
+      "key": "acampamento",
+      "segments": 96,
+      "doors": 0,
+      "lights": 1,
+      "tokens": 2,
+      "hidden": 0,
+      "notes": 2
+    },
+    {
+      "key": "forte",
+      "segments": 146,
+      "doors": 14,
+      "lights": 20,
+      "tokens": 5,
+      "hidden": 5,
+      "notes": 7
+    },
+    {
+      "key": "forte_superior",
+      "segments": 68,
+      "doors": 0,
+      "lights": 7,
+      "tokens": 1,
+      "hidden": 1,
+      "notes": 4
+    },
+    {
+      "key": "subsolo",
+      "segments": 128,
+      "doors": 6,
+      "lights": 9,
+      "tokens": 21,
+      "hidden": 21,
+      "notes": 7
+    },
+    {
+      "key": "templo",
+      "segments": 480,
+      "doors": 17,
+      "lights": 20,
+      "tokens": 12,
+      "hidden": 12,
+      "notes": 15
+    },
+    {
+      "key": "confronto",
+      "segments": 64,
+      "doors": 0,
+      "lights": 3,
+      "tokens": 4,
+      "hidden": 4,
+      "notes": 2
+    }
+  ],
+  "templeMacros": 3,
+  "subsoloCandidate": "MAP42"
+}
