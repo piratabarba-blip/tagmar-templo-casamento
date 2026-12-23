@@ -14,21 +14,38 @@ Uma festa na **Taberna O Barril de Cedro** põe os aventureiros no caminho de um
 
 Esta adaptação para **Foundry VTT 14** reúne duas aventuras do Projeto Tagmar. Em **O Casamento**, o grupo negocia, escolhe rotas e enfrenta os imprevistos da viagem. Em **O Templo de Todos os Deuses**, explorar o cenário, comparar pistas e interpretar símbolos importa tanto quanto saber lutar.
 
-**[Baixar o mundo completo 1.0.0 · ZIP de 654 MB](https://github.com/piratabarba-blip/tagmar-templo-casamento/releases/download/mundo-v1.0.0/tz-templo-casamento-aventura.zip)** · [Release e SHA-256](https://github.com/piratabarba-blip/tagmar-templo-casamento/releases/tag/mundo-v1.0.0) · [Manifesto do mundo](https://raw.githubusercontent.com/piratabarba-blip/tagmar-templo-casamento/main/world.json) · [Créditos](LICENSE.md)
+**[Baixar o mundo completo 1.0.0 · ZIP de 654 MB](https://github.com/piratabarba-blip/tagmar-templo-casamento/releases/download/mundo-v1.0.0/tz-templo-casamento-aventura.zip)** · [Release e SHA-256](https://github.com/piratabarba-blip/tagmar-templo-casamento/releases/tag/mundo-v1.0.0) · [Créditos](LICENSE.md)
 
-## Como instalar o mundo completo
+## Como instalar o mundo completo pelo ZIP
 
-1. No **Foundry VTT 14**, instale o [sistema Tagmar](https://github.com/piratabarba-blip/tagmar3_rpg-master/tree/v14) (tagmar_rpg) e as dependências solicitadas pelo sistema.
-2. Abra **Mundos de jogo → Instalar mundo** e cole o endereço abaixo no campo de manifesto.
+A instalação é feita por quem hospeda a mesa. No Foundry VTT 14, você pode instalar o mundo diretamente na pasta de dados, sem usar **Create World** ou instalar o módulo antigo.
 
-~~~text
-https://raw.githubusercontent.com/piratabarba-blip/tagmar-templo-casamento/main/world.json
-~~~
+1. Instale o [sistema Tagmar](https://github.com/piratabarba-blip/tagmar3_rpg-master/tree/v14) (`tagmar_rpg`) e as dependências que ele solicitar.
+2. [Baixe **tz-templo-casamento-aventura.zip** (654 MB)](https://github.com/piratabarba-blip/tagmar-templo-casamento/releases/download/mundo-v1.0.0/tz-templo-casamento-aventura.zip). Os arquivos **Source code** do GitHub não incluem o mundo.
+3. Feche o Foundry por completo.
+4. No Windows, pressione **Win + R**, cole o caminho abaixo e pressione **Enter**.
 
-3. Clique em **Instalar**. Procure **Tagmar Zero · O Templo e o Casamento · Mundo 1.0**. Abra o mundo, configure as contas e entre como mestre.
-4. No roteiro, abra **Cenas** e ative a celebração na taberna. Use **Alt + R** para voltar ao roteiro. Coloque os personagens dos jogadores no mapa quando for começar o jogo.
+   ```text
+   %LOCALAPPDATA%\FoundryVTT\Data\worlds
+   ```
 
-**Instalação manual** — baixe o ZIP do mundo acima. Com o Foundry fechado, extraia o conteúdo em **Data/worlds/tz-templo-casamento-aventura/**. Confira se **world.json** está diretamente nessa pasta. Não mescle arquivos com outra instalação. Os arquivos “Source code” do GitHub contêm o repositório e não incluem o mundo.
+   Se você usa outra pasta de dados ou outro sistema operacional, abra `Data/worlds` dentro do diretório de dados configurado no Foundry.
+5. Dentro de `worlds`, crie a pasta `tz-templo-casamento-aventura` e extraia nela o conteúdo do ZIP. Se já existir uma pasta com esse nome, faça uma cópia de segurança fora de `worlds` antes de prosseguir. Não misture os arquivos de duas instalações.
+6. Confira se o arquivo `world.json` ficou diretamente na pasta criada. Compare a estrutura com esta referência.
+
+   ```text
+   Data/worlds/tz-templo-casamento-aventura/
+   ├── world.json
+   ├── resumo-inicial.mjs
+   ├── assets/
+   └── data/
+   ```
+
+7. Reabra o Foundry e procure **Tagmar Zero · O Templo e o Casamento · Mundo 1.0** em **Game Worlds** (Mundos de jogo). Abra o mundo, configure as contas e entre como mestre.
+
+**O mundo não apareceu?** Confira se o descompactador criou duas pastas com o mesmo nome, uma dentro da outra. O arquivo `world.json` deve estar no caminho `Data/worlds/tz-templo-casamento-aventura/world.json`. Depois de corrigir o caminho, reinicie o Foundry.
+
+**Primeira sessão** — abra **Cenas** no roteiro e ative a celebração na taberna. Use **Alt + R** para reabrir o roteiro. Coloque os personagens dos jogadores no mapa quando for começar o jogo.
 
 A edição 1.0.0 reúne 30 cenas, 60 atores, 75 tokens posicionados, 62 diários, 81 itens, 5 macros e 2 playlists com 19 faixas e 9 efeitos sonoros. Os usuários, conversas e decisões de uma mesa anterior ficam de fora. As mídias da aventura estão dentro do pacote. O sistema e os módulos são instalados separadamente.
 
@@ -45,7 +62,7 @@ A edição 1.0.0 reúne 30 cenas, 60 atores, 75 tokens posicionados, 62 diários
 
 ## Para quem vai jogar
 
-Você só precisa da ficha combinada com o mestre e do acesso à mesa. Quem hospeda a partida instala o módulo. Durante a jornada, guarde os documentos que o mestre revelar, compare os detalhes das imagens e discuta as escolhas de caminho com o grupo.
+Você só precisa da ficha combinada com o mestre e do acesso à mesa. Quem hospeda a partida instala o mundo. Durante a jornada, guarde os documentos que o mestre revelar, compare os detalhes das imagens e discuta as escolhas de caminho com o grupo.
 
 **Se você é jogador, pode parar por aqui.** A partir deste ponto há locais, encontros e recursos de preparação para o mestre. As soluções dos enigmas ficam fora deste README.
 
@@ -162,7 +179,7 @@ Os documentos e compêndios começam privados. Antes da sessão, abra **Sequênc
 
 ## Estado dos testes e créditos
 
-A prévia 0.2.1 continua em laboratório. Consulte o [roteiro de testes](docs/LABORATORIO.md), o [teste da taberna](docs/TESTE-TABERNA.md) e o [guia de auditoria do mestre](docs/Guia_Mestre_Auditoria.pdf) para conferir a importação, a visibilidade dos jogadores e os vínculos. A montagem de 30 cenas passou por conferências locais no Foundry 14.370. A extração, a leitura dos bancos e as referências de mídia foram verificadas. A instalação pelo manifesto em uma mesa limpa ainda precisa ser testada. Para a fornalha, use o painel do mestre. A macro antiga procura uma porta cujo nome mudou.
+A prévia 0.2.1 continua em laboratório. Consulte o [roteiro de testes](docs/LABORATORIO.md), o [teste da taberna](docs/TESTE-TABERNA.md) e o [guia de auditoria do mestre](docs/Guia_Mestre_Auditoria.pdf) para conferir a importação, a visibilidade dos jogadores e os vínculos. A montagem de 30 cenas passou por conferências locais no Foundry 14.370. A extração, a leitura dos bancos e as referências de mídia foram verificadas. Para a fornalha, use o painel do mestre. A macro antiga procura uma porta cujo nome mudou.
 
 **Obra original** — *O Templo e o Casamento*, revisão 2, Projeto Tagmar. [PDF da aventura para o mestre](https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20O%20Templo%20e%20O%20Casamento.pdf)
 
