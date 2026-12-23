@@ -1,0 +1,29 @@
+{
+  "id": "tz-templo-casamento-aventura",
+  "title": "Tagmar Zero · O Templo e o Casamento · Mundo 1.0",
+  "system": "tagmar_rpg",
+  "coreVersion": "14.370",
+  "systemVersion": "2.7.0-v14.1-rc.81",
+  "compatibility": {
+    "minimum": "14",
+    "maximum": "14",
+    "verified": "14.370"
+  },
+  "background": "worlds/tz-templo-casamento-aventura/assets/entrada.webp",
+  "description": "<p><b>O Templo e o Casamento</b> · Tagmar Zero</p><p>A escolta de uma noiva atravessa uma tempestade e encontra o Forte Águas Profundas ocupado. Do casamento nasce uma segunda jornada, rumo ao Templo de Todos os Deuses.</p><p>30 cenas com trilha sonora e um roteiro interativo para o mestre. Para começar, abra Cenas no roteiro e ative a celebração na taberna.</p>",
+  "esmodules": [
+    "resumo-inicial.mjs"
+  ],
+  "flags": {},
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Vinícius Fernandez (Pirata) / Tagmar Zero"
+    }
+  ],
+  "url": "https://github.com/piratabarba-blip/tagmar-templo-casamento",
+  "manifest": "https://raw.githubusercontent.com/piratabarba-blip/tagmar-templo-casamento/main/world.json",
+  "download": "https://github.com/piratabarba-blip/tagmar-templo-casamento/releases/download/mundo-v1.0.0/tz-templo-casamento-aventura.zip",
+  "license": "LICENSE.md",
+  "readme": "LEIA-ME.txt"
+}
