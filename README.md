@@ -2,6 +2,16 @@
 
 Uma festa na **Taberna O Barril de Cedro** põe os aventureiros no caminho de uma escolta. A missão parece simples até a tempestade fechar a estrada. Do outro lado da ponte fica o Forte Águas Profundas. E o casamento é só a primeira parte da viagem.
 
+<p align="center">
+  <a href="docs/galeria/taberna.webp"><img src="docs/galeria/taberna.webp" width="49%" alt="Um brinde à luz da lareira na Taberna O Barril de Cedro"></a>
+  <a href="docs/galeria/tempestade.webp"><img src="docs/galeria/tempestade.webp" width="49%" alt="Um relâmpago ilumina a estrada entre os pinheiros"></a>
+  <br>
+  <a href="docs/galeria/forte.webp"><img src="docs/galeria/forte.webp" width="49%" alt="A ponte do Forte Águas Profundas sobre o desfiladeiro"></a>
+  <a href="docs/galeria/templo.webp"><img src="docs/galeria/templo.webp" width="49%" alt="A cúpula do Templo de Todos os Deuses entre as montanhas"></a>
+  <br>
+  <em>Do Barril de Cedro ao vale dos deuses · Quatro vistas do mundo em revisão. Clique para ampliar.</em>
+</p>
+
 Esta adaptação para **Foundry VTT 14** reúne duas aventuras do Projeto Tagmar. Em **O Casamento**, o grupo negocia, escolhe rotas e enfrenta os imprevistos da viagem. Em **O Templo de Todos os Deuses**, explorar o cenário, comparar pistas e interpretar símbolos importa tanto quanto saber lutar.
 
 **[Baixar o módulo 0.2.1](https://github.com/piratabarba-blip/tagmar-templo-casamento/releases/download/tagmar-templo-casamento-v0.2.1/tagmar-templo-casamento.zip)** · [Arquivos e soma de verificação](https://github.com/piratabarba-blip/tagmar-templo-casamento/releases/tag/tagmar-templo-casamento-v0.2.1) · [Sistema Tagmar](https://github.com/piratabarba-blip/tagmar3_rpg-master/tree/v14) · [Créditos e licença](LICENSE.md)
